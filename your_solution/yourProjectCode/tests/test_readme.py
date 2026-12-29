@@ -76,7 +76,7 @@ def test_every_command_on_the_page_exists(page, capsys):
 def test_titles_and_paragraphs_open_in_hebrew(page):
     """GitHub picks the direction of a block by its first letter, so a Latin one flips the whole line."""
     text = re.sub(r"```.*?```", "", (PROJECT / page).read_text("utf-8"), flags=re.S)
-    text = re.sub(r"`[^`]*`|<[^>]*>|\]\([^)]*\)", "", text)
+    text = re.sub(r"`[^`]*`|<[^>]*>|^https://\S+$|\]\([^)]*\)", "", text, flags=re.M)
     blocks = [b for b in text.split("\n\n") if b.strip() and not b.startswith("|")]
     firsts = [(m[0], b[:40]) for b in blocks if (m := re.search(r"[A-Za-z\u05d0-\u05ea]", b))]
     assert [b for letter, b in firsts if letter.isascii()] == []
@@ -84,7 +84,10 @@ def test_titles_and_paragraphs_open_in_hebrew(page):
 
 @pytest.mark.parametrize("page", [PROJECT / "README.md", EXTENDED])
 def test_the_film_is_on_both_pages(page):
-    (film,) = {x for x in links(page.read_text("utf-8")) if x.endswith(".mp4")}
+    """GitHub draws a player only for an uploaded film whose address stands alone on its line."""
+    text = page.read_text("utf-8")
+    assert len(re.findall(r"\n\nhttps://github\.com/user-attachments/assets/[0-9a-f-]{36}\n\n", text)) == 1
+    (film,) = {x for x in links(text) if x.endswith(".mp4")}
     assert (page.parent / film).stat().st_size < 10_000_000
 
 

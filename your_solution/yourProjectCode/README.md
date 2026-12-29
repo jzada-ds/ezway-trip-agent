@@ -10,9 +10,9 @@
 
 ## הסרטון
 
-[![תמונה מהסרטון. לחיצה פותחת אותו](docs/ezway.jpg)](docs/ezway.mp4)
+https://github.com/user-attachments/assets/de2f204c-bdb0-45e9-bc85-9fdc94fa4bfe
 
-לחיצה על התמונה פותחת את הסרטון (24 שניות).
+הסרטון נמשך 24 שניות. אפשר גם [להוריד את הקובץ](docs/ezway.mp4).
 
 ## הבעיה
 
