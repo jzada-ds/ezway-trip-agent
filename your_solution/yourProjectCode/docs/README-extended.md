@@ -23,7 +23,7 @@ uv sync
 cp .env.example .env
 ```
 
-**2. מילוי המפתח.** פותחים את <code dir="ltr">.env</code> וכותבים את המפתח אחרי `ANTHROPIC_API_KEY=`. הקובץ הזה לא עולה ל-git.
+**2. מילוי המפתח.** פותחים את <code dir="ltr">.env</code> וכותבים את המפתח אחרי <code dir="ltr">ANTHROPIC_API_KEY=</code>. הקובץ הזה לא עולה ל-git.
 
 **3. הרצת הצוות על ארבעת התרחישים:**
 
