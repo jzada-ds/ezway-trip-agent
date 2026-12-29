@@ -82,15 +82,15 @@ def test_titles_and_paragraphs_open_in_hebrew(page):
     assert [b for letter, b in firsts if letter.isascii()] == []
 
 
-def test_the_film_is_on_the_full_page():
-    text = EXTENDED.read_text("utf-8")
-    (film,) = {x for x in links(text) if x.endswith(".mp4")}
-    assert (EXTENDED.parent / film).stat().st_size < 10_000_000
+@pytest.mark.parametrize("page", [PROJECT / "README.md", EXTENDED])
+def test_the_film_is_on_both_pages(page):
+    (film,) = {x for x in links(page.read_text("utf-8")) if x.endswith(".mp4")}
+    assert (page.parent / film).stat().st_size < 10_000_000
 
 
 def test_the_front_page_is_a_few_lines_that_lead_to_the_project_page():
     front = (SOLUTION.parent / "README.md").read_text("utf-8")
-    assert "your_solution/yourProjectCode/README.md#איך-מריצים" in front
+    assert "your_solution/yourProjectCode/docs/README-extended.md" in links(front)
     assert "![" not in front
     assert len([x for x in front.splitlines() if x.strip() and not x.startswith("<")]) <= 7
 
