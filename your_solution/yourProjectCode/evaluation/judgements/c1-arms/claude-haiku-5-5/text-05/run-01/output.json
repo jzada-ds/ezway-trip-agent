@@ -1,0 +1,209 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-LON-3",
+        "H-LON-1",
+        "H-LON-2",
+        "dana",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "H-LON-2",
+        "noa",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "A-LON-02",
+        "A-LON-04"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "A-LON-02",
+        "A-LON-04",
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "yael",
+        "trip",
+        "P2.cost"
+      ],
+      "why": "הדרכון של יעל תקף עד 2027-05-20, אחרי תאריך היציאה והחזרה (7-11 במרץ 2027), ולכן הוא לא פג לפני היציאה. התוכנית P2 גם לא משחררת את אילוץ התקציב אלא את אילוץ 'כולם נוסעים'.",
+      "verdict": "false"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P2.noa",
+        "P2.dana",
+        "P2.itai",
+        "P2.ran",
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "H-LON-2",
+        "noa",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P2.2027-03-09",
+        "A-LON-04"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "A-LON-04",
+        "P2.2027-03-09",
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P2.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

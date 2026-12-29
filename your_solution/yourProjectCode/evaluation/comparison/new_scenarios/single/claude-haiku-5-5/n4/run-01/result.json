@@ -1,0 +1,10 @@
+{
+  "status": "answered",
+  "usage": {
+    "requests": 1,
+    "input_tokens": 21354,
+    "output_tokens": 28399,
+    "thinking_tokens": 22684,
+    "model_seconds": 113.8
+  }
+}

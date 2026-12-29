@@ -1,0 +1,200 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-ETH-03",
+        "P1.dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "A-ETH-03",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "T-ETH-R1",
+        "T-ETH-R2",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "T-ETH-R2",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "T-ETH-R1",
+        "T-ETH-R2"
+      ],
+      "finding": "הכללה 'מוקדם מאוד' אינה נתמכת בעובדות. העובדה היא שהטיסה של 12:30 דורשת יציאה עד 09:00, והטיסה בערב דורשת יציאה עד 16:00. ההפרש הוא כשבע שעות, אבל אין בעובדות מדד ל'מוקדם מאוד'.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "T-ETH-R2"
+      ],
+      "finding": "הבוקר ביום חמישי תפוס בשנורקלינג 08:30-11:30, ולכן אין בוקר פנוי אחרי השנורקלינג. הזמן הפנוי שנוצר הוא אחה\"צ, מ-11:30 עד יציאה עד 16:00. הנימוק נכון לגבי הזמן הפנוי, אבל המילה 'בוקר' שגויה.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "P1.cost",
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.ran",
+        "P1.cost",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-08",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "A-ETH-01",
+        "A-ETH-02",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.2027-03-07",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "דנה לא מקבלת שום פעילות ביום רביעי בין 09:00 ל-12:00, ואחרי ארוחת הצהריים (13:30) אין לה כלום. אף אחד לא רשם את זה בנימוקים. מטייל שנשאר בלי פעילות במשך חצי יום מאושר בלי שהמארגנת יודעת על כך.",
+      "fact_ids": [
+        "P1.2027-03-10",
+        "P1.dana"
+      ]
+    },
+    {
+      "text": "איתי הוא המשתתף היחיד בשתי פעילויות חיי הלילה, בר ומועדון 'אלמוג' ביום ראשון וברים בטיילת ביום שני. הנימוק לרצון 'חיי לילה' לא מזכיר שהוא הולך לבד, והמארגנת צריכה לדעת את זה.",
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.2027-03-07",
+        "P1.2027-03-08"
+      ]
+    }
+  ]
+}

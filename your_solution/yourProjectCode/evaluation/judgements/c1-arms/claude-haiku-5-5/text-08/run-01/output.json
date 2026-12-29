@@ -1,0 +1,323 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "ways_out",
+        "P1.cost",
+        "P2.cost",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P2.cost",
+        "ATH",
+        "yael: תוקף דרכון 2027-05-20",
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P3.cost",
+        "ETH",
+        "P3.2027-03-09",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "budget",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "LON",
+        "budget",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "noa: רצונות שקט, טבע",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-LON-2: שקט כן",
+        "H-LON-3: שקט לא"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "H-LON-2: 18 מדרגות",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "itai: רצונות חיי לילה",
+        "A-LON-08: 14 מדרגות, שקט לא",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.2027-03-07",
+        "A-LON-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "A-LON-08: 14 מדרגות",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "noa: רצונות שקט, טבע",
+        "H-ATH-1: שקט לא",
+        "H-ATH-2: שקט לא",
+        "H-ATH-3: שקט לא"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P2.noa",
+        "H-ATH-2: שקט לא"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "H-ATH-1: שקט לא",
+        "H-ATH-2: שקט לא",
+        "H-ATH-3: שקט לא"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "dana: מגבלת מדרגות עד 10",
+        "A-ATH-01: 220 מדרגות",
+        "A-ATH-03: 14 מדרגות"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P2.2027-03-09",
+        "P2.2027-03-10",
+        "A-ATH-02",
+        "A-ATH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "A-ATH-01: 220 מדרגות",
+        "A-ATH-03: 14 מדרגות",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "ATH",
+        "yael: תוקף דרכון 2027-05-20",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "ATH]: נדרש תוקף עד 2027-06-11",
+        "yael: תוקף דרכון 2027-05-20"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "ATH",
+        "yael: תוקף דרכון 2027-05-20"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "trip: אילת ETH בחו\"ל לא",
+        "ways_out: abroad_only",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "ETH: בחו\"ל לא",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "P1.cost]: חריגה מהתקציב",
+        "ATH]: דרכון של יעל לא מספיק",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "A-ETH-03: 40 מדרגות",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [
+        "P3.2027-03-09",
+        "A-ETH-01",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "A-ETH-03: 40 מדרגות",
+        "dana: מגבלת מדרגות עד 10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "noa: רצונות שקט, טבע",
+        "A-ETH-07: שקט לא"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "P3.2027-03-07",
+        "A-ETH-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "A-ETH-07: שקט לא",
+        "noa: רצונות שקט, טבע"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

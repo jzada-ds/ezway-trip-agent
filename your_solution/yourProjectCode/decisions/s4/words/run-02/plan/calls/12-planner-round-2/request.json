@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "billing": "subscription",
+  "code_sha256": "f218e68fa7a40b389661a1e99ebf0b362ffd778e24322cfa4a58229591ca2cf2",
+  "agent": "planner",
+  "settings": {
+    "max_tokens": 48000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-29T12:24:44.614233+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "json_blocks": 1,
+  "status": "feasible",
+  "destination": "ETH",
+  "official_failures": [],
+  "official_warnings": [],
+  "gap_findings": [],
+  "computed": {
+    "total": 17940,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 8400,
+      "activities": 6740,
+      "documents": 0,
+      "local_transport": 0
+    },
+    "per_traveler": {
+      "noa": 3650,
+      "dana": 3650,
+      "itai": 3540,
+      "ran": 3250,
+      "yael": 3850
+    }
+  },
+  "activities": 13,
+  "idle_full_days": {
+    "noa": [],
+    "dana": [],
+    "itai": [],
+    "ran": [],
+    "yael": []
+  }
+}

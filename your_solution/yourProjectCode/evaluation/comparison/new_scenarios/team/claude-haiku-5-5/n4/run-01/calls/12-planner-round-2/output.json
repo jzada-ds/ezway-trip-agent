@@ -1,0 +1,147 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רצתה שקט וטבע. אין לה פעילות טבע מותרת, ואין מלון שרשום כשקט.",
+      "decision": "נועה עושה את המוזיאון השקט ואוכל צמחוני. היא לא משתתפת בפעילות טבע.",
+      "reason": "מגבלת המדרגות שלה פוסלת את הר ליקבטוס ואת מקדש פוסידון. כרגע אין פעילות טבע שמתאימה לה.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "טבע"
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-05"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-02"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה לא משתתפת בפעילויות של שאר הקבוצה: האקרופוליס, פוסידון וליקבטוס.",
+      "decision": "הקבוצה מתפצלת ביום שני, ביום שלישי וביום רביעי. נועה נשארת לבד בשעות האלה.",
+      "reason": "מגבלת המדרגות שלה פוסלת את האקרופוליס, פוסידון וליקבטוס.",
+      "claims": [
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": "2027-04-12",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-05"
+          ],
+          "date": "2027-04-13",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": "2027-04-14",
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "המלון לא שקט, והמלון היחיד שנענה למגבלת המדרגות של נועה הוא מטרופוליס.",
+      "decision": "כולם לנים במטרופוליס, בשני חדרים זוגיים. נועה עם יעל, איתי עם רן.",
+      "reason": "המלון הבוטיק בפלאקה עם מדרגות מעבר למגבלה של נועה. אף מלון ברשימה לא רשום כשקט.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "A-ATH-02"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": false,
+      "item_ids": []
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ATH-08"
+      ]
+    }
+  ]
+}

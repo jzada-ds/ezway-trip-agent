@@ -1,0 +1,76 @@
+{
+    "parts": [
+      {
+        "content": "I'm going back over the last attempt, where the O4 scenario (Athens without Noa) listed her wishes as unmet with no item IDs, and the has_wish claims for Noa were also left empty. That's what got flagged. I need to fix the O4 wishes and claims for Noa's \"שקט\" and \"טבע\" wishes, since the error says \"שקט\" doesn't appear in the scenario.\n\nI'm weighing whether to drop Noa from the O4 wishes, since the error says her \"שקט\" wish isn't in the scenario because she isn't traveling there. Keeping her in the tradeoff but dropping her from the wishes list would break the rule that every traveler's wishes are recorded. Replacing O4 with another alternative and keeping at least two options seems the simplest fix, though I'd need to recheck O1 and O3 before I return the full response.\n\nI'm weighing whether to re-quote O1 and O3 to confirm their prices, since the question has to use priced numbers from quote_draft and only two alternatives will remain after dropping O4. Checking the O1 draft for any remaining issues would take a while, so re-quoting both in parallel looks like the practical route.\n\nI'm checking the O1 draft for any leftover problems, since Itai's Athens slot and Noa's passport renewal both need to line up. Eilat (O3) is the other option and includes everyone, so I'll re-quote O1 and O3 to get their totals before finalizing.\n\nI'm checking the O3 narrative too: Noa's wishes are marked met, with the spa, sunset cruise and snorkeling items as support. Those look right, so I'll keep the same claims and call the quote tools to confirm the numbers.\n\n",
+        "id": null,
+        "signature": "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",
+        "provider_name": "anthropic",
+        "provider_details": null,
+        "part_kind": "thinking"
+      },
+      {
+        "tool_name": "quote_draft",
+        "args": "{\"plan\": \"O1\", \"draft\": {\"destination\":\"ATH\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"],\"transport\":[{\"transport_id\":\"T-ATH-F1\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-ATH-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}],\"lodging\":[{\"hotel_id\":\"H-ATH-2\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"dana\",\"yael\"]},{\"room_type\":\"double\",\"traveler_ids\":[\"itai\",\"ran\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"noa\"]}]}],\"visits\":[{\"date\":\"2027-06-28\",\"activity_id\":\"A-ATH-04\",\"start\":\"10:15\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ATH-06\",\"start\":\"13:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ATH-03\",\"start\":\"15:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ATH-10\",\"start\":\"18:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ATH-08\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-02\",\"start\":\"09:00\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-01\",\"start\":\"08:30\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-06\",\"start\":\"12:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-09\",\"start\":\"14:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-10\",\"start\":\"18:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ATH-08\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-05\",\"start\":\"09:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-04\",\"start\":\"10:15\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-06\",\"start\":\"14:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-10\",\"start\":\"18:00\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-07\",\"start\":\"19:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ATH-08\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ATH-09\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ATH-03\",\"start\":\"10:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ATH-06\",\"start\":\"12:45\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}]}}",
+        "tool_call_id": "toolu_014LCoUeGaWA3rMUrPSMfPhe",
+        "tool_kind": null,
+        "ui_visibility": null,
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "part_kind": "tool-call"
+      },
+      {
+        "tool_name": "quote_draft",
+        "args": "{\"plan\": \"O3\", \"draft\": {\"destination\":\"ETH\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"],\"transport\":[{\"transport_id\":\"T-ETH-F1\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-ETH-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}],\"lodging\":[{\"hotel_id\":\"H-ETH-1\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"dana\",\"yael\"]},{\"room_type\":\"double\",\"traveler_ids\":[\"itai\",\"ran\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"noa\"]}]}],\"visits\":[{\"date\":\"2027-06-28\",\"activity_id\":\"A-ETH-01\",\"start\":\"09:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ETH-06\",\"start\":\"12:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ETH-08\",\"start\":\"14:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ETH-04\",\"start\":\"17:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-28\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ETH-02\",\"start\":\"08:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ETH-06\",\"start\":\"13:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ETH-08\",\"start\":\"15:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ETH-05\",\"start\":\"18:30\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-29\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-03\",\"start\":\"09:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-01\",\"start\":\"09:00\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-09\",\"start\":\"12:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-06\",\"start\":\"12:30\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-04\",\"start\":\"17:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-06-30\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ETH-01\",\"start\":\"08:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ETH-06\",\"start\":\"12:00\",\"traveler_ids\":[\"noa\"]},{\"date\":\"2027-07-01\",\"activity_id\":\"A-ETH-05\",\"start\":\"12:00\",\"traveler_ids\":[\"dana\",\"itai\",\"ran\",\"yael\"]}]}}",
+        "tool_call_id": "toolu_01NKHU6m6KVLTxkw27iw7Hdy",
+        "tool_kind": null,
+        "ui_visibility": null,
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "part_kind": "tool-call"
+      }
+    ],
+    "usage": {
+      "input_tokens": 23422,
+      "cache_write_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 0,
+      "output_tokens": 4294,
+      "output_reasoning_tokens": 1253,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 23422,
+        "output_tokens": 4294,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": 1253
+      },
+      "cost": null
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_id": null,
+    "timestamp": "2026-12-29T12:34:52.200007Z",
+    "request_timestamp": "2026-12-29T12:34:51.163332Z",
+    "duration": "PT15.331162S",
+    "kind": "response",
+    "provider_name": "anthropic",
+    "provider_url": "https://api.anthropic.com",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "tool_use"
+    },
+    "provider_response_id": "msg_011CiW2SGhmPUxdo1gpCmWtx",
+    "finish_reason": "tool_call",
+    "run_id": null,
+    "conversation_id": null,
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }

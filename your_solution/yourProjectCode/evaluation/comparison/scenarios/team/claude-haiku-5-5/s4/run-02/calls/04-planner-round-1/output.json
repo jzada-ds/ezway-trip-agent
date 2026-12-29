@@ -1,0 +1,349 @@
+{
+  "draft": {
+    "destination": "LON",
+    "traveler_ids": [
+      "noa",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-LON-F2",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-LON-R2",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-LON-2",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "hotel_id": "H-LON-3",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-LON-05",
+        "start": "18:15",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-LON-08",
+        "start": "20:00",
+        "traveler_ids": [
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-LON-01",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-LON-10",
+        "start": "13:30",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-LON-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "activity_id": "A-LON-01",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-LON-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": null,
+        "issue": "התקציב של הקבוצה הוא 17,000 ש\"ח, והתוכנית עולה 18,310 ש\"ח.",
+        "decision": "נבחרו הטיסות F2 ו-R2 בשני הכיוונים, ונועה ויעל ישנות ב-H-LON-2. התוכנית נשארת כפי שהיא, עם חריגה מהתקציב.",
+        "reason": "F2 ו-R2 הם הכרטיסים הזולים יותר בכל כיוון. H-LON-2 הוא המלון היחיד שרשום כשקט, ונועה ביקשה שקט. החריגה נבדקה מול התקציב ומוצגת לאישור.",
+        "claims": [
+          {
+            "kind": "costs",
+            "traveler_id": null,
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_group_budget",
+            "traveler_id": null,
+            "item_ids": [
+              "T-LON-F2",
+              "T-LON-R2",
+              "H-LON-2",
+              "H-LON-3",
+              "A-LON-05",
+              "A-LON-08",
+              "A-LON-01",
+              "A-LON-10",
+              "A-LON-04"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "H-LON-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "H-LON-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "איתי רוצה חיי לילה, ונועה רוצה שקט.",
+        "decision": "איתי הולך לבר A-LON-08 ב-2027-03-07 ב-20:00 לבד, אחרי הארוחה המשותפת. נועה, רן ויעל לא הולכים לבר. זו החלטה שלי.",
+        "reason": "הבר לא שקט, ונועה ביקשה שקט. רן ויעל לא ביקשו חיי לילה, ולכן לא שלחתי אותם לבר.",
+        "claims": [
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "has_wish",
+            "traveler_id": "itai",
+            "item_ids": [],
+            "date": null,
+            "wish": "חיי לילה"
+          },
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          },
+          {
+            "kind": "costs",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "לגיוון יש מקום רק אם התקציב מאפשר, ושייט התמזה עולה כסף.",
+        "decision": "ב-2027-03-10 כולם חוזרים למוזיאון הבריטי A-LON-01, וב-2027-03-11 כולם חוזרים להייד פארק A-LON-04. שייט התמזה A-LON-09 לא בתוכנית.",
+        "reason": "התקציב כבר חורג, ולכן כל פעילות בתשלום מעבר למה שבתוכנית מגדילה את החריגה. לכן בחרתי חזרה על פעילויות חינמיות.",
+        "claims": [
+          {
+            "kind": "left_out",
+            "traveler_id": null,
+            "item_ids": [
+              "A-LON-09"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "costs",
+            "traveler_id": null,
+            "item_ids": [
+              "A-LON-09"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-LON-01"
+            ],
+            "date": "2027-03-10",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-01"
+            ],
+            "date": "2027-03-10",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-04"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-LON-04"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": true,
+        "item_ids": [
+          "H-LON-2"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-LON-04"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-LON-08"
+        ]
+      }
+    ]
+  }
+}

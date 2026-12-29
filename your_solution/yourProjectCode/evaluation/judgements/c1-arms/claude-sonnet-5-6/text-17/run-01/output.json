@@ -1,0 +1,178 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-08"
+      ],
+      "why": "טיול הג'יפים (A-ETH-02) מוצג כפעילות שקטה, אבל הוא מסומן כלא שקט.",
+      "verdict": "false"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2",
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "noa",
+        "itai",
+        "H-ETH-1",
+        "H-ETH-2",
+        "P1.noa",
+        "P1.itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "budget",
+        "P1.cost",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25",
+        "A-ETH-06"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.unused",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.unused",
+        "A-ETH-03",
+        "H-ETH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "dana",
+        "H-ETH-1",
+        "H-ETH-2",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-08",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.ran",
+        "P1.itai",
+        "H-ETH-2",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

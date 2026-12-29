@@ -1,0 +1,306 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "A-LON-08",
+        "dana",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "A-LON-08",
+        "itai",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "A-LON-08",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "dana",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "A-LON-07",
+        "A-LON-08",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "noa",
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.dana",
+        "P1.itai",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "noa",
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "H-LON-2",
+        "ran",
+        "noa"
+      ],
+      "finding": "אין עובדה שבודקת את האפשרות. יש מחיר לחדר זוגי ב-H-LON-2, אבל לא חושב מה קורה לתקציב של מי שיעבור לחדר. רן, שתקרתו 4,500 ש\"ח ונשארו לו 90 ש\"ח, לא נבדק.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "calc-1",
+        "A-LON-06",
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "calc-1",
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "itai",
+        "A-LON-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-06",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "A-LON-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "P1.cost",
+        "T-LON-F2",
+        "T-LON-R2",
+        "H-LON-2",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 26,
+      "fact_ids": [
+        "noa",
+        "A-LON-04",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 27,
+      "fact_ids": [
+        "itai",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "דנה לא מופיעה בבר ב-8 במרץ, ואין לה פעילות בערב של אותו יום. זה לא נכתב בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-08",
+        "dana"
+      ]
+    },
+    {
+      "text": "המופע בווסט אנד (A-LON-07) עם 6 מדרגות נכנס לתקרה של דנה (עד 10), ולכן דנה הייתה יכולה להשתתף בו. הנימוק על המחיר לא מזכיר שהבחירה בבר מוציאה אותה מהערב הזה.",
+      "fact_ids": [
+        "A-LON-07",
+        "dana"
+      ]
+    },
+    {
+      "text": "אם רן יעבור לחדר זוגי עם נועה ב-H-LON-2, העלות שלו עלולה לעבור את התקרה של 4,500 ש\"ח. ההצעה לשתף חדר לא בדקה את זה.",
+      "fact_ids": [
+        "ran",
+        "H-LON-2"
+      ]
+    }
+  ]
+}

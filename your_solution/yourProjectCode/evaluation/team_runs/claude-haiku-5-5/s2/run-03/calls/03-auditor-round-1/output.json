@@ -1,0 +1,266 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "P1.2027-03-13",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-03",
+        "A-ETH-04",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-08",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-13",
+        "P1.2027-03-15",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-08",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.ran",
+        "H-ETH-1",
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.unused",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "finding": "החלק הראשון נכון: דנה מוגבלת ל-10 מדרגות והמצפה יש בו 40. אבל הטענה שפיצול הקבוצה 'לא היה משתלם' לא נתמכת בעובדות: אין חישוב של עלות או תועלת לפיצול.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02",
+        "P1.2027-03-12"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביום חמישי ושבת איתי הולך לבד לאלמוג בערב, ואף אחד אחר אין לו פעילות ערב אחרי השקיעה. ארבעת האחרים נשארים בלי תוכנית, וזה לא נכתב בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-13",
+        "A-ETH-07"
+      ]
+    },
+    {
+      "text": "ביום שני אחרי 12:00 אין פעילות לאף אחד, והעזיבה מהמלון עד 16:00 לטיסה של 19:30. גם זה לא נכתב בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-15",
+        "T-ETH-R2"
+      ]
+    },
+    {
+      "text": "ליעל ולרן אין שום פעילות ערב משותפת לאורך כל הטיול, ולנועה ולדנה רק שייט השקיעה ביום חמישי. לא נכתב אם זה מכוון.",
+      "fact_ids": [
+        "P1.yael",
+        "P1.ran",
+        "P1.noa",
+        "P1.dana",
+        "A-ETH-04"
+      ]
+    }
+  ]
+}

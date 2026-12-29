@@ -1,0 +1,285 @@
+{
+  "scenario_id": "s1",
+  "status": "feasible",
+  "destination": "LON",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-LON-F1",
+      "date": "2027-03-07",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-LON-R2",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-LON-3",
+      "check_in": "2027-03-07",
+      "check_out": "2027-03-11",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-07",
+      "items": [
+        {
+          "activity_id": "A-LON-05",
+          "start": "12:00",
+          "end": "13:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-04",
+          "start": "14:00",
+          "end": "17:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-08",
+          "start": "20:00",
+          "end": "22:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "items": [
+        {
+          "activity_id": "A-LON-01",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-02",
+          "start": "13:30",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-07",
+          "start": "19:30",
+          "end": "22:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "items": [
+        {
+          "activity_id": "A-LON-10",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-03",
+          "start": "14:00",
+          "end": "17:00",
+          "traveler_ids": [
+            "noa",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-09",
+          "start": "14:00",
+          "end": "16:00",
+          "traveler_ids": [
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "items": [
+        {
+          "activity_id": "A-LON-09",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-06",
+          "start": "12:30",
+          "end": "14:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-LON-05",
+          "start": "18:30",
+          "end": "20:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-LON-04",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-UK-ETA",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "budget": {
+    "total": 27700,
+    "by_category": {
+      "transport": 14000,
+      "lodging": 5680,
+      "activities": 5895,
+      "documents": 375,
+      "local_transport": 1750
+    }
+  },
+  "tradeoffs": [
+    {
+      "issue": "דנה לא יכולה להגיע למגדל לונדון בגלל מגבלת המדרגות שלה.",
+      "decision": "ביום השלישי דנה הולכת לשייט בתמזה, והשאר הולכים למגדל.",
+      "reason": "מגבלת המדרגות של דנה לא מאפשרת את המגדל, ולכן היא מתפצלת מהקבוצה לחצי יום."
+    },
+    {
+      "issue": "המופע בווסט אנד לא שקט, ונועה רשמה רצון לשקט.",
+      "decision": "נועה לא הולכת למופע ביום השני בערב. היא נשארת במלון, והיום שלה כולל את המוזיאון וגני קיו.",
+      "reason": "הרצון לשקט של נועה הוא הסיבה לכך שהיא לא הולכת למופע הרועש."
+    },
+    {
+      "issue": "נועה רצתה שקט, והמלון השקט היחיד לא מתאים לדנה בגלל מגבלת המדרגות שלה.",
+      "decision": "כל הקבוצה נשארת במלון הבסיסי בצ'לסי. השקט של נועה בא מהפעילויות.",
+      "reason": "המלון השקט דורש יותר מדי מדרגות לדנה, ולכן נועה מקבלת שקט וטבע מהמוזיאון, מגני קיו ומהייד פארק."
+    },
+    {
+      "issue": "איתי רצה חיי לילה, ודנה לא יכולה לבר בסוהו בגלל מגבלת המדרגות שלה.",
+      "decision": "ביום הראשון איתי הולך לבד לבר בסוהו בערב. שאר הקבוצה נשארת במלון.",
+      "reason": "חיי לילה הוא הרצון של איתי, והבר לא מתאים לדנה."
+    },
+    {
+      "issue": "טיסת הבוקר להלוך יקרה יותר לכל נוסע מטיסת אחה\"צ.",
+      "decision": "כולם טסים עם טיסת הבוקר להלוך ועם טיסת הערב לחזור.",
+      "reason": "בטיסת הבוקר יש פעילות ביום הראשון כבר בשעות היום, ולכן לא מפסידים את היום הראשון."
+    }
+  ]
+}

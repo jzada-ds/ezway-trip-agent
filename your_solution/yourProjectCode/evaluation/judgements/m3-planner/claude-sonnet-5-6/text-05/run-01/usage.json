@@ -1,0 +1,10 @@
+{
+  "requests": 1,
+  "input_tokens": 13063,
+  "output_tokens": 1642,
+  "thinking_tokens": 1058,
+  "model_seconds": 10.9,
+  "wall_seconds": 10.9,
+  "tool_calls": {},
+  "schema_retries": 0
+}

@@ -1,0 +1,363 @@
+## סיכום בעברית
+
+**תוצאה: `infeasible`.** אין תוכנית שעומדת בכל האילוצים עם כל חמשת המטיילים.
+
+**הבעיה:** הדרכון של נועה פג ב-17.6.2027, לפני תחילת הטיול (28.6.2027). הכלל מחייב כל מטייל בנפרד:
+- **אתונה (ATH):** דרכון תקף לפחות 3 חודשים אחרי היציאה.
+- **לונדון (LON):** דרכון תקף עד סוף השהות, וגם נדרש ETA.
+- **אילת (ETH):** נפסלה בגלל `abroad_only = true`.
+
+**יעד בחלופות: אתונה (ATH).** היא עומדת בכל הכללים לשאר המטיילים, אין בה מסמכים נדרשים, והעלות נמוכה מלונדון.
+
+**חישוב תקציב:**
+- חלופה א' (4 מטיילים, בלי נועה): תחבורה 5,400 + לינה 3,360 + פעילויות 5,880 + תחבורה מקומית 400 = **15,040 ש"ח**. אין תקרה אישית למשתתפים.
+- חלופה ב' (5 מטיילים, עם נועה): תחבורה 6,750 + לינה 4,620 + פעילויות 7,005 + תחבורה מקומית 500 = **18,875 ש"ח**. רן אין לו תקרה אישית (`null`), ולכן אין בעיית תקציב אישי.
+- תחבורה מקומית: 25 ש"ח לאדם ליום, לפי 4 ימי הטיול. זו הנחה שלי לגבי הספירה.
+- שני הסכומים מתחת ל-`group_budget_ils` (1,000,000).
+
+**אילוצים שנבדקו:**
+- **תחבורה:** טיסה הלוך F1 (06:30→09:15) ביום ראשון, שירות פעיל ביום שני. טיסה חזור R2 (19:30) ביום חמישי. חישוב: מלון עד 15:30 כדי להגיע לשדה בזמן. הפעילות האחרונה מסתיימת ב-14:00.
+- **הגעה:** נחיתה 09:15 + העברה 60 דק' = מלון 10:15. הפעילות הראשונה מתחילה ב-10:30.
+- **לינה:** מלון H-ATH-2 (3 מדרגות, מעלית), 3 לילות, תקרת חדרים מלאה ללא חדרים ריקים.
+- **מדרגות:** נועה (max 20) לא הולכת לאקרופוליס (220) ולא לפוסידון (34). המלון שנבחר הוא 3 מדרגות בלבד.
+- **צמחונות:** נועה משתתפת רק במסעדות עם `vegetarian_ok = true` (הטברנה והגג).
+- **שעות ופתיחה:** כל הפעילויות בתוך שעות הפתיחה ובמשך `duration_min`. בדקתי גם ימי פעילות (למשל מוזיאון האקרופוליס לא פתוח ביום שני, ולכן לא נכלל בו).
+- **חפיפות:** אין מטייל עם שתי פעילויות באותו זמן.
+
+**רצונות שלא נענו:** נועה ביקשה שקט וטבע. אין במלונות של אתונה מלון שקט שעומד במדרגות שלה, ולכן נבחר המלון הנוח ביותר מבחינת מדרגות. איתי ביקש חיי לילה, ולכן יש לו בר אחד.
+
+---
+
+```json
+{
+  "scenario_id": "n3",
+  "status": "infeasible",
+  "violated_constraints": [
+    "דרכון (נועה): הדרכון פג ב-2027-06-17, לפני תחילת הטיול (2027-06-28). ביעד ATH (אזור שנגן) נדרש תוקף של לפחות 3 חודשים אחרי היציאה. ב-LON נדרש תוקף עד סוף השהות. לכן אין יעד שבו כל המטיילים עומדים בכלל הדרכון.",
+    "יעד בחו\"ל בלבד (abroad_only): אילת (ETH) נפסלת, ולכן היעדים האפשריים הם ATH ו-LON בלבד."
+  ],
+  "question_for_human": "נועה יכולה לחדש דרכון לפני 28.06.2027, עם תוקף של לפחות 3 חודשים אחרי היציאה ל-ATH? אם כן, מומלצת חלופה ב' (כל הקבוצה, כולל נועה, עם התנאי שהדרכון יחודש לפני הטיסה). אם לא, מומלצת חלופה א' (הקבוצה יוצאת בלי נועה).",
+  "alternatives": [
+    {
+      "scenario_id": "n3",
+      "status": "feasible",
+      "relaxes": ["everyone_travels"],
+      "destination": "ATH",
+      "traveler_ids": ["dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-06-28",
+          "traveler_ids": ["dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-ATH-R2",
+          "date": "2027-07-01",
+          "traveler_ids": ["dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-06-28",
+          "check_out": "2027-07-01",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": ["dana", "itai"]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": ["ran", "yael"]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-06-28",
+          "items": [
+            {
+              "activity_id": "A-ATH-03",
+              "start": "10:30",
+              "end": "13:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "13:30",
+              "end": "15:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-08",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["itai"]
+            }
+          ]
+        },
+        {
+          "date": "2027-06-29",
+          "items": [
+            {
+              "activity_id": "A-ATH-02",
+              "start": "09:00",
+              "end": "11:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-01",
+              "start": "11:30",
+              "end": "14:30",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "14:45",
+              "end": "16:15",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-10",
+              "start": "18:00",
+              "end": "19:30",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-06-30",
+          "items": [
+            {
+              "activity_id": "A-ATH-05",
+              "start": "09:00",
+              "end": "14:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "14:30",
+              "end": "16:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-04",
+              "start": "16:30",
+              "end": "18:30",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-07-01",
+          "items": [
+            {
+              "activity_id": "A-ATH-09",
+              "start": "10:00",
+              "end": "12:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "12:30",
+              "end": "14:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 15040,
+        "by_category": {
+          "transport": 5400,
+          "lodging": 3360,
+          "activities": 5880,
+          "documents": 0,
+          "local_transport": 400
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "noa",
+          "issue": "נועה לא נוסעת בחלופה זו, כי הדרכון שלה לא עומד בדרישות היעד",
+          "decision": "התוכנית יוצאת בלעדיה, ואין לה כרטיסים, לינה או פעילויות",
+          "reason": "שחרור כלל השתתפות כל המטיילים (everyone_travels). זו החלופה היחידה שעומדת בכללי הדרכון בלי שינוי בדרכון של נועה"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי רוצה חיי לילה",
+          "decision": "בר אחד (A-ATH-08) ביום הראשון, רק לאיתי",
+          "reason": "הבילוי היחיד בחבילה שמתאים לחיי לילה הוא הבר בגזי, והוא נכלל בתוכנית"
+        }
+      ]
+    },
+    {
+      "scenario_id": "n3",
+      "status": "feasible",
+      "relaxes": ["passport"],
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-06-28",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-ATH-R2",
+          "date": "2027-07-01",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-06-28",
+          "check_out": "2027-07-01",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": ["noa", "dana"]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": ["itai", "ran"]
+            },
+            {
+              "room_type": "single",
+              "traveler_ids": ["yael"]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-06-28",
+          "items": [
+            {
+              "activity_id": "A-ATH-03",
+              "start": "10:30",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "13:30",
+              "end": "15:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-08",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["itai"]
+            }
+          ]
+        },
+        {
+          "date": "2027-06-29",
+          "items": [
+            {
+              "activity_id": "A-ATH-02",
+              "start": "09:00",
+              "end": "11:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-01",
+              "start": "11:30",
+              "end": "14:30",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "14:45",
+              "end": "16:15",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-10",
+              "start": "18:00",
+              "end": "19:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-06-30",
+          "items": [
+            {
+              "activity_id": "A-ATH-05",
+              "start": "09:00",
+              "end": "14:00",
+              "traveler_ids": ["dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "14:30",
+              "end": "16:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-04",
+              "start": "16:30",
+              "end": "18:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-07-01",
+          "items": [
+            {
+              "activity_id": "A-ATH-09",
+              "start": "10:00",
+              "end": "12:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "12:30",
+              "end": "14:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 18875,
+        "by_category": {
+          "transport": 6750,
+          "lodging": 4620,
+          "activities": 7005,
+          "documents": 0,
+          "local_transport": 500
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "noa",
+          "issue": "דרכון של נועה פג ב-2027-06-17, לפני היציאה, ולכן היא לא עומדת בכלל הדרכון של ATH",
+          "decision": "התוכנית מניחה שנועה מחדשת דרכון לפני 28.06.2027, עם תוקף של לפחות 3 חודשים אחרי היציאה. בלי חידוש, התוכנית לא ישימה",
+          "reason": "שחרור כלל הדרכון (passport) הוא החלופה היחידה שמאפשרת לכל חמשת המטיילים לנסוע יחד. זה דורש פעולה של נועה לפני הנסיעה"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט וטבע",
+          "decision": "מלון H-ATH-2 (לא שקט). כולל לינה במרכז העיר, שמתאימה למדרגות שלה (3). בפעילויות טבע: הר ליקבטוס (A-ATH-04) וסיור רגלי (A-ATH-03)",
+          "reason": "במלונות של אתונה אין מלון שקט שעומד במגבלת 20 מדרגות (H-ATH-1 עם 28 מדרגות נפסל). האקרופוליס (220 מדרגות) ומקדש פוסידון (34 מדרגות) לא מתאימים לנועה, ולכן היא לא משתתפת בהם"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי רוצה חיי לילה",
+          "decision": "בר בגזי (A-ATH-08) ביום הראשון, רק לאיתי",
+          "reason": "הבילוי היחיד בחבילה שמתאים לחיי לילה הוא הבר בגזי, והוא נכלל בתוכנית"
+        }
+      ]
+    }
+  ]
+}
+```

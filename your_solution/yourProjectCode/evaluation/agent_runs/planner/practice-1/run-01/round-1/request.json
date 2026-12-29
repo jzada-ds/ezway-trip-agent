@@ -1,0 +1,17 @@
+{
+  "agent": "planner",
+  "test": "practice-1",
+  "model": "claude-haiku-5-5",
+  "billing": "subscription",
+  "prompt_sha256": "729f78632e76e717abe3796c12a6466c90dee3a694dc7059ea29c6994b516dde",
+  "round": 1,
+  "settings": {
+    "max_tokens": 16000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-28T21:14:32.794511+00:00"
+}

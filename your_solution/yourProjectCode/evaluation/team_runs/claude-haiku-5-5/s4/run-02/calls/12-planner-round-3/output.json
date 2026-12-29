@@ -1,0 +1,201 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "itai",
+      "issue": "איתי רצה חיי לילה, ודנה לא יכולה להגיע לבר הקוקטיילים.",
+      "decision": "איתי ויעל הולכים לבר הקוקטיילים בסוהו ב-8 במרץ בשעה 20:00. דנה לא הולכת.",
+      "reason": "דנה לא יכולה להיכנס לבר בגלל מגבלת המדרגות שלה. בחרנו בבר ולא במופע בווסט אנד, כי המופע יקר יותר.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": "חיי לילה"
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "yael",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רצתה שקט, ורק מלון אחד רשום כשקט.",
+      "decision": "נועה לבד בחדר יחיד במלון הבוטיק בנוטינג היל. שאר הקבוצה במלון הלודג' בצ'לסי, בשני חדרים זוגיים.",
+      "reason": "זו החלטה שלי, לא בקשה של נועה. נועה רוצה שקט, ומלון הבוטיק בנוטינג היל הוא המלון היחיד שרשום כשקט. אפשר לשנות ולחלוק חדר זוגי במלון הבוטיק עם אחד מהאחרים, אם המארגנת רוצה.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-LON-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": null,
+          "item_ids": [
+            "H-LON-3"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "ran",
+      "issue": "רן מוגבל לתקרה אישית. מסעדת הסטייקים תעבור אותה.",
+      "decision": "רן לא הולך למסעדת הסטייקים ב-10 במרץ. שאר הפעילויות שלו נשארות בתוכנית.",
+      "reason": "עם מסעדת הסטייקים הוא יעבור את התקרה האישית שלו. הוא נשאר בתקרה עם שאר הפעילויות.",
+      "claims": [
+        {
+          "kind": "over_personal_cap",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-LON-06"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": "ran",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-LON-06"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני, ומסעדת הסטייקים לא מתאימה לצמחונים.",
+      "decision": "איתי לא הולך למסעדת הסטייקים ב-10 במרץ. הוא הולך לשוק קמדן באותו יום.",
+      "reason": "בסטייקהאוס אין אפשרות צמחונית.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-06"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-06"
+          ],
+          "date": "2027-03-10",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-10"
+          ],
+          "date": "2027-03-10",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": null,
+      "issue": "התקציב של הקבוצה לא מספיק לכרטיסים ולמלונות, והתוכנית עולה יותר.",
+      "decision": "התוכנית עולה 24,270 ש\"ח לכל הקבוצה, והיא מוגשת לאישור בחריגה.",
+      "reason": "הטיסות והלינה לבדן חורגות מהתקציב, לפני כל פעילות.",
+      "claims": [
+        {
+          "kind": "costs",
+          "traveler_id": null,
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "over_group_budget",
+          "traveler_id": null,
+          "item_ids": [
+            "T-LON-F2",
+            "T-LON-R2",
+            "H-LON-2",
+            "H-LON-3"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "H-LON-2"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-LON-04",
+        "A-LON-02"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-LON-08"
+      ]
+    }
+  ]
+}

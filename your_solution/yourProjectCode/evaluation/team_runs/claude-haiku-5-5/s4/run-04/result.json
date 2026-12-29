@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "vetoes": 0,
+  "rounds": {},
+  "plan_changed_after_veto": false,
+  "cut_answers": 0,
+  "options_open": 9,
+  "alternatives_dropped": [],
+  "error": "ModelServerError: status_code: 500, model_name: claude-haiku-5-5, body: {'type': 'error', 'error': {'type': 'api_error', 'message': '{\"draft\":{\"destination\":\"ATH\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"],\"transport\":[{\"transport_id\":\"T-ATH-F1\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-ATH-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}],\"lodging\":[{\"hotel_id\":\"H-ATH-2\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"noa\",\"dana\"]},{\"room_type\":\"double\",\"traveler_ids\":[\"itai\",\"ran\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"yael\"]}]}],\"visits\":[{\"date\":\"2027-03-07\",\"activity_id\":\"A-ATH-04\",\"start\":\"10:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-07\",\"activity_id\":\"A-ATH-09\",\"start\":\"14:00\",\"traveler_ids\":[\"noa\",\"dana\"]},{\"date\":\"2027-03-07\",\"activity_id\":\"A-ATH-08\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-ATH-01\",\"start\":\"08:30\",\"traveler_ids\":[\"noa\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-ATH-07\",\"start\":\"12:00\",\"traveler_ids\":[\"dana\",\"noa\",\"ran\",\"yael\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-ATH-06\",\"start\":\"12:00\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-09\",\"activity_id\":\"A-ATH-05\",\"start\":\"12:30\",\"traveler_ids\":[\"noa\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-09\",\"activity_id\":\"A-ATH-06\",\"start\":\"12:00\",\"traveler_ids\":[\"dana\"]},{\"date\":\"2027-03-10\",\"activity_id\":\"A-ATH-03\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-10\",\"activity_id\":\"A-ATH-10\",\"start\":\"18:00\",\"traveler_ids\":[\"dana\"]},{\"date\":\"2027-03-11\",\"activity_id\":\"A-ATH-02\",\"start\":\"09:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}]},\"narrative\":{\"tradeoffs\":[{\"issue\":\"דנה לא יכולה להיכנס לאקרופוליס, לסוניון ולסיור הרגלי בגלל מגבלת המדרגות שלה.\",\"decision\":\"דנה לא משתתפת בשלוש הפעילויות האלה. ביום שני היא אוכלת בגריל עם נועה, רן ויעל. ביום שלישי היא אוכלת לבד בטברנה. ביום רביעי היא לבד על הגג.\",\"reason\":\"בשלוש הפעילויות האלה יש הרבה יותר מדרגות ממה שדנה יכולה. הפעילויות שהיא עושה מתאימות לה.\",\"traveler_id\":\"dana\",\"claims\":[{\"kind\":\"not_allowed\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-01\",\"A-ATH-05\",\"A-ATH-03\"]},{\"kind\":\"skips\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-01\",\"A-ATH-05\",\"A-ATH-03\"]},{\"kind\":\"uses\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-07\"],\"date\":\"2027-03-08\"},{\"kind\":\"uses\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-06\"],\"date\":\"2027-03-09\"},{\"kind\":\"uses\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-10\"],\"date\":\"2027-03-10\"}]},{\"issue\":\"איתי צמחוני, ולכן לא יכול להצטרף לגריל ביום שני, בזמן שנועה, רן ויעל כן הולכים לשם.\",\"decision\":\"איתי אוכל לבד בטברנה ביום שני, בזמן שהשאר בגריל.\",\"reason\":\"הגריל לא מתאים לצמחונים, והטברנה כן.\",\"traveler_id\":\"itai\",\"claims\":[{\"kind\":\"not_allowed\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ATH-07\"]},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ATH-06\"],\"date\":\"2027-03-08\"},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ATH-07\"],\"date\":\"2027-03-08\"}]},{\"issue\":\"נועה ביקשה שקט, ואף מלון לא רשום כשקט.\",\"decision\":\"כולם נשארים במלון מטרופוליס. לנועה יש פעילויות שקטות: המוזיאון, החמאם והרכבל.\",\"reason\":\"שני המלונות האחרים לא מתאימים לדנה לפי מגבלת המדרגות שלה, ולכן המלון הזה הוא האפשרות היחידה.\",\"traveler_id\":\"noa\",\"claims\":[{\"kind\":\"has_wish\",\"traveler_id\":\"noa\",\"wish\":\"שקט\"},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"H-ATH-2\"]},{\"kind\":\"uses\",\"traveler_id\":\"dana\",\"item_ids\":[\"H-ATH-2\"]},{\"kind\":\"not_allowed\",\"traveler_id\":\"dana\",\"item_ids\":[\"H-ATH-1\",\"H-ATH-3\"]},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ATH-02\",\"A-ATH-09\",\"A-ATH-04\"]}]},{\"issue\":\"איתי רוצה חיי לילה, ואף אחד אחר לא ביקש אותם.\",\"decision\":\"איתי הולך לבד לברים בגזי ביום ראשון.\",\"reason\":\"הוא היחיד שביקש חיי לילה, והשאר לא ביקשו אותם.\",\"traveler_id\":\"itai\",\"claims\":[{\"kind\":\"has_wish\",\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\"},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ATH-08\"],\"date\":\"2027-03-07\"},{\"kind\":\"skips\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ATH-08\"],\"date\":\"2027-03-07\"},{\"kind\":\"skips\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ATH-08\"],\"date\":\"2027-03-07\"},{\"kind\":\"skips\",\"traveler_id\":\"ran\",\"item_ids\":[\"A-ATH-08\"],\"date\":\"2027-03-07\"},{\"kind\":\"skips\",\"traveler_id\":\"yael\",\"item_ids\":[\"A-ATH-08\"],\"date\":\"2027-03-07\"}]}],\"wishes\":[{\"traveler_id\":\"noa\",\"wish\":\"שקט\",\"met\":false,\"item_ids\":[\"A-ATH-02\",\"A-ATH-09\",\"A-ATH-04\"]},{\"traveler_id\":\"noa\",\"wish\":\"טבע\",\"met\":true,\"item_ids\":[\"A-ATH-04\",\"A-ATH-05\"]},{\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\",\"met\":true,\"item_ids\":[\"A-ATH-08\"]}]}}'}}",
+  "usage": {
+    "requests": 3,
+    "input_tokens": 55455,
+    "output_tokens": 46001,
+    "thinking_tokens": 41282,
+    "model_seconds": 202.0,
+    "wall_seconds": 202.5,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 1,
+      "input_tokens": 7641,
+      "output_tokens": 7324,
+      "thinking_tokens": 6456,
+      "model_seconds": 35.4,
+      "wall_seconds": 35.6,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 2,
+      "input_tokens": 47814,
+      "output_tokens": 38677,
+      "thinking_tokens": 34826,
+      "model_seconds": 166.6,
+      "wall_seconds": 166.9,
+      "schema_retries": 0
+    }
+  }
+}

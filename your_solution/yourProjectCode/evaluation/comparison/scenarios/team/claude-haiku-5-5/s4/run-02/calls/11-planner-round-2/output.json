@@ -1,0 +1,174 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "itai",
+      "issue": "איתי רוצה חיי לילה. מופע בווסט אנד יקר מדי לתקציב הקבוצה, ובר הקוקטיילים בסוהו הוא הפעילות הלילית היחידה שנכנסת בתקציב.",
+      "decision": "איתי הולך לבר הקוקטיילים בסוהו ב-7.3 וב-10.3 לבד. שאר הקבוצה לא מצטרפת.",
+      "reason": "הבר עולה מדרגות שדנה לא יכולה לעלות, ולכן היא לא מצטרפת. יעל ורן לא מצטרפים לבר.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": "חיי לילה"
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-10",
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "yael",
+          "item_ids": [
+            "A-LON-08"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה, יעל ורן נוחתים ב-17:00 ביום הראשון, ולכן הפעילות הראשונה שלהם אפשרית רק אחרי הנחיתה.",
+      "decision": "דנה, יעל ורן לא מקבלים פעילות ב-7.3. היום הזה הוא יום הגעה.",
+      "reason": "תוספת מופע בווסט אנד תעלה את הקבוצה מעל התקציב. זו החלטה שלי לא לשבץ להם פעילות ביום ההגעה.",
+      "claims": [
+        {
+          "kind": "arrives_at",
+          "traveler_id": "dana",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "arrives_at",
+          "traveler_id": "yael",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "arrives_at",
+          "traveler_id": "ran",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "left_out",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-07"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "over_group_budget",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-07"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": null,
+      "issue": "אחרי שהבר נכנס בתקציב, נשארו מעט מאוד מקום לפעילויות בתשלום, ולכן המוזיאון הבריטי, הייד פארק ושוק קמדן חוזרים בימים שונים לכל הקבוצה.",
+      "decision": "המוזיאון הבריטי, הייד פארק ושוק קמדן חוזרים בין הימים לכל הקבוצה, ואין גני קיו.",
+      "reason": "גני קיו לכל הקבוצה יעלה את הקבוצה מעל התקציב. פעילויות חופשיות הן מה שנשאר בתקציב.",
+      "claims": [
+        {
+          "kind": "over_group_budget",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-02"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-01"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-01"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-04"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-LON-04"
+          ],
+          "date": "2027-03-10",
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-LON-08"
+      ]
+    }
+  ]
+}

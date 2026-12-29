@@ -1,0 +1,215 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": null,
+      "issue": "נועה רוצה שקט, ובילויי הלילה לא שקטים. איתי רוצה חיי לילה.",
+      "decision": "נועה לא הולכת לברים בלילות של 21 וב-22 במרץ, ובלילה של 24 במרץ. איתי, דנה ויעל הולכים לברים ב-21 וב-22 במרץ. ב-24 במרץ רק איתי ויעל.",
+      "reason": "ההחלטה שלי: הברים לא שקטים, ונועה ביקשה שקט. איתי קיבל ערבי בילוי.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        },
+        {
+          "kind": "has_wish",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": "חיי לילה"
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-07"
+          ],
+          "date": "2027-03-21",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-10"
+          ],
+          "date": "2027-03-22",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-07"
+          ],
+          "date": "2027-03-21",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-10"
+          ],
+          "date": "2027-03-22",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-10"
+          ],
+          "date": "2027-03-24",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה לא יכולה לעלות מדרגות רבות. המצפה התת-ימי מלא במדרגות ספירלה.",
+      "decision": "המצפה ב-23 במרץ רק לאיתי, ליעל ולרן. דנה ונועה בספא באותו יום, ונועה לא במצפה.",
+      "reason": "מגבלת המדרגות של דנה אוסרת עליה את המצפה. נועה לא נשלחה למצפה כי הוא לא שקטים, וזו החלטה שלי.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-03"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-03"
+          ],
+          "date": "2027-03-23",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-08"
+          ],
+          "date": "2027-03-23",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-08"
+          ],
+          "date": "2027-03-23",
+          "wish": null
+        },
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני. מסעדות הבשר ביעד לא מתאימות לו.",
+      "decision": "ארוחת הצהריים היא משותפת כל יום במסעדה הצמחונית, לכל הקבוצה. כך כולם אוכלים יחד בכל יום.",
+      "reason": "איתי לא יכול לאכול במסעדות הבשר, ולכן הקבוצה נשארת במסעדה שמתאימה לו. המסעדה חוזרת כל יום, וזה ויתור על גיוון.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-05",
+            "A-ETH-09"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-21",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-22",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-23",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-24",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-25",
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-08"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-ETH-01",
+        "A-ETH-02"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ]
+    }
+  ]
+}

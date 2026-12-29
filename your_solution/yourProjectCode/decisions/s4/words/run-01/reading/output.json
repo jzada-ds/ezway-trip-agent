@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "kind": "group_budget",
+      "traveler_id": null,
+      "amount": 24000,
+      "start_date": null,
+      "end_date": null
+    }
+  ],
+  "not_covered": "ביקשת שיעל לא תצטרך לחדש את הדרכון."
+}

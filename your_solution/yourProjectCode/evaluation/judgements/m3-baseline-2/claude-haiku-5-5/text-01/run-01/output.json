@@ -1,0 +1,425 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 2,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 3,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "LON",
+        "ETH",
+        "budget"
+      ],
+      "why": "לונדון לא נפסלה (\"לא נפסל\"), והעלות המינימלית שלה, 21,305 ש\"ח, נמוכה מתקציב הקבוצה של 30,000 ש\"ח. לכן אילת אינה היעד היחיד שעומד באילוצים.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "LON",
+        "T-LON-F1",
+        "T-LON-F2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "ETH",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "T-ETH-F1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "T-ETH-R2"
+      ],
+      "why": "נכון: יציאה מהמלון עד 16:00, לא 16:30.",
+      "verdict": "false"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P1.ran",
+        "H-ETH-2",
+        "T-ETH-F1",
+        "T-ETH-R2",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.yael",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-07",
+        "trip"
+      ],
+      "why": "אין שירות בשבת אינו נכון: A-ETH-01 פתוח גם בשבת, וגם A-ETH-07 פתוח בשבת בערב. הטיול עצמו אכן לא כולל שבת.",
+      "verdict": "false"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "dana",
+        "A-ETH-03",
+        "H-ETH-3",
+        "P1.dana",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "itai",
+        "A-ETH-06",
+        "A-ETH-05",
+        "A-ETH-09",
+        "P1.itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-08",
+        "A-ETH-10",
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "T-ETH-F1",
+        "P1.2027-03-21",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-1",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "noa",
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "בתוכנית יש בילויי לילה: בר ומועדון \"אלמוג\" ב-21.3 וב-23.3, ובר הטיילת ב-22.3 (שניהם סומנו כ-nightlife).",
+      "verdict": "false"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-08",
+        "budget",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "itai",
+        "noa",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "why": "איתי אכן רוצה חיי לילה, אבל אף אחד מהמטיילים האחרים לא ביקש לנוח בערב. לנועה יש רצון לשקט וטבע בלבד, ולדנה, לרן וליעל אין רצונות כלל.",
+      "verdict": "false"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "A-ETH-07",
+        "A-ETH-10",
+        "H-ETH-2",
+        "P1.itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "itai",
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "H-ETH-2",
+        "P1.ran",
+        "P1.yael",
+        "P1.itai"
+      ],
+      "why": "רן ויעל ישנים ב-H-ETH-2, והמלון הזה מסומן כ\"רועש בערבים\". לכן השאר לא נשארים בשקט במלון, גם אם אין להם פעילויות בערב.",
+      "verdict": "false"
+    }
+  ]
+}

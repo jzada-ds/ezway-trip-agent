@@ -1,0 +1,318 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-03-15",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "A-ETH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.2027-03-12"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.2027-03-12"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.2027-03-14",
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-ETH-05",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "A-ETH-06",
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-14",
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "P1.ran",
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "ran",
+        "H-ETH-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "A-ETH-01",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-09",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "נכתב 'שאר הפעילויות סגורות בשבת', אבל A-ETH-07 ו-A-ETH-10 פתוחות בשבת בערב. הנכון: בבוקר רק השנורקל פתוח, ולכן המשפט נכון אם מצמצמים אותו לבוקר.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 26,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 27,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-08",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 28,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 29,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "נועה לא משתתפת באף פעילות ערב ביום שישי, בשבת ובראשון, ואף אחד לא כתב על כך. בשבת אחרי השנורקל אין לה תוכנית עד הערב, ובערב היא נשארת לבד בזמן שאר הקבוצה בברים.",
+      "fact_ids": [
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14",
+        "noa"
+      ]
+    },
+    {
+      "text": "ביום שני אחרי ארוחת הצהריים ב-13:30 אין פעילות לאף מטייל עד הטיסה ב-19:30, ואין על כך הערה בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-15",
+        "T-ETH-R2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.2027-03-14",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-14",
+        "A-ETH-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "dana",
+        "itai",
+        "noa",
+        "ran",
+        "P1.2027-03-12",
+        "P1.2027-03-13"
+      ],
+      "why": "דנה אין לה רצונות ברשימה, ולכן אי אפשר לומר שהבילוי בלילה מתאים לה לפי רצון שלה. איתי אכן רצה חיי לילה, נועה אכן ביקשה שקט, ורן לא משתתף באף בילוי בלילה.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P1.2027-03-12",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.2027-03-13",
+        "A-ETH-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ran",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "בתוכנית P1 ארבעה מטיילים בחדרים זוגיים ונועה בחדר יחיד, ולא חמישה. הנימוק שאחד צריך חדר יחיד נכון, כי חמישה מטיילים לא נכנסים לחדרים זוגיים בלבד.",
+      "verdict": "false"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.noa",
+        "P1.dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.ran",
+        "P1.dana",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 15,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    }
+  ]
+}

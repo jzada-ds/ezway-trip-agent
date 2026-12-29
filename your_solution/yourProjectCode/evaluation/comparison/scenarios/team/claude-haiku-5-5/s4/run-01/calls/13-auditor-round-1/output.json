@@ -1,0 +1,381 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "H-LON-2",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.dana",
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.itai",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "H-LON-2",
+        "P1.dana",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "הפסקה מציינת שנועה מקבלת חדר לבד בגלל הבקשה לשקט. העובדות מראות שהיא היחידה שביקשה שקט, אבל אין בהן כל קשר בין בקשה לשקט לבין חדר יחיד.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-LON-09",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "A-LON-02",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "A-LON-09",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "A-LON-02",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "A-LON-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "A-LON-08",
+        "dana",
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.2027-03-07",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-LON-08",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "P1.ran",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "A-LON-05",
+        "A-LON-09",
+        "P1.2027-03-07",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "A-LON-04",
+        "A-LON-01",
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "P1.ran",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "אין בעובדות שום אישור של המארגנת לחריגה. הטענה שהיא מאושרת לא נתמכת ולא נסתרת.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 26,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 27,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 28,
+      "fact_ids": [
+        "H-LON-2",
+        "P1.noa"
+      ],
+      "finding": "הטענה שהחדרים הזולים המתאימים לכל מטייל כבר נבחרו לא נכונה לנועה. חדר זוגי ב-H-LON-2 עולה 750 ש\"ח ללילה, כלומר 375 ש\"ח לאדם, לעומת 600 ש\"ח לחדר יחיד שנבחר. ב-H-LON-2 יכולים לישון איתי, רן או יעל, כי אין להם מגבלת מדרגות. לכן יש חיסכון אפשרי בלינה, והוא לא נבדק.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 29,
+      "fact_ids": [
+        "T-LON-F2",
+        "T-LON-F1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 30,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 31,
+      "fact_ids": [
+        "T-LON-F2",
+        "T-LON-F1",
+        "T-LON-R2",
+        "T-LON-R1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 32,
+      "fact_ids": [
+        "T-LON-R1",
+        "A-LON-01",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 33,
+      "fact_ids": [
+        "H-LON-2",
+        "A-LON-02",
+        "A-LON-01",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 34,
+      "fact_ids": [
+        "A-LON-02",
+        "A-LON-04",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 35,
+      "fact_ids": [
+        "A-LON-08",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביומים הרביעי והחמישי יש לכל הקבוצה פעילות אחת בלבד, בבוקר. שאר היום ריק, ואף נימוק לא מזכיר את זה.",
+      "fact_ids": [
+        "P1.2027-03-10",
+        "P1.2027-03-11"
+      ]
+    },
+    {
+      "text": "איתי מקבל את חיי הלילה שביקש רק ביום הראשון, בבר בסוהו. ביום השני עד החמישי אין לו שום פעילות לילה, ואף נימוק לא מזכיר זאת.",
+      "fact_ids": [
+        "P1.itai",
+        "A-LON-08"
+      ]
+    },
+    {
+      "text": "ביום השני נועה נשארת לבד בגני קיו בזמן שהקבוצה בשייט. זו הפרדה של הקבוצה שלא נכתבה כהחלטה מפורשת.",
+      "fact_ids": [
+        "P1.2027-03-08",
+        "A-LON-02",
+        "A-LON-09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "scenario_id": "n1",
+  "status": "feasible",
+  "destination": "ATH",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-ATH-F1",
+      "date": "2027-03-23",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ATH-R2",
+      "date": "2027-03-28",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ATH-2",
+      "check_in": "2027-03-23",
+      "check_out": "2027-03-28",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-23",
+      "items": [
+        {
+          "activity_id": "A-ATH-02",
+          "start": "11:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-08",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "items": [
+        {
+          "activity_id": "A-ATH-01",
+          "start": "08:30",
+          "end": "11:30",
+          "traveler_ids": [
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-04",
+          "start": "09:00",
+          "end": "11:00",
+          "traveler_ids": [
+            "noa",
+            "itai"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-10",
+          "start": "18:00",
+          "end": "19:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "items": [
+        {
+          "activity_id": "A-ATH-05",
+          "start": "09:00",
+          "end": "14:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-06",
+          "start": "15:00",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-08",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "items": [
+        {
+          "activity_id": "A-ATH-09",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-03",
+          "start": "14:00",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-08",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-27",
+      "items": [
+        {
+          "activity_id": "A-ATH-04",
+          "start": "09:00",
+          "end": "11:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ATH-07",
+          "start": "12:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "items": [
+        {
+          "activity_id": "A-ATH-02",
+          "start": "09:00",
+          "end": "11:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "budget": {
+    "total": 20830,
+    "by_category": {
+      "transport": 6750,
+      "lodging": 7700,
+      "activities": 5630,
+      "documents": 0,
+      "local_transport": 750
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה ביקשה שקט, ואף מלון בעיר לא רשום כשקט.",
+      "decision": "כל הקבוצה נשארת במלון H-ATH-2. נועה משתתפת בפעילויות השקטות.",
+      "reason": "שני המלונות האחרים לא מתאימים לאיתי, ו-H-ATH-2 הוא המלון היחיד שמתאים למגבלת המדרגות שלו."
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי מוגבל במדרגות, ולכן לא יכול להיכנס לאקרופוליס, לסיור הרגלי ולפוסידון.",
+      "decision": "איתי לא משתתף בשלוש הפעילויות האלה. במקומן הוא מקבל פעילויות עם מעט מדרגות או בלי מדרגות.",
+      "reason": "מגבלת המדרגות שלו."
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "ביום רביעי, האקרופוליס לא מתאים לאיתי, ונועה מבקשת טבע ושקט.",
+      "decision": "דנה, רן ויעל הולכים לאקרופוליס. נועה ואיתי הולכים להר ליקבטוס.",
+      "reason": "הר ליקבטוס מתאים לנועה לפי הרצונות שלה. זו החלטה שלי."
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "סוולקי הוא גריל שלא מתאים לצמחונים, ולכן דנה לא יכולה להשתתף בו.",
+      "decision": "איתי, רן ויעל הולכים לגריל ביום שבת. דנה לא הולכת.",
+      "reason": "דנה צמחונית."
+    }
+  ]
+}

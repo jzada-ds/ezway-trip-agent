@@ -1,0 +1,553 @@
+{
+  "draft": {
+    "destination": "ATH",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ATH-F1",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ATH-R2",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ATH-2",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "hotel_id": "H-ATH-3",
+        "rooms": [
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "itai"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-02",
+        "start": "10:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-03",
+        "start": "14:00",
+        "traveler_ids": [
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-09",
+        "start": "14:00",
+        "traveler_ids": [
+          "noa",
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-08",
+        "start": "20:30",
+        "traveler_ids": [
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-ATH-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-ATH-01",
+        "start": "13:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-ATH-06",
+        "start": "19:00",
+        "traveler_ids": [
+          "dana",
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-ATH-05",
+        "start": "09:00",
+        "traveler_ids": [
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-ATH-03",
+        "start": "14:00",
+        "traveler_ids": [
+          "noa"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-ATH-07",
+        "start": "19:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "activity_id": "A-ATH-10",
+        "start": "18:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ATH-03",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ATH-09",
+        "start": "10:00",
+        "traveler_ids": [
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ATH-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "dana"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": "dana",
+        "issue": "דנה מוגבלת במדרגות. האקרופוליס והסיור הרגלי חורגים ממגבלתה, וגם פוסידון.",
+        "decision": "דנה לא משתתפת באקרופוליס ביום השני ולא בסיור הרגלי ולא בפוסידון. ביום השני היא בהר ליקבטוס ואחר כך בטברנה עם איתי.",
+        "reason": "במקומות האלה יש יותר מדרגות ממגבלתה, ולכן היא לא יכולה להגיע אליהם.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-06"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ATH-06"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "issue": "נועה ביקשה שקט, ואף מלון לא רשום כשקט.",
+        "decision": "נועה נשארת במלון מטרופוליס בחדר זוגי עם דנה. השקט שלה מגיע מפעילויות שקטות: המוזיאון, ליקבטוס והחמאם.",
+        "reason": "מטרופוליס הוא המלון היחיד שדנה יכולה לגור בו, בגלל המדרגות.",
+        "claims": [
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "H-ATH-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-ATH-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-ATH-02"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-ATH-09"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-ATH-1"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-ATH-3"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "issue": "איתי רוצה חיי לילה, והוא צמחוני.",
+        "decision": "איתי ישן בהוסטל מונסטיראקי בחדר יחיד. שאר הקבוצה במטרופוליס. זו החלטה שלי, לא בקשה שלו.",
+        "reason": "איתי הולך לברים בערב הראשון, וזה מה שרשום אצלו. הוא ישן בחדר יחיד כי זו החלטה שלי לחלק את הלינה.",
+        "claims": [
+          {
+            "kind": "has_wish",
+            "traveler_id": "itai",
+            "item_ids": [],
+            "date": null,
+            "wish": "חיי לילה"
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "H-ATH-3"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ATH-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "H-ATH-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "H-ATH-2"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "issue": "ביום השלישי הקבוצה מתפצלת. איתי צמחוני, ולכן לא מתאים לו הגריל. נועה לבד בסיור הרגלי.",
+        "decision": "איתי הולך לפוסידון עם רן ויעל. נועה הולכת לסיור הרגלי לבד. דנה, רן ויעל הולכים לגריל.",
+        "reason": "הגריל לא מתאים לצמחונים, ודנה לא יכולה להגיע לפוסידון בגלל המדרגות.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ATH-07"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-07"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-ATH-07"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ATH-07"
+            ],
+            "date": "2027-03-09",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "dana",
+        "issue": "דנה חוזרת להר ליקבטוס ביום החמישי, אחרי שכבר הייתה בו ביום השני.",
+        "decision": "דנה הולכת שוב להר ליקבטוס בבוקר ביום החמישי.",
+        "reason": "זו החלטה שלי. אפשר לשנות אותה אם מעדיפים פעילות אחרת לדנה ביום הזה.",
+        "claims": [
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": false,
+        "item_ids": [
+          "A-ATH-02",
+          "A-ATH-04",
+          "A-ATH-09"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-ATH-04"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-ATH-08"
+        ]
+      }
+    ]
+  }
+}

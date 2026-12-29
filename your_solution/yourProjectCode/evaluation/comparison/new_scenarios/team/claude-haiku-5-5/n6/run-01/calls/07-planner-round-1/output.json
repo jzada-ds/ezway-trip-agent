@@ -1,0 +1,336 @@
+{
+  "draft": {
+    "destination": "ATH",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ATH-F1",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ]
+      },
+      {
+        "transport_id": "T-ATH-R1",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ATH-3",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-06-06",
+        "activity_id": "A-ATH-03",
+        "start": "10:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ]
+      },
+      {
+        "date": "2027-06-06",
+        "activity_id": "A-ATH-08",
+        "start": "20:30",
+        "traveler_ids": [
+          "itai",
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-06-07",
+        "activity_id": "A-ATH-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ]
+      },
+      {
+        "date": "2027-06-07",
+        "activity_id": "A-ATH-09",
+        "start": "14:00",
+        "traveler_ids": [
+          "noa",
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-06-08",
+        "activity_id": "A-ATH-02",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-06-08",
+        "activity_id": "A-ATH-03",
+        "start": "10:00",
+        "traveler_ids": [
+          "ran"
+        ]
+      },
+      {
+        "date": "2027-06-09",
+        "activity_id": "A-ATH-05",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-06-09",
+        "activity_id": "A-ATH-07",
+        "start": "12:00",
+        "traveler_ids": [
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-06-09",
+        "activity_id": "A-ATH-03",
+        "start": "10:00",
+        "traveler_ids": [
+          "ran"
+        ]
+      },
+      {
+        "date": "2027-06-10",
+        "activity_id": "A-ATH-03",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran"
+        ]
+      },
+      {
+        "date": "2027-06-10",
+        "activity_id": "A-ATH-06",
+        "start": "19:00",
+        "traveler_ids": [
+          "noa",
+          "itai"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": "noa",
+        "issue": "נועה רשמה שקט, ואף מלון ביעד לא רשום כשקט.",
+        "decision": "כל הקבוצה לנה ב-H-ATH-3. נועה ודנה בחדר זוגי, איתי ורן בחדר זוגי.",
+        "reason": "מלון H-ATH-2 היה חורג מתקציב הקבוצה. H-ATH-3 הוא המלון הזול המתאים לדנה, והוא ליד הברים ורועש. השקט של נועה נשמר בפעילויות השקטות שלה.",
+        "claims": [
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "H-ATH-3"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_group_budget",
+            "traveler_id": null,
+            "item_ids": [
+              "H-ATH-2"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "dana",
+        "issue": "דנה לא יכולה לעלות על מדרגות רבות, ולכן לא יכולה להצטרף לאקרופוליס ולפוסידון.",
+        "decision": "האקרופוליס לא בתוכנית. ביום רביעי נועה ואיתי הולכים לפוסידון, ודנה הולכת לגריל.",
+        "reason": "דנה לא יכולה לעלות על המדרגות הללו, והוספת האקרופוליס הייתה חורגת מתקציב הקבוצה.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "left_out",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_group_budget",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-06-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-06-09",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ATH-05"
+            ],
+            "date": "2027-06-09",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "ran",
+        "issue": "לרן תקרה אישית של 2,300 ש\"ח, ופעילויות בתשלום מעבר לכך היו חורגות ממנה.",
+        "decision": "רן משתתף רק בסיור הרגלי בחינם וביום בליקבטוס. בשאר הזמן הוא בסיור הרגלי.",
+        "reason": "הוא נשאר מתחת לתקרה. הוספת האקרופוליס הייתה חורגת מהתקרה שלו.",
+        "claims": [
+          {
+            "kind": "costs",
+            "traveler_id": "ran",
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_personal_cap",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": true,
+        "item_ids": [
+          "A-ATH-04",
+          "A-ATH-02",
+          "A-ATH-09"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-ATH-04",
+          "A-ATH-05"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-ATH-08"
+        ]
+      }
+    ]
+  }
+}

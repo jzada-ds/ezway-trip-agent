@@ -1,0 +1,5 @@
+# Recorded runs stay byte for byte as they were written.
+decisions/** -text
+drills/** -text
+pages/** -text
+viewer/index.html -text

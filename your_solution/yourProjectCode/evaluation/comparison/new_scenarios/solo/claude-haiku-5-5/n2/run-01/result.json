@@ -1,0 +1,30 @@
+{
+  "status": "feasible",
+  "rounds": {
+    "ATH": 1
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "options_open": 0,
+  "plan_changed_after_check": false,
+  "usage": {
+    "requests": 2,
+    "input_tokens": 37938,
+    "output_tokens": 16008,
+    "thinking_tokens": 12642,
+    "model_seconds": 66.3,
+    "wall_seconds": 66.5,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "solo": {
+      "requests": 2,
+      "input_tokens": 37938,
+      "output_tokens": 16008,
+      "thinking_tokens": 12642,
+      "model_seconds": 66.3,
+      "wall_seconds": 66.5,
+      "schema_retries": 0
+    }
+  }
+}

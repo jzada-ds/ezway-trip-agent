@@ -1,0 +1,221 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה טבע, וההר והמקדש לא מתאימים למגבלת המדרגות שלה.",
+      "decision": "נועה לא משתתפת בהר ליקבטוס ולא במקדש פוסידון. אין לה פעילות טבע בתוכנית.",
+      "reason": "הר ליקבטוס ומקדש פוסידון חורגים ממגבלת 5 המדרגות שלה.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "טבע"
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-05"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט, ואף מלון ברשימה לא רשום כשקט.",
+      "decision": "כולם לומדים במלון מטרופוליס. נועה מקבלת שקט רק במוזיאון האקרופוליס ביום שלישי.",
+      "reason": "בוטיק הפלאקה והוסטל מונסטיראקי לא מתאימים למגבלת המדרגות שלה. מטרופוליס הוא המלון היחיד שהיא יכולה להגיע אליו, והוא עם מעלית וכניסה מהרחוב.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-3"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-02"
+          ],
+          "date": "2027-04-13",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "האקרופוליס מטפס על מדרגות רבות, ונועה לא יכולה לעלות עליו.",
+      "decision": "דנה, איתי, רן ויעל הולכים לאקרופוליס בבוקר ביום שני ולסיור הרגלי אחר הצהריים. נועה נשארת בבוקר ומצטרפת לארוחת הגג בערב.",
+      "reason": "האקרופוליס חורג ממגבלת 5 המדרגות של נועה.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": "2027-04-12",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": "2027-04-12",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "טיסת החזור בבוקר דורשת יציאה מהמלון מוקדמת מאוד, ואז ביום האחרון אין פעילות. טיסת הבוקר להלוך נותנת פעילות כבר מ-10:15.",
+      "decision": "הלוך בטיסת הבוקר וחזור בטיסת הערב, לכולם.",
+      "reason": "טיסת החזור בערב מאפשרת לצאת מהמלון עד 15:30 וליהנות מהיום האחרון. טיסת הבוקר להלוך מאפשרת לצאת לפעילות כבר ב-10:15 ביום הראשון.",
+      "claims": [
+        {
+          "kind": "arrives_at",
+          "traveler_id": "dana",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "leaves_by",
+          "traveler_id": "dana",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "T-ATH-F1",
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי לא נמצא בהר ליקבטוס ביום שלישי ובחמאם וספא ביום רביעי.",
+      "decision": "איתי נשאר חופשי בשעות האלה. זו החלטה שלי, לא בקשה שלו.",
+      "reason": "לא נרשם לו רצון לטבע או לספא, ורצונו חיי לילה נענה בברים.",
+      "claims": [
+        {
+          "kind": "skips",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": "2027-04-13",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-09"
+          ],
+          "date": "2027-04-14",
+          "wish": null
+        },
+        {
+          "kind": "has_wish",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": "חיי לילה"
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-08"
+          ],
+          "date": "2027-04-14",
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": false,
+      "item_ids": [
+        "A-ATH-02"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": false,
+      "item_ids": []
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ATH-08"
+      ]
+    }
+  ]
+}

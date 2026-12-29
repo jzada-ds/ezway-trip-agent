@@ -1,0 +1,62 @@
+{
+    "parts": [
+      {
+        "content": "I need to call the StructuredOutput tool once, with valid JSON only. My earlier attempt put text ahead of the JSON, which caused the validation error. The tool parameter itself was fine, so I'll just pass the question string and skip any extra text.\n\n",
+        "id": null,
+        "signature": "CAQSgQgKEAgkGAI4AUIIdGhpbmtpbmcSDE9Vc/ycYHSvsHyv1RoMt1eFvdd0nRvG4KHWIjDjY8x1fvVRIkMbIikYgyo09iUGaizOOl2Ph5vc4T0+/XqHIBpDXLcKH8RIevdxxTcqngdr2Qb9QTovaHuhTHyJ7NdntBrN5FuxlbImx6aSRnoGXSjOg6N48FJXrMYBTA1wVF3gBR8SYmV1ns5wTLdtK2qlGIhavw2pexEHDOekT3/QuH1HRy4Ybn0Crv08BesYCFk1sf/qRmziYPMd+bLlw1RKBzxaiU4h/yrw3+Q4MAe907MjtkmdZanBq/Esu9QuQOSA7brYz406p/t/h6rdj/MXCfzDSeOQBWYEyMKGcn2wWoZio1NEeUYLnVw8+20gm9iy3H9IHTporxK06mE97rEcE8Z3VTZTrCO4vrajAKmLhcRqzp+grXtnWiUDfMBTftdqAeRxec02NdZKtzJ/f+frfJcxX9ZXbNfexiqkAFCu1IQmHID8MbxQYa2JU/T+JRWNKB3x2Hu2HaPM0b6IQe6eTTPdQKjaS4vJ5iFTsettsN+wxKFz5f7x67r8UiRBhr4mrg3c+WXusqw36hMK063miIfr1gUPsiI++lPrxR30QHnoR2q2+KBfwE19USFqYyMtmdclAtJXiA1dOdXj33dGXnPisE/JhPaZNeK3EKVLMU9slAjR8CxroMmUKeaoM0eA1DKTEsPndgXkakY3qpa+olw8ZsKLiGetFyFGiPb3y8dsytGfcGug7w4SS4+FAwhiXmQpFq4sCCS0Tgmvx5DR032kORqixuY4fjgTnuaZ87ZWJwZMK7T7+TdYALoWUbwWTjrGyHyvdcrikPEFTUKOtrekSqBoALMHhbwn6CPDCaw5qL/i8tzMD+pbynJCd3VHaYtVKq8Mpmf308SjzaGPs+WCFjNvL3P9udTrl6heH2HHycjzPviG6lmine8w4jvvAPsxTjRxx+MWwhL49KiS5iL9FWPSxz6Q44hBb0W1PwwwLAGZNu5AoeySSfVy+GJ+qehn8NpbtHmfFEAjcMNWEXZ4CYvWYi43OAu6OIw0KMk6TzzBmRIs1eGWcozqO6oEqWuMJV5AI2CAtGMqALDMrTC+wn9UAtEMLxJlH9JBdz72LFw00Mnlvijk6p6RNzkk5/llmV57mhyNOM1nCZErFPeokaQxvvxiOS4eDFSBT3LOjOwYRrS8PemwLQm24UhxwDUMsFXWcmajNE2wbzMKJhERfV2Lh0CmMeHIQe2bEY4T5IrLQNiFm/xUDCuWMngfIn+bDy5aMLHw5oBwfqDzxRzg1rYn8xPtVQxhPC3A99rZzPhNHziDgDzDQ5Ak5gAYUB01hGJ0Mj6VbTaU0hgB",
+        "provider_name": "claude-agent",
+        "provider_details": null,
+        "part_kind": "thinking"
+      },
+      {
+        "content": "{\"question\": \"שלוש חלופות לטיול, ובכל אחת ויתור אחד:\\n\\n1. אתונה, 16,860 ש\\\"ח. צריך לחדש את הדרכון של יעל לפני היציאה. דנה לא מגיעה לאקרופוליס ולסיור הרגלי, ואיתי הולך לברים לבד.\\n2. אילת, 16,665 ש\\\"ח. מוותרים על חו\\\"ל. הטיול מתחיל באוטובוס ולא בטיסת בוקר. דנה לא מגיעה למצפה התת-ימי, ואיתי אוכל לבד במסעדה הצמחונית שלושה ערבים.\\n3. לונדון, 23,730 ש\\\"ח. חריגה של 6,730 ש\\\"ח מהתקציב. הטיסה יוצאת אחר הצהריים, והקבוצה מאבדת את הבוקר הראשון. נועה לבד בחדר.\\n\\nעל איזה ויתור תעדיפי לוותר?\"}",
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "citations": null,
+        "part_kind": "text"
+      }
+    ],
+    "usage": {
+      "input_tokens": 10149,
+      "cache_write_tokens": 3030,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 7115,
+      "output_tokens": 473,
+      "output_reasoning_tokens": 82,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 4,
+        "output_tokens": 473,
+        "cache_creation_input_tokens": 3030,
+        "cache_read_input_tokens": 7115,
+        "thinking_tokens": 82
+      },
+      "cost": null
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_id": null,
+    "timestamp": "2026-12-29T12:16:59.506108Z",
+    "request_timestamp": "2026-12-29T12:16:58.623520Z",
+    "duration": "PT2.457222S",
+    "kind": "response",
+    "provider_name": "claude-agent",
+    "provider_url": "https://claude-agent.invalid",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "end_turn"
+    },
+    "provider_response_id": "msg_011CiW15CWoVyrdMchdLvewx",
+    "finish_reason": "stop",
+    "run_id": null,
+    "conversation_id": null,
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }

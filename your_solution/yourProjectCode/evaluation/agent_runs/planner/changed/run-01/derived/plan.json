@@ -1,0 +1,227 @@
+{
+  "scenario_id": "s2",
+  "status": "feasible",
+  "destination": "ETH",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-ETH-B1",
+      "date": "2027-04-08",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-04-12",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-04-08",
+      "check_out": "2027-04-12",
+      "rooms": [
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "noa"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-04-08",
+      "check_out": "2027-04-12",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "dana",
+            "yael"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-04-08",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "13:30",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-09",
+      "items": [
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-10",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "08:30",
+          "end": "11:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:00",
+          "end": "13:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-12",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "08:30",
+          "end": "11:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "budget": {
+    "total": 13495,
+    "by_category": {
+      "transport": 2000,
+      "lodging": 8200,
+      "activities": 3295,
+      "documents": 0,
+      "local_transport": 0
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט. רק H-ETH-1 שקט, והוא יקר.",
+      "decision": "נועה לבד בחדר יחיד ב-H-ETH-1. דנה ויעל בחדר זוגי, ואיתי ורן בחדר זוגי, ב-H-ETH-2. זו החלטה שלי.",
+      "reason": "אם כולם יישנו ב-H-ETH-1, התקציב של הקבוצה יחרוג, ורן יחרוג מהתקרה האישית שלו. לכן רק נועה נשארת שם."
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט, ובר הקוקטיילים A-ETH-10 לא שקט.",
+      "decision": "נועה לא הולכת ל-A-ETH-10 בלילות חמישי, שבת וראשון. דנה, איתי, רן ויעל הולכים.",
+      "reason": "הבר רועש, ונועה ביקשה שקט. בלילות האלה אין לה פעילות בערב."
+    },
+    {
+      "issue": "שנורקלינג ביום שישי אין לו מקום בתקציב.",
+      "decision": "ביום שישי יש רק שייט השקיעה A-ETH-04 לכולם, ב-17:00. A-ETH-01 לא בתוכנית ביום שישי.",
+      "reason": "התקציב של הקבוצה כמעט מלא, ושנורקלינג נוסף לכולם יעבור אותו."
+    },
+    {
+      "issue": "טיסה בבוקר T-ETH-F1 יקרה יותר. הגעה באוטובוס היא ב-13:00.",
+      "decision": "כולם נוסעים באוטובוס T-ETH-B1 ונוחתים ב-13:00. ביום הראשון הפעילות הראשונה היא שנורקלינג A-ETH-01 ב-13:30.",
+      "reason": "טיסה בבוקר הייתה מעבירה את התקציב של הקבוצה מעבר לגבול."
+    }
+  ]
+}

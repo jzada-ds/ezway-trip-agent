@@ -1,0 +1,53 @@
+{
+  "status": "infeasible",
+  "rounds": {
+    "אילת, בלי הדרישה לחו\"ל": 1,
+    "אתונה, אחרי חידוש דרכון": 2,
+    "אתונה, בלי דנה": 2
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "vetoes": 2,
+  "plan_changed_after_veto": false,
+  "options_open": 9,
+  "alternatives_dropped": [],
+  "open_question_sha256": "4bda057f63c14957baa3098f4864458d947682789369a1ae98781f654b453817",
+  "usage": {
+    "requests": 21,
+    "input_tokens": 304958,
+    "output_tokens": 133334,
+    "thinking_tokens": 104414,
+    "model_seconds": 564.8,
+    "wall_seconds": 566.0,
+    "schema_retries": 2
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 4,
+      "input_tokens": 22005,
+      "output_tokens": 6999,
+      "thinking_tokens": 5124,
+      "model_seconds": 35.0,
+      "wall_seconds": 35.2,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 11,
+      "input_tokens": 192186,
+      "output_tokens": 92781,
+      "thinking_tokens": 74243,
+      "model_seconds": 392.3,
+      "wall_seconds": 392.9,
+      "schema_retries": 2
+    },
+    "auditor": {
+      "requests": 6,
+      "input_tokens": 90767,
+      "output_tokens": 33554,
+      "thinking_tokens": 25047,
+      "model_seconds": 137.5,
+      "wall_seconds": 137.9,
+      "schema_retries": 0
+    }
+  }
+}

@@ -1,0 +1,219 @@
+## הסבר
+
+**מסקנה: אין תוכנית שעומדת בכל האילוצים, ולכן הסטטוס הוא `infeasible`.**
+
+**יעדים שנפסלו:**
+- **אילת (ETH):** `abroad_only` הוא `true`, ואילת אינה בחו"ל.
+- **לונדון (LON):** התקציב לא מספיק גם בתוכנית הזולה ביותר. הטיסות הזולות ביותר (1,350 ש"ח לכל כיוון לכל מטייל) עולות 13,500. הלינה המינימלית (שני דאבל וסינגל ב-H-LON-3, 4 לילות) עולה 5,680. ETA לכל מטייל עולה 375. המינימום הוא 19,555 ש"ח, יותר מ-17,000.
+- **אתונה (ATH) בתוכנית מלאה עם כל המטיילים:** דרכונה של יעל פג ב-20 במאי 2027. לפי כלל אזור שנגן הדרכון צריך להיות תקף 3 חודשים אחרי היציאה, כלומר עד 11 ביוני 2027 לפי תאריך החזרה. יעל לא יכולה לעבור. בנוסף, דנה (עד 10 מדרגות) יכולה לגור רק ב-H-ATH-2 (3 מדרגות). H-ATH-1 (28) ו-H-ATH-3 (12) נפסלים עבורה.
+
+**שתי חלופות (תוכניות מלאות):**
+1. **ATH בלי יעל** (משחררת `everyone_travels`): 4 מטיילים. תקציב כולל **15,040 ש"ח**. רן: 3,910 ש"ח מתוך 4,500.
+2. **ATH עם כל 5 המטיילים** (משחררת `passport`): תקציב כולל **16,610 ש"ח**, בתוך התקציב הקבוצתי. יש לוודא מול הגורמים המוסמכים אם יעל תוכל לעבור את הגבול. זו בעיה חוקית ולא רק תקציבית.
+
+**חישוב התקציב של חלופה 1:** תחבורה 5,200 (4 × 650 × 2), לינה 4,480 (2 דאבל ב-H-ATH-2 × 560 × 4 לילות), תחבורה מקומית 500 (25 ש"ח × 5 ימים × 4), פעילויות 4,860. סה"כ 15,040.
+
+**חישוב התקציב של חלופה 2:** תחבורה 6,500, לינה 6,160 (שני דאבל ב-560 וסינגל ב-420, × 4 לילות), תחבורה מקומית 625, פעילויות 3,325. סה"כ 16,610.
+
+**אילוצים שנבדקו:** יעד בחו"ל, דרכון ומסמכים לכל מטייל, כרטיסים הלוך וחזור בימים פועלים, מיטה אחת לכל מטייל בכל לילה, מדרגות לדנה, צמחונות לאיתי, שעות פתיחה ומשך פעילות, אין פעילות לפני סוף ההעברה ביום ההגעה או אחרי יציאה לשדה ביום החזרה, אין חפיפות, תקציב קבוצתי ואישי.
+
+**הנחות:** תחבורה מקומית מחושבת לכל 5 ימי הטיול. ביום החזרה (טיסה 10:30) לא מתוכננת שום פעילות.
+
+**הערה:** אין לי כלי לכתיבת קבצים. הפלט הוא ה-JSON הבא, ואפשר לשמור אותו כ-`your_solution/outputs/trip_plan_s4.json`. יומן הריצה (`trace_s4.json`) לא נוצר.
+
+```json
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "violated_constraints": [
+    "abroad_only=true: אילת (ETH) אינה בחו״ל ולכן נפסלת",
+    "דרכון (ATH, אזור שנגן): דרכונה של יעל פג ב-2027-05-20, פחות מ-3 חודשים אחרי החזרה (2027-03-11, נדרש עד 2027-06-11). יעל לא יכולה לעבור ל-ATH",
+    "כולם חייבים להגיע: בגלל בעיית הדרכון של יעל, לא ניתן לשלב את כל המטיילים ביעד בחו״ל שמתאים לכולם",
+    "תקציב (LON): המינימום האפשרי הוא 19,555 ש״ח (טיסות 13,500 + לינה 5,680 + ETA 375), גבוה מתקציב הקבוצה של 17,000 ש״ח",
+    "מדרגות (ATH): לדנה (עד 10 מדרגות) נפסלים H-ATH-1 (28 מדרגות) ו-H-ATH-3 (12 מדרגות). נשאר רק H-ATH-2 (3 מדרגות, עם מעלית)"
+  ],
+  "question_for_human": "האם מוותרים על נסיעתה של יעל ומטיילים ל-ATH בלעדיה (תקציב 15,040 ש״ח), או שמוותרים על כלל הדרכון לאתונה עם כל 5 המטיילים (תקציב 16,610 ש״ח, בתוך התקציב, אך עם סיכון כניסה לגבול)?",
+  "alternatives": [
+    {
+      "scenario_id": "s4",
+      "status": "feasible",
+      "relaxes": ["everyone_travels"],
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        },
+        {
+          "transport_id": "T-ATH-R1",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {"room_type": "double", "traveler_ids": ["noa", "dana"]},
+            {"room_type": "double", "traveler_ids": ["itai", "ran"]}
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {"activity_id": "A-ATH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"]}
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {"activity_id": "A-ATH-04", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-09", "start": "15:00", "end": "17:00", "traveler_ids": ["noa", "dana", "itai", "ran"]}
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {"activity_id": "A-ATH-02", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"]}
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {"activity_id": "A-ATH-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa", "dana", "itai", "ran"]},
+            {"activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"]}
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 15040,
+        "by_category": {
+          "transport": 5200,
+          "lodging": 4480,
+          "activities": 4860,
+          "documents": 0,
+          "local_transport": 500
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "יעל לא יכולה לנסוע ל-ATH בגלל תוקף הדרכון",
+          "decision": "יעל לא נוסעת, והטיול מתוכנן לארבעה מטיילים",
+          "reason": "הדרכון לא עומד בכלל אזור שנגן, וויתור על everyone_travels הוא הפתרון היחיד בלי לעבור על כלל דרכון"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי רוצה חיי לילה, ונועה ודנה רוצות שקט",
+          "decision": "חיי לילה רק לאיתי ורן בימים 1, 3 ו-4. נועה ודנה נהנות מפעילויות שקטות",
+          "reason": "כל אחד מקבל את הסביבה שמתאימה לו, והתקציב נשמר"
+        }
+      ]
+    },
+    {
+      "scenario_id": "s4",
+      "status": "feasible",
+      "relaxes": ["passport"],
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-ATH-R1",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {"room_type": "double", "traveler_ids": ["noa", "dana"]},
+            {"room_type": "double", "traveler_ids": ["itai", "ran"]},
+            {"room_type": "single", "traveler_ids": ["yael"]}
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {"activity_id": "A-ATH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"]}
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {"activity_id": "A-ATH-04", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ATH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {"activity_id": "A-ATH-02", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {"activity_id": "A-ATH-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 16610,
+        "by_category": {
+          "transport": 6500,
+          "lodging": 6160,
+          "activities": 3325,
+          "documents": 0,
+          "local_transport": 625
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "דרכונה של יעל פג ב-2027-05-20, פחות מ-3 חודשים אחרי החזרה מאתונה",
+          "decision": "יעל נוסעת עם הדרכון הקיים, בכפוף לאישור מוקדם של הגורמים המוסמכים",
+          "reason": "הכלל מופר במכוון בחלופה זו, והמטיילים מתקדמים רק אם הבעיה אושרה מראש"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי רוצה חיי לילה, ונועה רוצה שקט",
+          "decision": "חיי לילה ביום הראשון לאיתי, רן ויעל. שאר הימים שקטים לכולם",
+          "reason": "נענה חלקית לשני הרצונות, והתקציב נשמר"
+        }
+      ]
+    }
+  ]
+}
+```

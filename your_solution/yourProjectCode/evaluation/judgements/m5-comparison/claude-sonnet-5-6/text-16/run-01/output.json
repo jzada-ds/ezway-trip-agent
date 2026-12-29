@@ -1,0 +1,724 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "ETH",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-11",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P2.2027-03-08",
+        "dana",
+        "A-ATH-01"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P3.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P3.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "noa",
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "itai",
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P1.2027-03-09",
+        "P1.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P1.2027-03-09",
+        "P1.2027-03-11",
+        "A-ETH-01"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P1.dana",
+        "P1.itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "noa",
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "dana",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "ran",
+        "yael",
+        "H-ETH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [
+        "T-ETH-B2",
+        "T-ETH-B1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "P1.noa",
+        "T-ETH-R2",
+        "T-ETH-B2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "T-ETH-B1",
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "T-ETH-B2",
+        "A-ETH-01",
+        "A-ETH-02"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "P1.2027-03-11",
+        "T-ETH-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "dana",
+        "A-ATH-01",
+        "A-ATH-03",
+        "A-ATH-05"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "P2.2027-03-07",
+        "P2.2027-03-08",
+        "P2.2027-03-09",
+        "P2.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "P2.2027-03-07",
+        "P2.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "dana",
+        "A-ATH-01",
+        "A-ATH-03",
+        "A-ATH-05"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "P2.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P2.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "P2.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "P2.cost",
+        "A-ATH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "T-ATH-R1",
+        "T-ATH-R2"
+      ],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "P2.noa",
+        "T-ATH-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "T-ATH-R2",
+        "P2.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 45,
+      "facts": [
+        "T-ATH-R1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 46,
+      "facts": [
+        "T-ATH-R1",
+        "T-ATH-R2",
+        "P2.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 47,
+      "facts": [
+        "P3.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 48,
+      "facts": [
+        "P3.noa",
+        "P3.dana",
+        "P3.itai",
+        "P3.ran",
+        "P3.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 49,
+      "facts": [
+        "P3.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 50,
+      "facts": [
+        "T-LON-F1",
+        "T-LON-R2",
+        "P3.2027-03-07",
+        "P3.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 51,
+      "facts": [
+        "P3.noa",
+        "H-LON-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 52,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 53,
+      "facts": [
+        "H-LON-2",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 54,
+      "facts": [
+        "P3.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 55,
+      "facts": [
+        "P3.dana",
+        "P3.ran",
+        "P3.itai",
+        "P3.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 56,
+      "facts": [
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 57,
+      "facts": [
+        "ran",
+        "P3.ran",
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 58,
+      "facts": [
+        "ran",
+        "P3.ran",
+        "A-LON-07",
+        "A-LON-08",
+        "A-LON-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 59,
+      "facts": [
+        "P3.2027-03-07",
+        "P3.2027-03-08",
+        "P3.2027-03-09",
+        "P3.2027-03-10",
+        "P3.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 60,
+      "facts": [
+        "P3.2027-03-07",
+        "P3.2027-03-08",
+        "P3.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 61,
+      "facts": [
+        "P3.ran",
+        "T-LON-F1",
+        "T-LON-R2",
+        "LON",
+        "H-LON-3",
+        "A-LON-02",
+        "A-LON-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 62,
+      "facts": [
+        "P3.ran",
+        "A-LON-07",
+        "A-LON-08",
+        "A-LON-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 63,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 64,
+      "facts": [
+        "A-LON-07",
+        "A-LON-08",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 65,
+      "facts": [
+        "P3.2027-03-07",
+        "P3.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 66,
+      "facts": [
+        "P3.2027-03-07",
+        "P3.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 67,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 68,
+      "facts": [
+        "dana",
+        "A-LON-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 69,
+      "facts": [
+        "dana",
+        "P3.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 70,
+      "facts": [
+        "ran",
+        "P3.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 71,
+      "facts": [
+        "A-LON-03",
+        "dana",
+        "P3.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 72,
+      "facts": [
+        "P3.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 73,
+      "facts": [
+        "P3.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 74,
+      "facts": [
+        "P3.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 75,
+      "facts": [
+        "dana",
+        "A-LON-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 76,
+      "facts": [
+        "P3.ran",
+        "A-LON-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

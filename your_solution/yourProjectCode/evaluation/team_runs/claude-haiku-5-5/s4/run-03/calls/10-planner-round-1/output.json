@@ -1,0 +1,340 @@
+{
+  "draft": {
+    "destination": "ATH",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ATH-F1",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ATH-R2",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ATH-2",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-02",
+        "start": "10:15",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-ATH-08",
+        "start": "20:30",
+        "traveler_ids": [
+          "itai",
+          "dana",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-ATH-04",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-ATH-01",
+        "start": "13:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-ATH-09",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "activity_id": "A-ATH-03",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "activity_id": "A-ATH-07",
+        "start": "11:00",
+        "traveler_ids": [
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ATH-06",
+        "start": "12:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": "dana",
+        "issue": "האקרופוליס (A-ATH-01) ביום שני לא מתאים לדנה בגלל מגבלת המדרגות שלה.",
+        "decision": "דנה לא משתתפת באקרופוליס ביום שני. היא נשארת עם הר ליקבטוס באותו יום.",
+        "reason": "מגבלת המדרגות של דנה לא מאפשרת את האקרופוליס.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-01"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-04"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": "dana",
+        "issue": "סיור הליכה (A-ATH-03) ביום רביעי לא מתאים לדנה. בגלל זה אין פעילות משותפת לכולם באותו יום.",
+        "decision": "נועה, איתי, רן ויעל הולכים לסיור. דנה הולכת לגריל (A-ATH-07) לבד.",
+        "reason": "מגבלת המדרגות של דנה לא מאפשרת את הסיור, והגריל מתאים לה.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": "2027-03-10",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ATH-07"
+            ],
+            "date": "2027-03-10",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-03"
+            ],
+            "date": "2027-03-10",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "כרטיס החזור בבוקר (T-ATH-R1) לא משאיר זמן לפעילות ביום חמישי.",
+        "decision": "כרטיס החזור בערב (T-ATH-R2). כולם אוכלים יחד בטברנה פלאקה בצהריים לפני הטיסה.",
+        "reason": "עם כרטיס הבוקר לא היה זמן לפעילות ביום חמישי. עם כרטיס הערב יש ארוחת צהריים משותפת לפני הטיסה.",
+        "claims": [
+          {
+            "kind": "left_out",
+            "traveler_id": null,
+            "item_ids": [
+              "T-ATH-R1"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "T-ATH-R2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "leaves_by",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-06"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "ארוחת הגג עם נוף לאקרופוליס (A-ATH-10) הייתה נחמדה לכולם, אבל היא חורגת מתקציב הקבוצה.",
+        "decision": "ארוחת הגג לא בתוכנית. הארוחה המשותפת ביום חמישי היא בטברנה פלאקה (A-ATH-06).",
+        "reason": "הוספה של ארוחת הגג לכל הקבוצה תחרוג מתקציב הקבוצה.",
+        "claims": [
+          {
+            "kind": "left_out",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-10"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_group_budget",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-10"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ATH-06"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": true,
+        "item_ids": [
+          "A-ATH-02",
+          "A-ATH-04",
+          "A-ATH-09"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-ATH-04"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-ATH-08"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-24",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.2027-03-24"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "itai",
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-24"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-03-23"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.2027-03-23",
+        "noa",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "noa",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25",
+        "P1.unused",
+        "A-ETH-05",
+        "A-ETH-09",
+        "A-ETH-06",
+        "itai"
+      ],
+      "finding": "בתוכנית אין אף מסעדה שלא מתאימה לאיתי. בכל חמשת הימים מופיעה רק A-ETH-06, שהיא צמחונית. המסעדות הלא מתאימות, A-ETH-05 ו-A-ETH-09, לא בתוכנית אלא רק קיימות ביעד. ההחלטה סבירה, אבל ההסבר לא נכון.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "itai",
+        "A-ETH-09",
+        "A-ETH-05",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-08",
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-25"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-24"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ארוחת הצהריים המשותפת היומית היא במסעדה A-ETH-06, שמסומנת כלא שקטה. נועה ביקשה שקט, ואף נימוק לא מציין שהארוחה היומית המשותפת שלה לא עומדת ברצון הזה.",
+      "fact_ids": [
+        "noa",
+        "A-ETH-06"
+      ]
+    },
+    {
+      "text": "לנועה אין פעילות מתוכננת בערבים של 22 ו-23 במרץ, ובערב של 22 היא גם לא בבר. זה לא מופיע בנימוקים, ופסקת 'ימים מלאים בלי פעילות: אין' לא מכסה ערבים.",
+      "fact_ids": [
+        "noa",
+        "P1.2027-03-22",
+        "P1.2027-03-23"
+      ]
+    }
+  ]
+}

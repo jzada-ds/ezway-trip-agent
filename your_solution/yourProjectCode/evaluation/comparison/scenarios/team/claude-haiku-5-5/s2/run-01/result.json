@@ -1,0 +1,49 @@
+{
+  "status": "feasible",
+  "rounds": {
+    "ETH": 2
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "vetoes": 1,
+  "plan_changed_after_veto": false,
+  "destinations_open": 1,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 189603,
+    "output_tokens": 58798,
+    "thinking_tokens": 46261,
+    "model_seconds": 245.8,
+    "wall_seconds": 246.1,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 2,
+      "input_tokens": 11416,
+      "output_tokens": 3253,
+      "thinking_tokens": 2514,
+      "model_seconds": 17.7,
+      "wall_seconds": 17.7,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 5,
+      "input_tokens": 125592,
+      "output_tokens": 37696,
+      "thinking_tokens": 29778,
+      "model_seconds": 155.8,
+      "wall_seconds": 155.9,
+      "schema_retries": 0
+    },
+    "auditor": {
+      "requests": 3,
+      "input_tokens": 52595,
+      "output_tokens": 17849,
+      "thinking_tokens": 13969,
+      "model_seconds": 72.3,
+      "wall_seconds": 72.5,
+      "schema_retries": 0
+    }
+  }
+}

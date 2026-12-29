@@ -1,0 +1,403 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 2,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 3,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.cost",
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "ETH",
+        "ATH",
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "ETH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.cost",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "LON",
+        "T-LON-F1",
+        "T-LON-F2",
+        "T-LON-R1",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "ETH",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "T-ETH-F1",
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "T-ETH-R2"
+      ],
+      "why": "כתוב שהיציאה מהמלון עד 16:30, אבל לפי הנתונים היא עד 16:00.",
+      "verdict": "false"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P1.noa",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P1.ran",
+        "ran",
+        "T-ETH-F1",
+        "T-ETH-R2",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "budget",
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "dana",
+        "A-ETH-03",
+        "H-ETH-3",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "itai",
+        "P1.unused",
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "T-ETH-F1",
+        "P1.2027-03-21",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "P1.noa",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23"
+      ],
+      "why": "כתוב שלא נכללו בילויי לילה, אבל בתוכנית יש בילויי לילה ב-21.3, ב-22.3 וב-23.3.",
+      "verdict": "false"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "noa",
+        "P1.noa",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "why": "כתוב שרוב הקבוצה רוצה לנוח בערב, אבל רק נועה ביקשה שקט, ולדנה, לרן וליעל אין רצונות.",
+      "verdict": "false"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.itai",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "noa",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2"
+      ],
+      "why": "כתוב שהשאר נשארים בשקט, אבל רן ויעל ישנים ב-H-ETH-2, מלון לא שקט מול הברים ורועש בערבים.",
+      "verdict": "false"
+    }
+  ]
+}

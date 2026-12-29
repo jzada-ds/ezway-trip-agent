@@ -1,0 +1,51 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "יעדים לבדיקה לפני שמזמינים משהו: אילת, אתונה, לונדון",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "נפסלו: אילת בארץ, והתרחיש דורש יעד בחו\"ל; אתונה: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11. פתוחים: לונדון",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "לונדון: מסגרת לכל מה שאינו פעילויות: 22,300 ש\"ח. נימוק הסוכן: לונדון היא היעד הפתוח היחיד שנשאר.",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "planner",
+    "action": "propose",
+    "summary": "T-LON-F1, T-LON-R2. בית בוטיק בנוטינג היל, לודג' תקציבי בצ'לסי. 6 פעילויות. 23,840 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "לבדיקה: התוכנית ו-4 נימוקים",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "אין הפרות, והנימוקים מתאימים לעובדות. הערות: 2",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית מוכנה: לונדון. T-LON-F1, T-LON-R2. בית בוטיק בנוטינג היל, לודג' תקציבי בצ'לסי. 6 פעילויות. 23,840 ש\"ח",
+    "round": 1
+  }
+]

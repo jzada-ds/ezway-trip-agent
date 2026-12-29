@@ -1,0 +1,16 @@
+{
+  "scenario": "s4",
+  "model": "claude-sonnet-5-6",
+  "billing": "subscription",
+  "code_sha256": "2eb8c302c458c769cb31369ca20b3530204705cee27f57b40d253251edb59528",
+  "agent": "auditor",
+  "settings": {
+    "max_tokens": 16000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-29T09:14:16.738032+00:00"
+}

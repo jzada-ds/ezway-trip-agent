@@ -1,0 +1,200 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "P1.cost",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "H-LON-1",
+        "H-LON-3",
+        "dana",
+        "P1.cost",
+        "LON"
+      ],
+      "why": "כתוב ש-H-LON-3 הוא המלון היחיד שמתאים לדנה ולתקציב, אבל גם H-LON-1 (2 מדרגות) מתאים לדנה, ו-P1 חורגת מהתקציב גם עם H-LON-3.",
+      "verdict": "false"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "A-LON-02",
+        "A-LON-04",
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "LON",
+        "yael",
+        "P2.cost"
+      ],
+      "why": "לונדון אינה באזור שנגן, והדרכון של יעל (עד 2027-05-20) מספיק ללונדון, כך שהוא לא פג לפני היציאה.",
+      "verdict": "false"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P2.noa",
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P2.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "A-LON-04",
+        "P2.2027-03-09",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P2.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

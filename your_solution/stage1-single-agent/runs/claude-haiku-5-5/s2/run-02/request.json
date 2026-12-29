@@ -1,0 +1,16 @@
+{
+  "scenario": "s2",
+  "model": "claude-haiku-5-5",
+  "billing": "subscription",
+  "template_sha256": "f60b8b549cfbb646cc26ada3d1410eb7de45610f4dbf18b0ac8a75902c8f3008",
+  "settings": {
+    "max_tokens": 32000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "prompt_sha256": "d539d34315958212a9fd207f1d8bf8d98bea5074ff4e65a3092ea86388f78ac6",
+  "started_at": "2026-12-28T19:27:55.868728+00:00"
+}

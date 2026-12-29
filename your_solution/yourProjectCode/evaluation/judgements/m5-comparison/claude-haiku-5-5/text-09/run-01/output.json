@@ -1,0 +1,131 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "itai",
+        "A-ETH-05"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.2027-03-23"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-23"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "A-ETH-05",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "P1.2027-03-23",
+        "P1.noa"
+      ],
+      "why": "הערב ב-A-ETH-07 (20:30) משתתפים דנה, איתי, רן ויעל, ונועה לא. לכן הוא לא ערב משותף לכל הקבוצה, ואינו מחזיר את איתי לקבוצה המלאה.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.noa",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.unused",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.unused",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

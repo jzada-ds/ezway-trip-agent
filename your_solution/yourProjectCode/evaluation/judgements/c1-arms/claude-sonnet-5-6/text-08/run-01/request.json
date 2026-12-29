@@ -1,0 +1,10 @@
+{
+  "text": "text-08",
+  "model": "claude-sonnet-5-6",
+  "billing": "subscription",
+  "settings": {
+    "max_tokens": 32000,
+    "anthropic_effort": "medium"
+  },
+  "started_at": "2026-12-29T12:37:31.591706+00:00"
+}

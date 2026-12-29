@@ -1,0 +1,219 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "noa",
+        "dana",
+        "H-LON-2"
+      ],
+      "finding": "נכתב שבמלון השקט (H-LON-2) יש יותר מדרגות ממה שנועה יכולה לעלות, אבל לנועה אין מגבלת מדרגות. המגבלה היא של דנה (עד 10 מדרגות), ו-H-LON-2 עם 18 מדרגות חורג ממנה. נועה חולקת חדר עם דנה, ולכן הסיבה האמיתית לוויתור על המלון השקט היא דנה.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.2027-03-23"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "A-LON-08",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "A-LON-05",
+        "A-LON-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-22",
+        "P1.unused"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-LON-05",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "ATH"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "ATH",
+        "LON"
+      ],
+      "finding": "נכתב שאתונה הייתה יוקרה יותר מלונדון, אבל לפי העלות המינימלית לכולם בלי פעילויות אתונה עולה 11,205 ש\"ח ולונדון 21,305 ש\"ח, כלומר אתונה זולה יותר. אתונה נפסלה בגלל תוקף הדרכון של יעל, ולא בגלל עלות.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-LON-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-24"
+      ],
+      "finding": "נכתב שיעל בשייט בתמזה, אבל בתוכנית רק נועה ודנה משתתפות בשייט, ויעל לא משתתפת.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "P1.2027-03-24"
+      ],
+      "finding": "העובדות מראות שאיתי ורן לא משתתפים בשייט, אבל אין עובדה שמציינת שהם נחים אחרי השוק. הסיבה 'נחים' לא נתמכת.",
+      "status": "unsupported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "A-LON-02",
+        "noa",
+        "P1.2027-03-23"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "A-LON-08",
+        "itai",
+        "P1.2027-03-23"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "נועה רשומה עם רצון לשקט, ואף אחד מהמלונות שבתוכנית (H-LON-1) אינו שקט. הוויתור על H-LON-2 השקט נובע ממגבלת המדרגות של דנה, ולא מוזכר בנימוקים כפשרה מול הרצון של נועה.",
+      "fact_ids": [
+        "noa",
+        "H-LON-1",
+        "dana"
+      ]
+    },
+    {
+      "text": "יעל לא משתתפת בשייט ביום רביעי, ואיתי ורן גם לא, ובאותו יום אחר הצהריים אין להם פעילות מתוכננת. אין רישום של סיבה לכך.",
+      "fact_ids": [
+        "P1.2027-03-24",
+        "P1.yael",
+        "P1.itai",
+        "P1.ran"
+      ]
+    }
+  ]
+}

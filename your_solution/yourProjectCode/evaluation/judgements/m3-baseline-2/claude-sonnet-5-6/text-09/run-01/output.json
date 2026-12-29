@@ -1,0 +1,502 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "ETH",
+        "ATH",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "LON",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "LON",
+        "T-LON-F2",
+        "T-LON-R2",
+        "ran",
+        "trip"
+      ],
+      "why": "נכתב שהתחבורה המקומית לוקחת חלק גדול מתקציבו של רן, אבל 70 ש\"ח ל-5 ימים הם 350 ש\"ח בלבד מתוך 6,000 (כ-6%).",
+      "verdict": "false"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "dana",
+        "A-LON-03",
+        "H-LON-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ETH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "ETH",
+        "LON",
+        "ATH",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.ran",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.ran",
+        "T-ETH-B1",
+        "T-ETH-R2",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "noa",
+        "P1.noa",
+        "P1.dana",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-02"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "itai",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 21,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "T-ETH-B1",
+        "T-ETH-R2",
+        "trip",
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "T-ETH-B1",
+        "T-ETH-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "P1.noa",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [
+        "P1.noa",
+        "P1.dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "dana",
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "A-ETH-03",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "itai",
+        "A-ETH-06",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "T-ETH-B1",
+        "ETH",
+        "P1.2027-03-21"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "T-ETH-R2",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 40,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 41,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 42,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "noa",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 45,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 46,
+      "facts": [
+        "P1.cost",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 47,
+      "facts": [
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 48,
+      "facts": [
+        "A-ETH-03",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 49,
+      "facts": [
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-04",
+        "A-ETH-02"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 50,
+      "facts": [
+        "dana",
+        "P1.dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 51,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 52,
+      "facts": [
+        "P1.2027-03-21",
+        "P1.2027-03-22",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "P1.2027-03-25"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 53,
+      "facts": [
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 54,
+      "facts": [
+        "itai",
+        "A-ETH-06",
+        "P1.2027-03-22"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

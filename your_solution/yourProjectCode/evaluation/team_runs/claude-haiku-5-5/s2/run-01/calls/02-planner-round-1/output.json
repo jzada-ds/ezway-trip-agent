@@ -1,0 +1,459 @@
+{
+  "draft": {
+    "destination": "ETH",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ETH-F1",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ETH-R2",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ETH-1",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "hotel_id": "H-ETH-2",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "dana",
+              "ran"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "itai"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ETH-08",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ETH-06",
+        "start": "12:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ETH-04",
+        "start": "17:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-ETH-07",
+        "start": "20:30",
+        "traveler_ids": [
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-12",
+        "activity_id": "A-ETH-02",
+        "start": "08:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-12",
+        "activity_id": "A-ETH-06",
+        "start": "13:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-12",
+        "activity_id": "A-ETH-10",
+        "start": "21:00",
+        "traveler_ids": [
+          "itai",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-13",
+        "activity_id": "A-ETH-01",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-13",
+        "activity_id": "A-ETH-07",
+        "start": "20:30",
+        "traveler_ids": [
+          "itai",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-14",
+        "activity_id": "A-ETH-03",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-14",
+        "activity_id": "A-ETH-08",
+        "start": "10:00",
+        "traveler_ids": [
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-03-14",
+        "activity_id": "A-ETH-06",
+        "start": "12:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-14",
+        "activity_id": "A-ETH-10",
+        "start": "21:00",
+        "traveler_ids": [
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-15",
+        "activity_id": "A-ETH-01",
+        "start": "09:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": null,
+        "issue": "נועה רוצה שקט, ואיתי רוצה חיי לילה. שני הרצונות לא מתיישבים באותו מלון.",
+        "decision": "נועה ויעל ישנות ב'ים סוף' (H-ETH-1). דנה, רן ואיתי ישנים ב'הטיילת' (H-ETH-2).",
+        "reason": "נועה ביקשה שקט, ו'ים סוף' הוא מלון שקט. איתי ביקש חיי לילה, וה'הטיילת' נמצאת מול הברים.",
+        "claims": [
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          },
+          {
+            "kind": "has_wish",
+            "traveler_id": "itai",
+            "item_ids": [],
+            "date": null,
+            "wish": "חיי לילה"
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "H-ETH-1"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "H-ETH-1"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-ETH-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "H-ETH-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "H-ETH-2"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "המצפה התת-ימי כולל מדרגות ספירלה רבות, יותר ממה שדנה יכולה לעלות.",
+        "decision": "דנה לא נכנסת למצפה. ביום ראשון 2027-03-14 היא בספא בזמן שהשאר במצפה.",
+        "reason": "למצפה יותר מדרגות ממה שדנה יכולה לעלות, ולכן היא לא מגיעה אליו.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ETH-03"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ETH-03"
+            ],
+            "date": "2027-03-14",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-ETH-08"
+            ],
+            "date": "2027-03-14",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ETH-03"
+            ],
+            "date": "2027-03-14",
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "איתי רוצה חיי לילה, ורוב הערבים לא מתאימים לכולם.",
+        "decision": "איתי יוצא לבד לאלמוג ביום חמישי ולבר ביום ראשון. בערב שישי ובשבת הוא עם יעל.",
+        "reason": "זו החלטה שלי: לא נרשם רצון ללילה אצל שאר הקבוצה, ולכן שיבצתי את השאר רק לערבים שבהם לא נדרש אף פריט של איתי מלבד יעל.",
+        "claims": [
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ETH-07"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ETH-07"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-ETH-10"
+            ],
+            "date": "2027-03-14",
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ETH-10"
+            ],
+            "date": "2027-03-14",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ETH-10"
+            ],
+            "date": "2027-03-12",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-ETH-07"
+            ],
+            "date": "2027-03-13",
+            "wish": null
+          },
+          {
+            "kind": "has_wish",
+            "traveler_id": "itai",
+            "item_ids": [],
+            "date": null,
+            "wish": "חיי לילה"
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "ביום שבת רוב הפעילויות סגורות, ורק השנורקלינג פתוח בשעות היום.",
+        "decision": "ביום שבת 2027-03-13 כולם בשנורקלינג בבוקר. אחר הצהריים פנוי, ובערב רק איתי ויעל.",
+        "reason": "ביום שבת סגורים הג'יפים, המצפה והמסעדות הצמחונית והדגים, כך שאין מה לשבץ בשעות היום חוץ מהשנורקלינג.",
+        "claims": [
+          {
+            "kind": "closed",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ETH-02",
+              "A-ETH-03",
+              "A-ETH-06"
+            ],
+            "date": "2027-03-13",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "A-ETH-01"
+            ],
+            "date": "2027-03-13",
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": true,
+        "item_ids": [
+          "H-ETH-1",
+          "A-ETH-04",
+          "A-ETH-08"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-ETH-01",
+          "A-ETH-02"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-ETH-07",
+          "A-ETH-10"
+        ]
+      }
+    ]
+  }
+}

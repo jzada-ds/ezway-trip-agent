@@ -1,0 +1,270 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": null,
+      "issue": "טיסת הבוקר ליום הראשון מול התקציב",
+      "decision": "כולם מגיעים באוטובוס (T-ETH-B1) ולא בטיסת הבוקר (T-ETH-F1). יום ראשון מתחיל בצהריים.",
+      "reason": "טיסת הבוקר לכולם הייתה מעלה את הסך מעבר לתקציב הקבוצה של 17,000 ש\"ח.",
+      "claims": [
+        {
+          "kind": "left_out",
+          "traveler_id": null,
+          "item_ids": [
+            "T-ETH-F1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "over_group_budget",
+          "traveler_id": null,
+          "item_ids": [
+            "T-ETH-F1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": null,
+          "item_ids": [
+            "T-ETH-B1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "arrives_at",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה והמצפה התת-ימי",
+      "decision": "דנה לא משתתפת במצפה התת-ימי ביום שלישי, והיא בספא לבד.",
+      "reason": "המצפה כולל מדרגות ספירלה מעבר למגבלת המדרגות של דנה.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-03"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-03"
+          ],
+          "date": "2027-03-09",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-08"
+          ],
+          "date": "2027-03-09",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני, והשאר אוכלים בשרים ודגים בימים שני עד רביעי",
+      "decision": "איתי אוכל לבד במסעדה הצמחונית ביום שני, שלישי ורביעי. ביום ראשון וביום חמישי כולם אוכלים יחד ב\"הפרדס\".",
+      "reason": "איתי צמחוני, ורק המסעדה הצמחונית מתאימה לו. לשאר אין סיבה לוותר על מסעדות הבשר והדגים בימים שני עד רביעי.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-05"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-09"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-09",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-10",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "yael",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "yael",
+          "item_ids": [
+            "A-ETH-06"
+          ],
+          "date": "2027-03-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-05"
+          ],
+          "date": "2027-03-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ETH-09"
+          ],
+          "date": "2027-03-09",
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "H-ETH-1"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-ETH-01",
+        "A-ETH-02"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ]
+    }
+  ]
+}

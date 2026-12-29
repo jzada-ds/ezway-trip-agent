@@ -1,0 +1,188 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.2027-06-11",
+        "calc-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "T-ETH-B2",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "calc-1",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "calc-2",
+        "P1.2027-06-11",
+        "P1.2027-06-07"
+      ],
+      "finding": "השייט לחמישה עולה 11,025 ש\"ח ולא נכנס בתקציב, אבל לא כולם עושים את אותה פעילות בכל יום: ביום שישי אין פעילות לאף אחד, ואיתי הולך לבר בערבים.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "P1.2027-06-06",
+        "P1.2027-06-10",
+        "P1.2027-06-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "calc-2",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "A-ETH-01",
+        "P1.cost",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-ETH-07",
+        "P1.noa",
+        "P1.itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-06-06",
+        "P1.2027-06-07",
+        "P1.2027-06-08",
+        "P1.2027-06-09",
+        "P1.2027-06-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "H-ETH-1",
+        "A-ETH-07",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.2027-06-07",
+        "P1.itai",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "H-ETH-1",
+        "A-ETH-01",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "A-ETH-01",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-ETH-07",
+        "P1.itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביום השישי אין פעילות לאף אחד, כולל שעות אחר הצהריים בעיר ביעד, ואף אחד לא כתב על כך.",
+      "fact_ids": [
+        "P1.2027-06-11"
+      ]
+    },
+    {
+      "text": "בערבים 1-5 רק איתי יוצא לפעילות. נועה, דנה, רן ויעל נשארים בלי תוכנית לערב, ואף אחד לא כתב את זה.",
+      "fact_ids": [
+        "P1.2027-06-06",
+        "P1.2027-06-07",
+        "P1.2027-06-08",
+        "P1.2027-06-09",
+        "P1.2027-06-10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "ETH",
+        "ATH",
+        "LON"
+      ],
+      "why": "כתוב שגם ETH מתאים לדרישת חו\"ל בלבד, אבל ETH היא אילת והיא בארץ.",
+      "verdict": "false"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "LON",
+        "trip",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "H-LON-3",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "budget",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "P2.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "dana",
+        "H-LON-3",
+        "A-LON-08"
+      ],
+      "why": "כתוב ש-A-LON-08 מתאים לפי כלל המדרגות, אבל יש בו 14 מדרגות ודנה מוגבלת ל-10.",
+      "verdict": "false"
+    },
+    {
+      "n": 19,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 20,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 21,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "budget",
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "ways_out",
+        "ATH"
+      ],
+      "why": "כתוב שאתונה לא אפשרית בלי יעל, אבל לפי העובדות בלי יעל אתונה אפשרית.",
+      "verdict": "false"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "P1.cost",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3",
+        "dana",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "A-LON-02",
+        "A-LON-04",
+        "P1.2027-03-08",
+        "P1.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "yael",
+        "LON",
+        "trip",
+        "P2.cost"
+      ],
+      "why": "הדרכון של יעל תקף עד 20.5.2027, אחרי סיום הטיול, והוא מספיק ללונדון, שאינה בשנגן לפי התוכנית. היא הוסרה בגלל התקציב ולא בגלל הדרכון.",
+      "verdict": "false"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "P2.noa",
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "P2.2027-03-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 45,
+      "facts": [
+        "A-LON-04",
+        "P2.2027-03-09",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 46,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 47,
+      "facts": [
+        "P2.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 48,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "infeasible",
+  "rounds": {
+    "אתונה, אחרי חידוש דרכון": 2,
+    "אילת, בלי הדרישה לחו\"ל": 2,
+    "אתונה, בלי נועה": 1
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "options_open": 5,
+  "plan_changed_after_check": true,
+  "problems": [
+    {
+      "round": 1,
+      "found": [
+        "אתונה, בלי נועה: הרצון 'שקט' של noa לא מופיע בתרחיש",
+        "אתונה, בלי נועה: הרצון 'טבע' של noa לא מופיע בתרחיש"
+      ]
+    }
+  ],
+  "usage": {
+    "requests": 4,
+    "input_tokens": 108443,
+    "output_tokens": 54088,
+    "thinking_tokens": 35700,
+    "model_seconds": 204.2,
+    "wall_seconds": 204.4,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "solo": {
+      "requests": 4,
+      "input_tokens": 108443,
+      "output_tokens": 54088,
+      "thinking_tokens": 35700,
+      "model_seconds": 204.2,
+      "wall_seconds": 204.4,
+      "schema_retries": 0
+    }
+  }
+}

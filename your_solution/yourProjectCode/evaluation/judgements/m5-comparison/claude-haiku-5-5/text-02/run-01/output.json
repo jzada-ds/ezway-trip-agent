@@ -1,0 +1,278 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "T-ETH-F1",
+        "T-ETH-B1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.cost",
+        "budget",
+        "T-ETH-F1",
+        "T-ETH-B1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "T-ETH-B1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.unused",
+        "T-ETH-F1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "P1.cost",
+        "budget",
+        "T-ETH-F1",
+        "T-ETH-B1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "T-ETH-B1",
+        "T-ETH-F1",
+        "P1.2027-03-11",
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "noa",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "P1.noa",
+        "P1.itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.2027-03-14",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.2027-03-14",
+        "A-ETH-03",
+        "A-ETH-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "A-ETH-08",
+        "noa",
+        "dana",
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-15",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "A-ETH-05",
+        "A-ETH-09",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "A-ETH-06",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-03",
+        "A-ETH-04",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-08",
+        "A-ETH-09",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P1.2027-03-13",
+        "A-ETH-01",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "A-ETH-02",
+        "A-ETH-03",
+        "A-ETH-04",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-08",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    }
+  ]
+}

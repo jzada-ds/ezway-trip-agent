@@ -1,0 +1,277 @@
+{
+ "scenario": "s3",
+ "draft": {
+  "destination": "LON",
+  "traveler_ids": [
+   "noa",
+   "dana",
+   "itai",
+   "ran",
+   "yael"
+  ],
+  "transport": [
+   {
+    "transport_id": "T-LON-F1",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "transport_id": "T-LON-R2",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   }
+  ],
+  "lodging": [
+   {
+    "hotel_id": "H-LON-1",
+    "rooms": [
+     {
+      "room_type": "double",
+      "traveler_ids": [
+       "noa",
+       "dana"
+      ]
+     },
+     {
+      "room_type": "double",
+      "traveler_ids": [
+       "itai",
+       "ran"
+      ]
+     },
+     {
+      "room_type": "single",
+      "traveler_ids": [
+       "yael"
+      ]
+     }
+    ]
+   }
+  ],
+  "visits": [
+   {
+    "date": "2027-03-21",
+    "activity_id": "A-LON-04",
+    "start": "12:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-22",
+    "activity_id": "A-LON-01",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-22",
+    "activity_id": "A-LON-05",
+    "start": "13:30",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-23",
+    "activity_id": "A-LON-02",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-23",
+    "activity_id": "A-LON-08",
+    "start": "20:00",
+    "traveler_ids": [
+     "itai",
+     "ran"
+    ]
+   },
+   {
+    "date": "2027-03-24",
+    "activity_id": "A-LON-10",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-24",
+    "activity_id": "A-LON-09",
+    "start": "14:00",
+    "traveler_ids": [
+     "noa",
+     "dana"
+    ]
+   },
+   {
+    "date": "2027-03-25",
+    "activity_id": "A-LON-04",
+    "start": "09:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   }
+  ]
+ },
+ "tradeoffs": [
+  {
+   "traveler_id": "noa",
+   "issue": "נועה ביקשה שקט",
+   "decision": "נועה ישנה עם דנה בקינגס קרוס",
+   "reason": "במלון השקט יש יותר מדרגות ממה שנועה יכולה לעלות",
+   "claims": [
+    {
+     "kind": "has_wish",
+     "traveler_id": "noa",
+     "wish": "שקט"
+    },
+    {
+     "kind": "uses",
+     "traveler_id": "noa",
+     "item_ids": [
+      "H-LON-1"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": "dana",
+   "issue": "הבר בסוהו",
+   "decision": "דנה לא מצטרפת לבר",
+   "reason": "בבר יש 14 מדרגות, ודנה יכולה עד 10 מדרגות",
+   "claims": [
+    {
+     "kind": "not_allowed",
+     "traveler_id": "dana",
+     "item_ids": [
+      "A-LON-08"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "ארוחות",
+   "decision": "רק ארוחה אחת משותפת בתוכנית",
+   "reason": "במסעדה ההודית יש אוכל שמתאים לאיתי",
+   "claims": [
+    {
+     "kind": "uses",
+     "item_ids": [
+      "A-LON-05"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "אתונה ירדה",
+   "decision": "בחרנו בלונדון",
+   "reason": "אתונה הייתה יוצאת יקרה יותר מלונדון",
+   "claims": [
+    {
+     "kind": "costs"
+    }
+   ]
+  },
+  {
+   "traveler_id": "yael",
+   "issue": "יעל בחדר יחיד",
+   "decision": "יעל ישנה לבד",
+   "reason": "חמישה אנשים לא מתחלקים לזוגות, אז מישהו נשאר לבד",
+   "claims": [
+    {
+     "kind": "uses",
+     "traveler_id": "yael",
+     "item_ids": [
+      "H-LON-1"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "שייט בתמזה",
+   "decision": "נועה, דנה ויעל בשייט",
+   "reason": "איתי ורן נחים אחרי השוק",
+   "claims": [
+    {
+     "kind": "uses",
+     "traveler_id": "noa",
+     "item_ids": [
+      "A-LON-09"
+     ]
+    },
+    {
+     "kind": "uses",
+     "traveler_id": "dana",
+     "item_ids": [
+      "A-LON-09"
+     ]
+    }
+   ]
+  }
+ ],
+ "wishes": [
+  {
+   "traveler_id": "noa",
+   "wish": "שקט",
+   "met": false,
+   "item_ids": []
+  },
+  {
+   "traveler_id": "noa",
+   "wish": "טבע",
+   "met": true,
+   "item_ids": [
+    "A-LON-02"
+   ]
+  },
+  {
+   "traveler_id": "itai",
+   "wish": "חיי לילה",
+   "met": true,
+   "item_ids": [
+    "A-LON-08"
+   ]
+  }
+ ]
+}

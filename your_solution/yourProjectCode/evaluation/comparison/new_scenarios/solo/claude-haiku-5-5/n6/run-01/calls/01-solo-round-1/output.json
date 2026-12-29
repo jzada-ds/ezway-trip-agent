@@ -1,0 +1,477 @@
+{
+  "alternatives": [
+    {
+      "draft": {
+        "destination": "ATH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ATH-F1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-ATH-R1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ATH-3",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "visits": [
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-03",
+            "start": "10:15",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ATH-04",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ATH-02",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-06",
+            "start": "13:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-04",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          }
+        ]
+      },
+      "narrative": {
+        "tradeoffs": [
+          {
+            "traveler_id": "noa",
+            "issue": "נועה רוצה שקט, והמלון שנבחר לא רשום כשקט.",
+            "decision": "נועה ודנה חולקות חדר זוגי במלון מונסטיראקי.",
+            "reason": "המלון מונסטיראקי הוא הזול ביותר באתונה ושומר על התקציב. לאף מלון באתונה לא רשום שקט.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "noa",
+                "item_ids": [],
+                "date": null,
+                "wish": "שקט"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "issue": "איתי רוצה חיי לילה, ובברים הוא לבד.",
+            "decision": "איתי הולך לברים לבד, בשלושה ערבים.",
+            "reason": "הברים הם פעילות חיי הלילה היחידה ברשימה של אתונה. זו החלטה שלי, והיא מתחשבת בתקציב.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "itai",
+                "item_ids": [],
+                "date": null,
+                "wish": "חיי לילה"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "skips",
+                "traveler_id": "yael",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-06",
+                "wish": null
+              }
+            ]
+          }
+        ],
+        "wishes": [
+          {
+            "traveler_id": "noa",
+            "wish": "שקט",
+            "met": false,
+            "item_ids": [
+              "A-ATH-02",
+              "A-ATH-04"
+            ]
+          },
+          {
+            "traveler_id": "noa",
+            "wish": "טבע",
+            "met": true,
+            "item_ids": [
+              "A-ATH-04"
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "wish": "חיי לילה",
+            "met": true,
+            "item_ids": [
+              "A-ATH-08"
+            ]
+          }
+        ]
+      },
+      "option": "O7"
+    },
+    {
+      "draft": {
+        "destination": "ETH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ETH-B1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-ETH-B2",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ETH-2",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "ran",
+                  "itai"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "dana",
+                  "noa"
+                ]
+              },
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "visits": [
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ETH-01",
+            "start": "13:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ETH-01",
+            "start": "08:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ETH-01",
+            "start": "08:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ETH-01",
+            "start": "08:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ETH-07",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ETH-01",
+            "start": "08:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      "narrative": {
+        "tradeoffs": [
+          {
+            "traveler_id": null,
+            "issue": "הקבוצה חורגת מהתקציב בשנורקלינג כל יום ובבר של איתי.",
+            "decision": "הטיול כולל שנורקלינג כל יום, ובערב אחד בר לאיתי, והטיול חורג מתקציב הקבוצה ועולה 11,915 ש״ח.",
+            "reason": "השנורקלינג הוא הפעילות הזולה ביותר ברשימה, ובלעדיה מישהו יישאר ביום בלי פעילות.",
+            "claims": [
+              {
+                "kind": "over_group_budget",
+                "traveler_id": null,
+                "item_ids": [
+                  "A-ETH-01",
+                  "A-ETH-07"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [
+                  "A-ETH-01",
+                  "A-ETH-07"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ETH-07"
+                ],
+                "date": "2027-06-09",
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": "noa",
+            "issue": "נועה רוצה שקט, והמלון באילת שנבחר לא שקט.",
+            "decision": "נועה נשארת במלון הטיילת עם דנה, בחדר זוגי.",
+            "reason": "המלון השקט באילת יקר יותר, ועם חמישה נוסעים החריגה מהתקציב גדלה מאוד.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "noa",
+                "item_ids": [],
+                "date": null,
+                "wish": "שקט"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "H-ETH-2"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          }
+        ],
+        "wishes": [
+          {
+            "traveler_id": "noa",
+            "wish": "שקט",
+            "met": false,
+            "item_ids": [
+              "A-ETH-01"
+            ]
+          },
+          {
+            "traveler_id": "noa",
+            "wish": "טבע",
+            "met": true,
+            "item_ids": [
+              "A-ETH-01"
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "wish": "חיי לילה",
+            "met": true,
+            "item_ids": [
+              "A-ETH-07"
+            ]
+          }
+        ]
+      },
+      "option": "O3"
+    }
+  ],
+  "question": "אפשרות אחת: אתונה בלי רן, כי הוא לא נשאר בתקרה האישית שלו. הטיול עולה 10,560 ש״ח, בתוך התקציב של 10,700 ש״ח, ונועה לא תמצא מלון שקט. אפשרות שנייה: אילת בלי הדרישה לחו״ל, עם כל החמישה. הטיול עולה 11,915 ש״ח, מעל התקציב, ונועה גם שם לא תישן במלון שקט. על מה את מעדיפה לוותר?"
+}

@@ -1,0 +1,194 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa",
+        "itai",
+        "H-ETH-1",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.itai",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.2027-03-12",
+        "A-ETH-02",
+        "A-ETH-08",
+        "A-ETH-04"
+      ],
+      "why": "כתוב שהפעילויות של נועה שקטות ככל האפשר, אבל ביום שישי היא בטיול ג'יפים לא שקט, אף שספא ושייט שקיעה השקטים היו פתוחים אז.",
+      "verdict": "false"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "P1.noa",
+        "P1.itai",
+        "H-ETH-1",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "H-ETH-1",
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "itai",
+        "P1.cost",
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "why": "כתוב שרן לא משתתף בשייט השקיעה של יום שישי, אבל בתוכנית אין שייט ביום שישי. השייט שהוא מדלג עליו, מלבד יום ראשון, הוא ביום חמישי.",
+      "verdict": "false"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.ran",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "A-ETH-03",
+        "H-ETH-3",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-08",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "T-ETH-B2",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "T-ETH-B2",
+        "T-ETH-R1",
+        "T-ETH-R2",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

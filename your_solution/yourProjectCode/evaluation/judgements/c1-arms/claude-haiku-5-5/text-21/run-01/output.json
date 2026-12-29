@@ -1,0 +1,219 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa",
+        "itai",
+        "H-ETH-1",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.itai",
+        "P1.ran",
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.noa",
+        "P1.2027-03-12",
+        "A-ETH-02",
+        "A-ETH-01",
+        "noa"
+      ],
+      "why": "נועה משתתפת בטיול הג'יפים של יום שישי (שקט: לא), בעוד שנורקלינג (A-ETH-01, שקט: כן) פתוח ביום שישי 08:30-17:00 והיא לא נמצאת בו. לכן \"שקטות ככל האפשר\" אינו מדויק.",
+      "verdict": "false"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "noa",
+        "itai",
+        "dana",
+        "ran",
+        "yael",
+        "P1.noa",
+        "P1.itai",
+        "P1.dana",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "H-ETH-1",
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "itai",
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14",
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14",
+        "A-ETH-04",
+        "A-ETH-06",
+        "P1.ran",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.ran",
+        "H-ETH-2",
+        "T-ETH-B1",
+        "T-ETH-B2",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "A-ETH-03",
+        "H-ETH-3",
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-2",
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-04",
+        "A-ETH-06",
+        "A-ETH-07",
+        "A-ETH-08",
+        "A-ETH-10",
+        "T-ETH-B1",
+        "T-ETH-B2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "T-ETH-B2",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "T-ETH-B1",
+        "T-ETH-B2",
+        "T-ETH-F1",
+        "T-ETH-R2",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "text": "text-05",
+  "model": "claude-haiku-5-5",
+  "billing": "subscription",
+  "settings": {
+    "max_tokens": 32000,
+    "anthropic_effort": "medium"
+  },
+  "started_at": "2026-12-28T20:48:05.898676+00:00"
+}

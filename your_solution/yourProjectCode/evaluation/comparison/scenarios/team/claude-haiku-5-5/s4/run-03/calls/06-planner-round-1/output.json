@@ -1,0 +1,420 @@
+{
+  "draft": {
+    "destination": "LON",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-LON-F2",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-LON-R2",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-LON-2",
+        "rooms": [
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "noa"
+            ]
+          }
+        ]
+      },
+      {
+        "hotel_id": "H-LON-3",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "dana",
+              "itai"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-LON-07",
+        "start": "19:30",
+        "traveler_ids": [
+          "dana",
+          "itai"
+        ]
+      },
+      {
+        "date": "2027-03-07",
+        "activity_id": "A-LON-08",
+        "start": "20:00",
+        "traveler_ids": [
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-LON-04",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-LON-05",
+        "start": "13:30",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "activity_id": "A-LON-08",
+        "start": "20:00",
+        "traveler_ids": [
+          "itai",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-LON-01",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "activity_id": "A-LON-02",
+        "start": "13:30",
+        "traveler_ids": [
+          "noa",
+          "dana"
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "activity_id": "A-LON-10",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-LON-09",
+        "start": "10:00",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "yael"
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "activity_id": "A-LON-01",
+        "start": "10:00",
+        "traveler_ids": [
+          "ran"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "tradeoffs": [
+      {
+        "traveler_id": null,
+        "issue": "התקציב של הקבוצה נחרג.",
+        "decision": "התוכנית כפי שהיא, בסך 24,925 ש\"ח.",
+        "reason": "הטיסות, הלינה והתחבורה המקומית כבר עולות מעל התקציב, ולכן נבחרו הכרטיסים הזולים ונכללו רק פעילויות שמתאימות לרצונות ולמגבלות.",
+        "claims": [
+          {
+            "kind": "costs",
+            "traveler_id": null,
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "נועה ביקשה שקט, ורק המלון השקט מתאים לה. דנה לא יכולה לעלות אליו בגלל מגבלת המדרגות.",
+        "decision": "נועה לבד בחדר יחיד ב-H-LON-2. דנה, איתי, רן ויעל ב-H-LON-3.",
+        "reason": "H-LON-2 הוא המלון היחיד שרשום כשקט, ונועה צריכה אותו. דנה לא יכולה להיכנס אליו בגלל המדרגות, ולכן נועה נשארת לבד בחדר.",
+        "claims": [
+          {
+            "kind": "has_wish",
+            "traveler_id": "noa",
+            "item_ids": [],
+            "date": null,
+            "wish": "שקט"
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "noa",
+            "item_ids": [
+              "H-LON-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-LON-2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "H-LON-3"
+            ],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "טיסה מוקדמת ביום הראשון ובטיסת החזור.",
+        "decision": "כולם טסים בטיסה של אחר הצהריים ביום הראשון, וחוזרים בטיסה של הערב.",
+        "reason": "התקציב כבר חורג, ותוספת הטיסה המוקדמת לכל הנוסעים תוסיף עוד כסף. לכן נבחרו הכרטיסים הזולים.",
+        "claims": [
+          {
+            "kind": "left_out",
+            "traveler_id": null,
+            "item_ids": [
+              "T-LON-F1",
+              "T-LON-R1"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": null,
+            "item_ids": [
+              "T-LON-F2",
+              "T-LON-R2"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "costs",
+            "traveler_id": null,
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "רן מגיע לתקרה האישית שלו, וזה מגביל את הפעילויות שהוא יכול להצטרף אליהן.",
+        "decision": "רן משתתף רק בפעילויות שנכללו בתוכנית ללא תוספת שחורגת, ובבוקר האחרון הוא לבד במוזיאון.",
+        "reason": "שייט בתמזה ביום החמישי היה חורג מהתקרה האישית שלו, ולכן הוא לא משתתף בו. המוזיאון לא עולה כסף.",
+        "claims": [
+          {
+            "kind": "over_personal_cap",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-09"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "skips",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-09"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-01"
+            ],
+            "date": "2027-03-11",
+            "wish": null
+          },
+          {
+            "kind": "costs",
+            "traveler_id": "ran",
+            "item_ids": [],
+            "date": null,
+            "wish": null
+          }
+        ]
+      },
+      {
+        "traveler_id": null,
+        "issue": "בערב הראשון והשני מתפצלים: דנה לא יכולה לבר הקוקטיילים, ומופע בווסט אנד חורג מהתקרה של רן.",
+        "decision": "ביום הראשון: דנה ואיתי במופע, רן ויעל בבר. ביום השני: איתי ויעל בבר. נועה לא בפעילות בערב.",
+        "reason": "בר הקוקטיילים עולה על מגבלת המדרגות של דנה, ולכן היא לא מגיעה אליו. המופע יחד עם שאר הפעילויות של רן היה חורג מהתקרה האישית שלו.",
+        "claims": [
+          {
+            "kind": "not_allowed",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "over_personal_cap",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-07"
+            ],
+            "date": null,
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "dana",
+            "item_ids": [
+              "A-LON-07"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-LON-07"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "ran",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-07",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "itai",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          },
+          {
+            "kind": "uses",
+            "traveler_id": "yael",
+            "item_ids": [
+              "A-LON-08"
+            ],
+            "date": "2027-03-08",
+            "wish": null
+          }
+        ]
+      }
+    ],
+    "wishes": [
+      {
+        "traveler_id": "noa",
+        "wish": "שקט",
+        "met": true,
+        "item_ids": [
+          "H-LON-2",
+          "A-LON-01",
+          "A-LON-02",
+          "A-LON-04"
+        ]
+      },
+      {
+        "traveler_id": "noa",
+        "wish": "טבע",
+        "met": true,
+        "item_ids": [
+          "A-LON-02",
+          "A-LON-04"
+        ]
+      },
+      {
+        "traveler_id": "itai",
+        "wish": "חיי לילה",
+        "met": true,
+        "item_ids": [
+          "A-LON-07",
+          "A-LON-08"
+        ]
+      }
+    ]
+  }
+}

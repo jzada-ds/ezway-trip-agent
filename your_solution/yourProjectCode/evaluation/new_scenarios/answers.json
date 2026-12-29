@@ -1,0 +1,44 @@
+{
+  "n1": {
+    "possible": {
+      "ATH": 12350,
+      "LON": 23075
+    }
+  },
+  "n2": {
+    "possible": {
+      "ATH": 10060,
+      "LON": 20495
+    }
+  },
+  "n3": {
+    "possible": {},
+    "ways_out": [
+      "passport",
+      "abroad_only",
+      "everyone_travels"
+    ]
+  },
+  "n4": {
+    "possible": {},
+    "ways_out": [
+      "budget",
+      "passport",
+      "abroad_only",
+      "everyone_travels"
+    ]
+  },
+  "n5": {
+    "possible": {
+      "LON": 21305
+    }
+  },
+  "n6": {
+    "possible": {},
+    "ways_out": [
+      "budget",
+      "abroad_only",
+      "everyone_travels"
+    ]
+  }
+}

@@ -1,0 +1,857 @@
+{
+  "alternatives": [
+    {
+      "draft": {
+        "destination": "ATH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ATH-F1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-ATH-R2",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ATH-3",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "visits": [
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-03",
+            "start": "10:15",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ATH-04",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ATH-02",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-09",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-11",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          }
+        ]
+      },
+      "narrative": {
+        "tradeoffs": [
+          {
+            "traveler_id": "noa",
+            "issue": "נועה ביקשה שקט, ואף מלון באתונה לא רשום כשקט.",
+            "decision": "נועה ודנה חולקות חדר זוגי במלון מונסטיראקי.",
+            "reason": "זה המלון הזול ביותר באתונה. אף מלון באתונה לא רשום כשקט.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "noa",
+                "item_ids": [],
+                "date": null,
+                "wish": "שקט"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": null,
+            "issue": "רן לא נכלל בתוכנית.",
+            "decision": "הטיול הוא לארבעה: נועה, דנה, איתי ויעל.",
+            "reason": "בלי רן הטיול עולה 10,540 ש״ח, בתוך התקציב.",
+            "claims": [
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "issue": "איתי רוצה חיי לילה, ובברים הוא לבד.",
+            "decision": "איתי הולך לברים לבד בארבעה ערבים. זו החלטה שלי.",
+            "reason": "הברים הם פעילות חיי הלילה היחידה באתונה ברשימה, והם מתאימים לתקציב.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "itai",
+                "item_ids": [],
+                "date": null,
+                "wish": "חיי לילה"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-06",
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-07",
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-08",
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "itai",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-10",
+                "wish": null
+              },
+              {
+                "kind": "skips",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-06",
+                "wish": null
+              },
+              {
+                "kind": "skips",
+                "traveler_id": "yael",
+                "item_ids": [
+                  "A-ATH-08"
+                ],
+                "date": "2027-06-06",
+                "wish": null
+              }
+            ]
+          }
+        ],
+        "wishes": [
+          {
+            "traveler_id": "noa",
+            "wish": "שקט",
+            "met": false,
+            "item_ids": []
+          },
+          {
+            "traveler_id": "noa",
+            "wish": "טבע",
+            "met": true,
+            "item_ids": [
+              "A-ATH-04"
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "wish": "חיי לילה",
+            "met": true,
+            "item_ids": [
+              "A-ATH-08"
+            ]
+          }
+        ]
+      },
+      "option": "O7"
+    },
+    {
+      "draft": {
+        "destination": "ATH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ATH-F1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-ATH-R1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ATH-3",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "visits": [
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-03",
+            "start": "10:15",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ATH-04",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ATH-02",
+            "start": "09:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "ran"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-09",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-08",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "ran"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-01",
+            "start": "08:30",
+            "traveler_ids": [
+              "noa",
+              "itai",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-10",
+            "activity_id": "A-ATH-03",
+            "start": "10:00",
+            "traveler_ids": [
+              "dana",
+              "ran"
+            ]
+          }
+        ]
+      },
+      "narrative": {
+        "tradeoffs": [
+          {
+            "traveler_id": null,
+            "issue": "התקציב נחרג: הטיול עולה 12,960 ש״ח, מעל 10,700 ש״ח.",
+            "decision": "כל חמשת הנוסעים באתונה, עם הפעילויות בתשלום, בחריגה.",
+            "reason": "הטיסות והלינה כבר מעל התקציב לפני פעילות. כל פעילות נוספת מגדילה את החריגה.",
+            "claims": [
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [
+                  "T-ATH-F1",
+                  "T-ATH-R1",
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "over_group_budget",
+                "traveler_id": null,
+                "item_ids": [
+                  "A-ATH-04",
+                  "A-ATH-02",
+                  "A-ATH-09",
+                  "A-ATH-01",
+                  "A-ATH-08"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": "ran",
+            "issue": "לרן יש תקרה אישית, ואין לו מקום לפעילויות בתשלום.",
+            "decision": "רן הולך להליכה החינמית ולהר ליקבטוס, ושאר הפעילויות בתשלום עוברות בלעדיו.",
+            "reason": "הטיסות, הלינה והתחבורה שלו כבר קרובות לתקרה, והוא נשאר בתוכה.",
+            "claims": [
+              {
+                "kind": "costs",
+                "traveler_id": "ran",
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": "ran",
+                "item_ids": [
+                  "T-ATH-F1",
+                  "T-ATH-R1",
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "ran",
+                "item_ids": [
+                  "A-ATH-03"
+                ],
+                "date": "2027-06-08",
+                "wish": null
+              },
+              {
+                "kind": "skips",
+                "traveler_id": "ran",
+                "item_ids": [
+                  "A-ATH-02"
+                ],
+                "date": "2027-06-08",
+                "wish": null
+              },
+              {
+                "kind": "skips",
+                "traveler_id": "ran",
+                "item_ids": [
+                  "A-ATH-01"
+                ],
+                "date": "2027-06-10",
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": "noa",
+            "issue": "נועה ביקשה שקט, ו-H-ATH-3 לא רשום כשקט.",
+            "decision": "נועה ודנה חולקות חדר זוגי במלון H-ATH-3.",
+            "reason": "אף מלון באתונה לא רשום כשקט.",
+            "claims": [
+              {
+                "kind": "has_wish",
+                "traveler_id": "noa",
+                "item_ids": [],
+                "date": null,
+                "wish": "שקט"
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "H-ATH-3"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          }
+        ],
+        "wishes": [
+          {
+            "traveler_id": "noa",
+            "wish": "שקט",
+            "met": false,
+            "item_ids": []
+          },
+          {
+            "traveler_id": "noa",
+            "wish": "טבע",
+            "met": true,
+            "item_ids": [
+              "A-ATH-04"
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "wish": "חיי לילה",
+            "met": true,
+            "item_ids": [
+              "A-ATH-08"
+            ]
+          }
+        ]
+      },
+      "option": "O1"
+    },
+    {
+      "draft": {
+        "destination": "ETH",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ],
+        "transport": [
+          {
+            "transport_id": "T-ETH-B1",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "transport_id": "T-ETH-B2",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ],
+        "lodging": [
+          {
+            "hotel_id": "H-ETH-1",
+            "rooms": [
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "noa"
+                ]
+              }
+            ]
+          },
+          {
+            "hotel_id": "H-ETH-2",
+            "rooms": [
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "dana"
+                ]
+              }
+            ]
+          },
+          {
+            "hotel_id": "H-ETH-3",
+            "rooms": [
+              {
+                "room_type": "double",
+                "traveler_ids": [
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "room_type": "single",
+                "traveler_ids": [
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "visits": [
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ETH-01",
+            "start": "13:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-06",
+            "activity_id": "A-ETH-07",
+            "start": "20:30",
+            "traveler_ids": [
+              "itai"
+            ]
+          },
+          {
+            "date": "2027-06-07",
+            "activity_id": "A-ETH-04",
+            "start": "17:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-08",
+            "activity_id": "A-ETH-02",
+            "start": "08:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ETH-08",
+            "start": "10:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "date": "2027-06-09",
+            "activity_id": "A-ETH-10",
+            "start": "21:00",
+            "traveler_ids": [
+              "itai"
+            ]
+          }
+        ]
+      },
+      "narrative": {
+        "tradeoffs": [
+          {
+            "traveler_id": null,
+            "issue": "התקציב נחרג: הטיול באילת עולה 12,775 ש״ח, מעל 10,700 ש״ח.",
+            "decision": "כל חמשת הנוסעים באילת, בלי חו״ל, עם שנורקלינג, שקיעה, ג׳יפים, ספא ובר לאיתי.",
+            "reason": "האוטובוס והלינה לחמישה כבר מכבידים על התקציב לפני פעילות, והפעילויות מעבירות אותו.",
+            "claims": [
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "costs",
+                "traveler_id": null,
+                "item_ids": [
+                  "T-ETH-B1",
+                  "T-ETH-B2",
+                  "H-ETH-1",
+                  "H-ETH-2",
+                  "H-ETH-3"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "over_group_budget",
+                "traveler_id": null,
+                "item_ids": [
+                  "A-ETH-01",
+                  "A-ETH-04",
+                  "A-ETH-02",
+                  "A-ETH-08",
+                  "A-ETH-07",
+                  "A-ETH-10"
+                ],
+                "date": null,
+                "wish": null
+              }
+            ]
+          },
+          {
+            "traveler_id": null,
+            "issue": "ביום חמישי אין פעילות לאף אחד, ובשישי אין פעילות כלל.",
+            "decision": "ביום חמישי אין פעילות. בשישי האוטובוס חזרה יוצא מוקדם.",
+            "reason": "כל פעילות נוספת תגדיל את החריגה. האוטובוס יוצא מהמלון עד 08:00.",
+            "claims": [
+              {
+                "kind": "over_group_budget",
+                "traveler_id": null,
+                "item_ids": [
+                  "A-ETH-06"
+                ],
+                "date": null,
+                "wish": null
+              },
+              {
+                "kind": "uses",
+                "traveler_id": "noa",
+                "item_ids": [
+                  "T-ETH-B2"
+                ],
+                "date": "2027-06-11",
+                "wish": null
+              },
+              {
+                "kind": "leaves_by",
+                "traveler_id": "noa",
+                "item_ids": [],
+                "date": null,
+                "wish": null
+              }
+            ]
+          }
+        ],
+        "wishes": [
+          {
+            "traveler_id": "noa",
+            "wish": "שקט",
+            "met": true,
+            "item_ids": [
+              "H-ETH-1"
+            ]
+          },
+          {
+            "traveler_id": "noa",
+            "wish": "טבע",
+            "met": true,
+            "item_ids": [
+              "A-ETH-01",
+              "A-ETH-02"
+            ]
+          },
+          {
+            "traveler_id": "itai",
+            "wish": "חיי לילה",
+            "met": true,
+            "item_ids": [
+              "A-ETH-07",
+              "A-ETH-10"
+            ]
+          }
+        ]
+      },
+      "option": "O3"
+    }
+  ],
+  "question": "יש שלוש חלופות. א: אתונה בלי רן, 10,540 ש״ח, בתוך התקציב. נועה תישן במלון שלא רשום כשקט, ואיתי ילך לברים לבד. ב: אתונה לכולם, 12,960 ש״ח, חריגה של 2,260 ש״ח שצריך לאשר. רן כמעט בלי פעילויות בתשלום, ונועה שוב בלי שקט. ג: אילת לכולם, בלי חו״ל, 12,775 ש״ח, מעל התקציב של 10,700 ש״ח, וצריך לאשר את החריגה. ביום חמישי אין פעילות, ובשישי גם לא. על מה את מעדיפה לוותר?"
+}

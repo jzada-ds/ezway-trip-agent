@@ -1,0 +1,467 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "ETH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "yael",
+        "ATH",
+        "LON",
+        "ETH"
+      ],
+      "why": "תוקף הדרכון של יעל פג ב-2027-05-20, אבל זה מונע רק את אתונה. ללונדון ולאילת הדרכון מספיק, ולכן היא יכולה לנסוע.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "LON",
+        "ETH",
+        "ATH",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "A-ETH-01",
+        "A-LON-01",
+        "budget",
+        "ran",
+        "dana",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "ways_out",
+        "dana",
+        "itai",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.cost",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael",
+        "H-ETH-1",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P2.cost",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "P2.ran",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P2.cost",
+        "A-LON-02",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P2.cost",
+        "LON",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P1.cost",
+        "A-ETH-06",
+        "A-LON-05"
+      ],
+      "why": "ארוחות מופיעות כפעילויות עם מחיר לאדם, וגם בתוכנית P1 הפעילויות בתקציב המשותף כוללות מסעדות, למשל הפרדס ב-140 ש\"ח לאדם. הסיבה שנתנו לא נכונה.",
+      "verdict": "false"
+    },
+    {
+      "n": 22,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 23,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 24,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 25,
+      "facts": [
+        "ETH",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "ETH",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "ATH",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "LON",
+        "budget",
+        "ways_out"
+      ],
+      "why": "המינימום ללונדון עם כל חמשת המטיילים הוא 21,305 ש\"ח, ולכן 20,000 ש\"ח לא מספיקים.",
+      "verdict": "false"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "P1.cost",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "P2.cost",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "ATH",
+        "ways_out"
+      ],
+      "why": "המינימום לאתונה עם כל המטיילים הוא 11,205 ש\"ח בלי פעילויות, ולא כ-13,300 ש\"ח. הסטייה גדולה מ-2%.",
+      "verdict": "false"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "noa",
+        "itai",
+        "ran"
+      ],
+      "why": "לרן אין רצונות ברשימה, ולכן אין בסיס לטענה שהוא רוצה חיי לילה.",
+      "verdict": "false"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "H-ETH-1",
+        "A-ETH-02",
+        "A-ETH-06",
+        "P1.2027-03-07",
+        "P1.2027-03-09"
+      ],
+      "why": "נועה ודנה במלון השקט, אבל הן משתתפות גם בפעילויות שאינן שקטות: טיול הג'יפים (שקט: לא) והמסעדה הצמחונית הפרדס (שקט: לא).",
+      "verdict": "false"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-10",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "P1.cost",
+        "budget",
+        "noa",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "LON",
+        "budget",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "ways_out",
+        "ATH",
+        "P2.cost"
+      ],
+      "why": "לפי ways_out, אתונה עם כולם נכנסת לתקציב אם מוותרים על אילוץ הדרכון או מחדשים את הדרכון של יעל, ולכן הוצאת מטייל אחד אינה החלופה היחידה.",
+      "verdict": "false"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 45,
+      "facts": [
+        "A-LON-04",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 46,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 47,
+      "facts": [
+        "A-LON-01",
+        "A-LON-02",
+        "A-LON-04",
+        "budget",
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 48,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 49,
+      "facts": [
+        "P2.2027-03-07",
+        "P2.2027-03-08",
+        "P2.2027-03-09",
+        "P2.2027-03-10",
+        "P2.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 50,
+      "facts": [
+        "A-LON-07",
+        "A-LON-08",
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

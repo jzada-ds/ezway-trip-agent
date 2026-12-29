@@ -1,0 +1,174 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה ביקשה שקט, ואף מלון בעיר לא רשום כשקט.",
+      "decision": "כל הקבוצה נשארת במלון H-ATH-2. נועה משתתפת בפעילויות השקטות.",
+      "reason": "שני המלונות האחרים לא מתאימים לאיתי, ו-H-ATH-2 הוא המלון היחיד שמתאים למגבלת המדרגות שלו.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-ATH-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "H-ATH-1",
+            "H-ATH-3"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-02",
+            "A-ATH-04",
+            "A-ATH-09"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי מוגבל במדרגות, ולכן לא יכול להיכנס לאקרופוליס, לסיור הרגלי ולפוסידון.",
+      "decision": "איתי לא משתתף בשלוש הפעילויות האלה. במקומן הוא מקבל פעילויות עם מעט מדרגות או בלי מדרגות.",
+      "reason": "מגבלת המדרגות שלו.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-01",
+            "A-ATH-03",
+            "A-ATH-05"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "ביום רביעי, האקרופוליס לא מתאים לאיתי, ונועה מבקשת טבע ושקט.",
+      "decision": "דנה, רן ויעל הולכים לאקרופוליס. נועה ואיתי הולכים להר ליקבטוס.",
+      "reason": "הר ליקבטוס מתאים לנועה לפי הרצונות שלה. זו החלטה שלי.",
+      "claims": [
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": "2027-03-24",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-04"
+          ],
+          "date": "2027-03-24",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": "2027-03-24",
+          "wish": null
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "טבע"
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "סוולקי הוא גריל שלא מתאים לצמחונים, ולכן דנה לא יכולה להשתתף בו.",
+      "decision": "איתי, רן ויעל הולכים לגריל ביום שבת. דנה לא הולכת.",
+      "reason": "דנה צמחונית.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ATH-07"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": null,
+          "item_ids": [
+            "A-ATH-07"
+          ],
+          "date": "2027-03-27",
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": false,
+      "item_ids": [
+        "A-ATH-02",
+        "A-ATH-04",
+        "A-ATH-09"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-ATH-04",
+        "A-ATH-05"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ATH-08"
+      ]
+    }
+  ]
+}

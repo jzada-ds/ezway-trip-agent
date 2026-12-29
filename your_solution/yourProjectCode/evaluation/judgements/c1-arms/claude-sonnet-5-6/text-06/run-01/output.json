@@ -1,0 +1,151 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "budget",
+        "P2.yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "ways_out",
+        "ATH",
+        "LON",
+        "ETH"
+      ],
+      "why": "כתוב שוויתור על everyone_travels הוא הפתרון היחיד בלי לעבור על כלל דרכון, אבל גם ויתור על התקציב (לונדון) או על חו\"ל בלבד (אילת) לא עובר על כלל דרכון.",
+      "verdict": "false"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "itai",
+        "noa",
+        "dana"
+      ],
+      "why": "כתוב שדנה רוצה שקט, אבל ברשימת הרצונות שלה אין דבר.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10",
+        "P1.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "yael",
+        "trip",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "P2.cost",
+        "P2.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P2.cost",
+        "ways_out",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "itai",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P2.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P2.2027-03-08",
+        "A-ATH-06"
+      ],
+      "why": "כתוב ששאר הימים שקטים לכולם, אבל ביום שני כולם בטברנה \"פלאקה\", שאינה שקטה.",
+      "verdict": "false"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P2.cost",
+        "budget",
+        "P2.2027-03-07",
+        "P2.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

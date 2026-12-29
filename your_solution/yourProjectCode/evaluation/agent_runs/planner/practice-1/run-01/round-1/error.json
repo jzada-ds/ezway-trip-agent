@@ -1,0 +1,4 @@
+{
+  "type": "IncompleteToolCall",
+  "message": "Model token limit (16000) exceeded while generating a tool call, resulting in incomplete arguments. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit."
+}

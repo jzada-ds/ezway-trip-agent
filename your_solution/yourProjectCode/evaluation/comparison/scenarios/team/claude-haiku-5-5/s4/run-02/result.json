@@ -1,0 +1,52 @@
+{
+  "status": "unresolved",
+  "rounds": {
+    "אילת, בלי הדרישה לחו\"ל": 1,
+    "לונדון, בלי דנה": 2,
+    "לונדון, בלי נועה": 2
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "vetoes": 5,
+  "plan_changed_after_veto": true,
+  "options_open": 9,
+  "alternatives_dropped": [],
+  "usage": {
+    "requests": 29,
+    "input_tokens": 440254,
+    "output_tokens": 195040,
+    "thinking_tokens": 162180,
+    "model_seconds": 856.4,
+    "wall_seconds": 857.1,
+    "schema_retries": 3
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 7,
+      "input_tokens": 42361,
+      "output_tokens": 23722,
+      "thinking_tokens": 20790,
+      "model_seconds": 111.6,
+      "wall_seconds": 111.8,
+      "schema_retries": 1
+    },
+    "planner": {
+      "requests": 13,
+      "input_tokens": 243178,
+      "output_tokens": 117951,
+      "thinking_tokens": 97408,
+      "model_seconds": 505.4,
+      "wall_seconds": 505.8,
+      "schema_retries": 2
+    },
+    "auditor": {
+      "requests": 9,
+      "input_tokens": 154715,
+      "output_tokens": 53367,
+      "thinking_tokens": 43982,
+      "model_seconds": 239.4,
+      "wall_seconds": 239.5,
+      "schema_retries": 0
+    }
+  }
+}

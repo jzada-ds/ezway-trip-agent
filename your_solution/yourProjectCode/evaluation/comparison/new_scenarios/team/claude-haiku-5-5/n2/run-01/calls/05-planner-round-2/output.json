@@ -1,0 +1,158 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "itai",
+      "issue": "איתי רוצה חיי לילה, אבל כל פעילויות הלילה דורשות יותר מדרגות ממה שהוא יכול.",
+      "decision": "איתי לא משתתף בפעילויות לילה. אין מופע ואין בר קוקטיילים בתוכנית.",
+      "reason": "המופע והבר בסוהו עולים על מגבלת המדרגות של איתי, ולכן אי אפשר לשלב אותם עבורו.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": "חיי לילה"
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "A-LON-07",
+            "A-LON-08"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "left_out",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-07",
+            "A-LON-08"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "נועה רוצה שקט, והמלון השקט היחיד לא מתאים לאיתי בגלל מדרגות.",
+      "decision": "איתי ישן לבד ב-H-LON-1. נועה, דנה, רן ויעל ישנים ב-H-LON-2.",
+      "reason": "H-LON-2 הוא המלון השקט היחיד, אבל יש בו יותר מדרגות ממה שאיתי יכול לעלות. H-LON-1 היחיד שמתאים לאיתי. ואיתי נשאר מתחת לתקרה האישית שלו.",
+      "claims": [
+        {
+          "kind": "has_wish",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": "שקט"
+        },
+        {
+          "kind": "not_allowed",
+          "traveler_id": "itai",
+          "item_ids": [
+            "H-LON-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "H-LON-1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "H-LON-2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": "itai",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": null,
+      "issue": "הפעילויות החופשיות מוגבלות, ולכן הפארק מופיע פעמיים אצל כולם.",
+      "decision": "הפארק מופיע ביום שישי אחה\"צ וביום ראשון בבוקר. אין פעילות בתשלום נוספת.",
+      "reason": "התקציב של הקבוצה מגיע לתקרה בדיוק. תחליפים בתשלום, כמו שייט בתמזה, לא נכנסים בתקציב.",
+      "claims": [
+        {
+          "kind": "uses",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-04"
+          ],
+          "date": "2027-01-15",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-04"
+          ],
+          "date": "2027-01-17",
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": null,
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "over_group_budget",
+          "traveler_id": null,
+          "item_ids": [
+            "A-LON-09"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "H-LON-2",
+        "A-LON-01",
+        "A-LON-02",
+        "A-LON-04"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-LON-02",
+        "A-LON-04"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": false,
+      "item_ids": []
+    }
+  ]
+}

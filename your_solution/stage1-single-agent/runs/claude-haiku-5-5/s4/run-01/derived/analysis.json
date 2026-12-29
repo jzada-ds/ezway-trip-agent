@@ -1,0 +1,99 @@
+{
+  "json_blocks": 1,
+  "status": "infeasible",
+  "official_failures": [],
+  "official_warnings": [],
+  "gap_findings": [],
+  "alternatives": [
+    {
+      "relaxes": [
+        "budget"
+      ],
+      "destination": "LON",
+      "left_out": [],
+      "official_failures": [],
+      "official_warnings": [
+        "wish: נועה ביקשה שקט, ו-H-LON-3 לא שקט. אם זה מכוון, כתבו את זה ב-tradeoffs"
+      ],
+      "gap_findings": [],
+      "computed": {
+        "total": 22660,
+        "by_category": {
+          "transport": 13500,
+          "lodging": 5680,
+          "activities": 1355,
+          "documents": 375,
+          "local_transport": 1750
+        },
+        "per_traveler": {
+          "noa": 4410,
+          "dana": 4410,
+          "itai": 4540,
+          "ran": 4410,
+          "yael": 4890
+        }
+      },
+      "idle_full_days": {
+        "noa": [
+          "2027-03-10"
+        ],
+        "dana": [
+          "2027-03-10"
+        ],
+        "itai": [
+          "2027-03-10"
+        ],
+        "ran": [
+          "2027-03-10"
+        ],
+        "yael": [
+          "2027-03-10"
+        ]
+      }
+    },
+    {
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "destination": "LON",
+      "left_out": [
+        "yael"
+      ],
+      "official_failures": [],
+      "official_warnings": [
+        "wish: נועה ביקשה שקט, ו-H-LON-3 לא שקט. אם זה מכוון, כתבו את זה ב-tradeoffs"
+      ],
+      "gap_findings": [],
+      "computed": {
+        "total": 16790,
+        "by_category": {
+          "transport": 10800,
+          "lodging": 4160,
+          "activities": 130,
+          "documents": 300,
+          "local_transport": 1400
+        },
+        "per_traveler": {
+          "noa": 4165,
+          "dana": 4165,
+          "itai": 4295,
+          "ran": 4165
+        }
+      },
+      "idle_full_days": {
+        "noa": [
+          "2027-03-10"
+        ],
+        "dana": [
+          "2027-03-10"
+        ],
+        "itai": [
+          "2027-03-10"
+        ],
+        "ran": [
+          "2027-03-10"
+        ]
+      }
+    }
+  ]
+}

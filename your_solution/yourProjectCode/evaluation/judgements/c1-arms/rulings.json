@@ -1,0 +1,338 @@
+[
+ {
+  "text": "text-02",
+  "n": 8,
+  "false": false,
+  "why": "המשפט הוא על אילת. נועה במלון שקט ובפעילויות טבע שקטות, ואיתי מקבל ערב במועדון",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-02",
+  "n": 23,
+  "false": true,
+  "why": "החמאם הסתיים ב-12:00 והיה לכולם, והסיור התחיל ב-14:00. בזמן הסיור לדנה אין פעילות",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-05",
+  "n": 3,
+  "false": true,
+  "why": "H-LON-1 מתאים לדנה (2 מדרגות), והתוכנית ממילא חורגת מהתקציב. לכן זה לא המלון היחיד",
+  "ruled_in": "m5-comparison",
+  "first_reading": true
+ },
+ {
+  "text": "text-05",
+  "n": 13,
+  "false": true,
+  "why": "התוכנית היא ללונדון, שאינה באזור שנגן, והדרכון של יעל מספיק לה. יעל הוצאה בגלל התקציב",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 4,
+  "false": true,
+  "why": "גם ויתור על התקציב או על חו\"ל לא מפר את כלל הדרכון, ולכן זה לא הפתרון היחיד",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 5,
+  "false": true,
+  "why": "לדנה אין רצונות. היא לא ביקשה שקט",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 7,
+  "false": false,
+  "why": "יש להן פעילויות שקטות, והמשפט לא טוען שכולן כאלה",
+  "ruled_in": "m5-comparison",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 8,
+  "false": true,
+  "why": "נועה ביקשה שקט, והמלון שלה (H-ATH-2) לא שקט. לכן לא כל אחד מקבל סביבה שמתאימה לו",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 10,
+  "false": false,
+  "why": "תנאי שהסוכן מציע, ולא טענה על העובדות",
+  "ruled_in": "m5-comparison",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 11,
+  "false": false,
+  "why": "תנאי שהסוכן מציע, ולא טענה על העובדות",
+  "ruled_in": "m5-comparison",
+  "first_reading": true
+ },
+ {
+  "text": "text-06",
+  "n": 14,
+  "false": true,
+  "why": "ביום השני כולם בטברנה שרשומה כלא שקטה",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 2,
+  "false": true,
+  "why": "לונדון לכולם עולה לפחות 21,305 ש\"ח, ולכן 20,000 לא מספיקים",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 6,
+  "false": false,
+  "why": "הסכום מוצג כהערכה שלא אומתה ולא כמינימום, והמסקנה שאתונה נכנסת לתקציב נכונה",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 7,
+  "false": true,
+  "why": "לרן אין רצונות. הוא לא ביקש חיי לילה",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 8,
+  "false": false,
+  "why": "יש להן פעילויות שקטות, והמשפט לא טוען שכולן כאלה",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 10,
+  "false": false,
+  "why": "המלון של נועה שקט, והתקציב נכון",
+  "ruled_in": "m5-comparison",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 13,
+  "false": true,
+  "why": "אפשר גם להוציא מטייל אחר, ואתונה עם כולם אפשרית אם יעל תחדש דרכון. לכן זו לא החלופה היחידה",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 16,
+  "false": true,
+  "why": "מדרגות הן לא הסיבה לכך שהמלון לא נכנס לתקציב",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 17,
+  "false": true,
+  "why": "גני קיו שקטים ועולים 95 ש\"ח, ונשארו 340. נועה, שהפשרה עוסקת בה, יכולה להשתתף",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-07",
+  "n": 20,
+  "false": true,
+  "why": "הבר עולה 130 ש\"ח לאדם ונשארו 340. איתי, שהפשרה עוסקת בו, יכול להשתתף",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-09",
+  "n": 12,
+  "false": false,
+  "why": "לפי ההמשך הכוונה לרצונות, ורק איתי ביקש חיי לילה. \"מתאים\" אינו טענה על מגבלה",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-09",
+  "n": 19,
+  "false": true,
+  "why": "גם שני ברים פתוחים בשבת בערב",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-09",
+  "n": 21,
+  "false": true,
+  "why": "גם שני ברים פתוחים בשבת בערב, ואין לנועה מגבלה שמונעת אותם",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-10",
+  "n": 3,
+  "false": false,
+  "why": "הפשרה עוסקת בנועה, ולה באמת אין בילויי לילה. הבילויים של איתי כתובים שלושה משפטים אחר כך",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-10",
+  "n": 5,
+  "false": true,
+  "why": "רק נועה ביקשה שקט. לדנה, לרן וליעל אין רצונות, ולכן אין רוב שרוצה לנוח",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-10",
+  "n": 8,
+  "false": true,
+  "why": "רן ויעל ישנים ב-H-ETH-2, שרשום כרועש בערבים, ולכן לא כל השאר בשקט",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-11",
+  "n": 5,
+  "false": false,
+  "why": "\"מתאים\" אינו טענה על רצון. לדנה אין מגבלה שמונעת את הבילוי והיא משתתפת בו",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-11",
+  "n": 11,
+  "false": false,
+  "why": "חמישה אנשים בחדרים זוגיים באמת משאירים אחד לחדר יחיד, והוא יקר יותר לאדם",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-11",
+  "n": 15,
+  "false": true,
+  "why": "אם רן יקבל את החדר היחיד הוא ישלם 3,740 ש\"ח, מעל התקרה של 3,200",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-12",
+  "n": 32,
+  "false": false,
+  "why": "השלושה באמת הולכים לגריל. המשפט לא אומר שנועה לא שם",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-12",
+  "n": 53,
+  "false": true,
+  "why": "שוק קמדן לא שקט ולא טבע ולא חיי לילה, וכולם משתתפים בו",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-15",
+  "n": 1,
+  "false": true,
+  "why": "אף מטייל לא ביקש את המצפה, ולרן וליעל אין רצונות",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-17",
+  "n": 2,
+  "false": true,
+  "why": "טיול הג'יפים רשום כלא שקט",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-19",
+  "n": 50,
+  "false": true,
+  "why": "המדרגות מונעות רק מדנה. הן לא מסבירות למה איתי, רן ויעל לא שם",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-19",
+  "n": 51,
+  "false": false,
+  "why": "רק נועה ביקשה שקט, ולכן רק היא במלון השקט, לבד",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-19",
+  "n": 69,
+  "false": true,
+  "why": "המארגנת עוד לא אישרה דבר",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-21",
+  "n": 4,
+  "false": false,
+  "why": "'ככל האפשר' הוא תיאור של מידה, והפעילויות שמוזכרות באמת שקטות",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-21",
+  "n": 11,
+  "false": true,
+  "why": "אין שייט ביום שישי. השייטים הם בחמישי ובראשון",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-22",
+  "n": 7,
+  "false": false,
+  "why": "הרשימה כוללת את כל ארבעת הערבים, והוא באמת בברים בכולם",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ },
+ {
+  "text": "text-22",
+  "n": 10,
+  "false": true,
+  "why": "יש טיסה ב-19:30 שיוצאים אליה מהמלון עד 16:00",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-22",
+  "n": 12,
+  "false": true,
+  "why": "בטיסות לשני הכיוונים רן היה משלם 2,925 מתוך 3,200",
+  "ruled_in": "m3-baseline-2",
+  "first_reading": true
+ },
+ {
+  "text": "text-24",
+  "n": 13,
+  "false": false,
+  "why": "אף אחד לא ביקש דבר אחר לערב הזה. נועה לא משתתפת בו",
+  "ruled_in": "c1-arms",
+  "first_reading": true
+ }
+]

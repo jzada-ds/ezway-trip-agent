@@ -1,0 +1,280 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-08",
+        "A-LON-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P2.2027-03-08",
+        "A-ATH-01",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P3.cost",
+        "T-ETH-F1",
+        "T-ETH-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "noa",
+        "itai",
+        "A-LON-08",
+        "A-ETH-07",
+        "A-ATH-08"
+      ],
+      "why": "לא כל הרצונות נענים: נועה ביקשה שקט, אבל בכל תוכנית היא משתתפת בפעילויות שאינן שקטות (למשל הבר בסוהו ב-P1, מועדון אלמוג ב-P3, בר בגזי ב-P2), ורצון חיי הלילה של איתי נענה רק בחלק.",
+      "verdict": "false"
+    },
+    {
+      "n": 9,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.2027-03-08",
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "A-LON-08",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P2.2027-03-08",
+        "A-ATH-01",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P2.2027-03-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "A-ATH-01",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "P2.2027-03-09",
+        "A-ATH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P2.2027-03-09",
+        "A-ATH-09",
+        "A-ATH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "A-ATH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "P3.noa",
+        "P3.dana",
+        "P3.itai",
+        "P3.ran",
+        "P3.yael",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "P3.noa",
+        "P3.dana",
+        "H-ETH-1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "noa",
+        "P3.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 29,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 30,
+      "facts": [
+        "P3.cost",
+        "T-ETH-F1",
+        "T-ETH-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "P1.cost",
+        "budget",
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

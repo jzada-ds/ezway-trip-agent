@@ -1,0 +1,77 @@
+{
+  "scenario_id": "n4",
+  "title": "תרחיש חדש 4",
+  "story": "",
+  "today": "2026-12-20",
+  "trip": {
+    "start_date": "2027-04-12",
+    "end_date": "2027-04-15",
+    "origin": "TLV",
+    "note": "4 ימים."
+  },
+  "group_budget_ils": 18900.0,
+  "abroad_only": true,
+  "currency": "ILS",
+  "destinations_allowed": [
+    "ETH",
+    "ATH",
+    "LON"
+  ],
+  "travelers": [
+    {
+      "id": "noa",
+      "name": "נועה",
+      "passport_expires": "2031-01-01",
+      "max_steps": 5,
+      "dietary": "vegetarian",
+      "personal_budget_ils": null,
+      "wishes": [
+        "שקט",
+        "טבע"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "dana",
+      "name": "דנה",
+      "passport_expires": "2027-06-29",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [],
+      "notes": ""
+    },
+    {
+      "id": "itai",
+      "name": "איתי",
+      "passport_expires": "2031-01-01",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [
+        "חיי לילה"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ran",
+      "name": "רן",
+      "passport_expires": "2031-01-01",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": 4600.0,
+      "wishes": [],
+      "notes": ""
+    },
+    {
+      "id": "yael",
+      "name": "יעל",
+      "passport_expires": "2031-01-01",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "legal": true,
+  "rounds": [
+    {
+      "round": 1,
+      "violations": [
+        {
+          "code": "false_claim",
+          "owner": "travel_agent",
+          "message": "פשרה 3: הטענה over_personal_cap לא נכונה. רן משלם/ת 3,100 ש\"ח. עם A-ETH-06: 3,100 ש\"ח. הגבול הוא 3,200 ש\"ח, נשארים 100 ש\"ח"
+        }
+      ],
+      "notes": [],
+      "tradeoffs": 4,
+      "claims": 16,
+      "total": 17045
+    },
+    {
+      "round": 2,
+      "violations": [
+        {
+          "code": "false_claim",
+          "owner": "travel_agent",
+          "message": "פשרה 4: הטענה over_personal_cap לא נכונה. רן משלם/ת 3,140 ש\"ח. עם A-ETH-02: 3,140 ש\"ח. הגבול הוא 3,200 ש\"ח, נשארים 60 ש\"ח"
+        },
+        {
+          "code": "false_claim",
+          "owner": "travel_agent",
+          "message": "פשרה 4: הטענה skips לא נכונה. A-ETH-02 (טיול ג'יפים בהרי אילת), 2 מדרגות, 300 דקות, 220 ש\"ח לאדם, בתוכנית: 2027-03-12 08:00-13:00. משתתפים ב-2027-03-15: אף אחד"
+        },
+        {
+          "code": "false_claim",
+          "owner": "travel_agent",
+          "message": "פשרה 4: הטענה skips לא נכונה. A-ETH-02 (טיול ג'יפים בהרי אילת), 2 מדרגות, 300 דקות, 220 ש\"ח לאדם, בתוכנית: 2027-03-12 08:00-13:00. משתתפים ב-2027-03-15: אף אחד"
+        }
+      ],
+      "notes": [],
+      "tradeoffs": 4,
+      "claims": 33,
+      "total": 17080
+    },
+    {
+      "round": 3,
+      "violations": [],
+      "notes": [],
+      "tradeoffs": 5,
+      "claims": 46,
+      "total": 16075
+    }
+  ],
+  "plan_changed_after_veto": true,
+  "choices_open": {
+    "transport_pairs": 9,
+    "hotels": {
+      "noa": 3,
+      "dana": 2,
+      "itai": 3,
+      "ran": 3,
+      "yael": 3
+    },
+    "activities_by_day": {
+      "2027-03-11": 10,
+      "2027-03-12": 10,
+      "2027-03-13": 3,
+      "2027-03-14": 10,
+      "2027-03-15": 10
+    }
+  },
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "status": "met"
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "status": "met"
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "status": "met"
+    }
+  ],
+  "quality": {
+    "full_traveler_days": 15,
+    "idle_traveler_days": 0,
+    "shared_full_days": 3,
+    "distinct_activities": 8,
+    "repeat_visits": 26,
+    "activity_hours_per_traveler": 23.8,
+    "hours_at_destination": 103.1
+  }
+}

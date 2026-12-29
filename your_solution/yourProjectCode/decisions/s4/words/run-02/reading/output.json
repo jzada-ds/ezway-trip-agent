@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "kind": "group_budget",
+      "traveler_id": null,
+      "amount": 17500,
+      "start_date": null,
+      "end_date": null
+    }
+  ],
+  "not_covered": ""
+}

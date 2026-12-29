@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EzWay: מי אמר מה למי</title>
+<style>
+:root{--paper:#e6efe9;--wave:#c9dcd2;--ink:#17264d;--soft:#4c5a7c;--veto:#b3202c;--ok:#1b6b58;--human:#f3c34b;--sheet:#fff;--rule:#b4c9bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI","Noto Sans Hebrew","Arial Hebrew",Arial,sans-serif}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:24px}
+header{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='24'%3E%3Cg fill='none' stroke='%23c9dcd2'%3E%3Cpath d='M0 12c20-16 40-16 60 0s40 16 60 0'/%3E%3Cpath d='M0 12c20 16 40 16 60 0s40-16 60 0'/%3E%3C/g%3E%3C/svg%3E");border-bottom:3px solid var(--ink)}
+header .wrap{padding-block:48px;display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center}
+.toon{display:block;width:100%;height:auto;border:3px solid var(--ink)}
+h1{font-size:clamp(2rem,3.6vw,2.7rem);line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0 0 18px}
+h1 span{display:block;font-size:1.7em}
+header p{max-width:62ch;margin:0;font-size:1.1rem}
+section{padding-block:56px 8px}
+h2{font-size:1.9rem;line-height:1.2;font-weight:700;margin:0 0 8px}
+h3{font-size:1.1rem;margin:28px 0 6px}
+.lead{max-width:68ch;margin:0 0 24px;color:var(--soft)}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin-block:0 24px}
+button{font:inherit;color:inherit;cursor:pointer}
+.choices button{background:none;border:2px solid var(--ink);padding:6px 14px;text-align:start}
+.choices button[aria-pressed=true]{background:var(--ink);color:#fff}
+.choices small{display:block;opacity:.8}
+:focus-visible{outline:3px solid var(--human);outline-offset:2px}
+
+.board{display:grid;grid-template-columns:repeat(3,1fr);position:relative;padding-bottom:16px}
+.lane{grid-row:1;font-weight:700;padding:10px 0;text-align:center;border-bottom:3px solid var(--ink);position:sticky;top:0;background:var(--paper);z-index:2}
+.lane span{display:block;font-weight:400;font-size:.88rem;color:var(--soft)}
+.board::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--rule),var(--rule)) 16.66% 0/2px 100% no-repeat,linear-gradient(var(--rule),var(--rule)) 50% 0/2px 100% no-repeat,linear-gradient(var(--rule),var(--rule)) 83.33% 0/2px 100% no-repeat}
+.round{grid-column:1/-1;position:relative;margin:26px auto 4px;background:var(--paper);padding-inline:14px;font-weight:700}
+.msg{position:relative;margin:7px 0;background:var(--sheet);border:0;padding:0;filter:drop-shadow(0 0 0 var(--ink))}
+.msg summary{list-style:none;cursor:pointer;padding:12px 18px;min-height:52px}
+.msg summary::-webkit-details-marker{display:none}
+.msg.right{grid-column:1/3}.msg.left{grid-column:2/4}.msg.out{grid-column:1/-1;background:var(--human)}
+.msg.to-left{border-inline-start:6px solid var(--ink);margin-inline-end:18px}
+.msg.to-right{border-inline-end:6px solid var(--ink);margin-inline-start:18px}
+.msg.to-left::after,.msg.to-right::after{content:"";position:absolute;top:0;width:18px;height:52px;background:inherit}
+.msg.to-left::after{inset-inline-end:-17px;clip-path:polygon(100% 0,0 50%,100% 100%)}
+.msg.to-right::after{inset-inline-start:-17px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.msg.veto{border-color:var(--veto)}.msg.approve:not(.out){border-color:var(--ok)}
+.clip{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.msg[open] .clip{display:block}
+.stamp{float:inline-end;margin-inline-start:14px;font-weight:700;border:3px solid;border-radius:4px;padding:0 9px;transform:rotate(-7deg)}
+.veto .stamp{color:var(--veto)}.approve .stamp{color:var(--ok)}
+.more{padding:0 18px 14px}.more ul{margin:4px 0 10px;padding-inline-start:20px}
+.who{display:none}
+
+.rounds{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 28px}
+.rounds ol{padding-inline-start:22px;margin:0}.rounds li{margin-bottom:10px;color:var(--soft)}
+.rounds li.new{color:var(--ink);background:linear-gradient(var(--human),var(--human)) right 0 top 0/4px 100% no-repeat;padding-inline-start:12px}
+.note{color:var(--soft);margin:0 0 10px}
+
+blockquote{white-space:pre-line;margin:0 0 24px;padding:20px 24px;background:var(--human);font-size:1.15rem;max-width:80ch}
+.answer{background:var(--sheet);padding:24px}
+.answer .sum{font-size:1.5rem;font-weight:700;margin:0}
+.result{border:3px solid var(--ok);padding:12px 16px;margin-block:18px;max-width:80ch}
+.result p{margin:0}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.days h4{margin:0 0 6px;border-bottom:2px solid var(--ink)}.days p{margin:0 0 10px;font-size:.95rem;line-height:1.4}
+.days time{display:block;font-variant-numeric:tabular-nums;color:var(--soft)}
+.sheet{background:var(--sheet);padding:28px 32px;max-width:860px}
+.sheet ul{padding:0;margin:0;list-style:none}.sheet li{padding:6px 0;border-bottom:1px solid var(--paper)}
+.src{font-size:.82rem;color:var(--soft);display:inline-block;margin-inline-start:8px;unicode-bidi:isolate}
+.total{font-weight:700;font-size:1.25rem}
+footer{padding-block:48px;color:var(--soft)}footer p{max-width:75ch}
+bdi{white-space:nowrap}
+[hidden]{display:none!important}
+@media(max-width:860px){header .wrap{grid-template-columns:1fr;gap:28px;padding-block:36px}}
+@media(max-width:720px){
+ .board{display:block}.board::before,.lane,.msg::after{display:none!important}
+ .msg{margin-inline:0!important}.who{display:block;font-weight:700;font-size:.92rem}
+ .round{margin-inline:0;padding:0}.sheet{padding:20px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>
+<h1><span>EzWay</span> חמישה חברים, שלושה סוכנים, תוכנית אחת</h1>
+<p>סוכן התכנון מציע טיול, סוכן הבקרה מחפש בו טעויות, וכל הודעה עוברת דרך סוכן הנסיעות. כל מה שכתוב כאן הועתק מריצות אמיתיות ששמורות בריפו. שום מודל לא רץ כשהדף פתוח.</p>
+</div>
+<svg class="toon" role="img" aria-label="קריקטורה: חמישה חברים באוטובוס של EzWay, וכל אחד מבקש משהו אחר. בשלט הדרכים אתונה ולונדון נפסלו, ואילת אושרה" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" font-family="'Segoe UI','Noto Sans Hebrew',Arial,sans-serif"><rect width="1600" height="840" fill="#e6efe9"/><circle cx="520" cy="130" r="64" fill="#f3c34b"/><g><path d="M-300 690Q-60 430 210 560T700 520T1180 540T1600 470T2000 560V840H-300z" fill="#c9dcd2"/><path d="M-300 720Q100 560 480 650T1200 620T2000 650V840H-300z" fill="#a9c8ba"/></g><rect y="722" width="1600" height="118" fill="#4c5a7c"/><path d="M0 722h1600" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-160 786h1920" stroke="#fff" stroke-width="9" stroke-dasharray="80 60"/><g><path d="M246 120V738" stroke="#17264d" stroke-width="30" stroke-linecap="round"/><path d="M246 122V736" stroke="#b98a52" stroke-width="18" stroke-linecap="round"/><g><path d="M84 150l-46 41l46 41h324v-82z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="320" y="206" font-size="44" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >אתונה</text></g><g style="transform-origin:158px 191px"><g transform="rotate(-8 158 191)"><rect x="84" y="162" width="148" height="58" rx="8" fill="#fff" stroke="#b3202c" stroke-width="8"/><text x="158" y="206" font-size="42" font-weight="700" fill="#b3202c" text-anchor="middle" direction="rtl" >נפסל</text></g></g><g><path d="M84 256l-46 41l46 41h324v-82z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="320" y="312" font-size="44" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >לונדון</text></g><g style="transform-origin:158px 297px"><g transform="rotate(-8 158 297)"><rect x="84" y="268" width="148" height="58" rx="8" fill="#fff" stroke="#b3202c" stroke-width="8"/><text x="158" y="312" font-size="42" font-weight="700" fill="#b3202c" text-anchor="middle" direction="rtl" >נפסל</text></g></g><g><path d="M84 362l-46 41l46 41h324v-82z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="320" y="418" font-size="44" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >אילת</text></g><g style="transform-origin:158px 403px"><circle cx="158" cy="403" r="31" fill="#1b6b58" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M143 404l11 13l20 -26" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(400 738)"><g><path d="M-24 -40v34M24 -40v34" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><path d="M-44 0q0 -16 20 -16t20 16zM4 0q0 -16 20 -16t20 16z" fill="#17264d"/><rect x="-50" y="-114" width="100" height="80" rx="20" fill="#f0b9b4" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-74" r="11" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -204v-18" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-228" r="9" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-58" y="-204" width="116" height="84" rx="26" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-43" y="-189" width="86" height="54" rx="18" fill="#17264d"/><circle cx="-26" cy="-167" r="8" fill="#f3c34b"/><circle cx="10" cy="-167" r="8" fill="#f3c34b"/><path d="M-20 -146q12 -8 24 0" fill="none" stroke="#f3c34b" stroke-width="5" stroke-linecap="round"/><path d="M48 -92q34 10 26 44" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><g transform="translate(76 -40)"><circle r="25" fill="#dff1ff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 20l20 24" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="12"/></g><g style="transform-origin:-46px -94px"><path d="M-46 -94q-38 -20 -34 -78" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><g transform="translate(-82 -176) rotate(-24)"><path d="M-11 0v-34h22v34z" fill="#b98a52" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-42" r="17" fill="#b98a52" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-42" y="0" width="84" height="24" rx="6" fill="#b3202c" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g></g></g><g><g transform="translate(724 520)"><g><path d="M-24 -40v34M24 -40v34" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><path d="M-44 0q0 -16 20 -16t20 16zM4 0q0 -16 20 -16t20 16z" fill="#17264d"/><rect x="-50" y="-114" width="100" height="80" rx="20" fill="#bcd6ee" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-74" r="11" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -204v-18" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-228" r="9" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-58" y="-204" width="116" height="84" rx="26" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-43" y="-189" width="86" height="54" rx="18" fill="#17264d"/><circle cx="-26" cy="-167" r="8" fill="#f3c34b"/><circle cx="10" cy="-167" r="8" fill="#f3c34b"/><path d="M-22 -150q14 12 28 0" fill="none" stroke="#f3c34b" stroke-width="5" stroke-linecap="round"/><path d="M-60 -196q4 -40 60 -40t60 40z" fill="#17264d" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-60 -196h-26" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="12"/><circle cx="0" cy="-214" r="9" fill="#f3c34b"/></g></g><g transform="translate(868 330)"><g><path d="M-52 60q-14 -120 52 -122q66 2 52 122z" fill="#7a4a2b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-62 150q0 -84 62 -84t62 84z" fill="#7fb39d" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-13 38v30q13 12 26 0v-30z" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-45" cy="4" r="10" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="45" cy="4" r="10" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -8q0 -42 45 -42t45 42v14q-4 46 -45 46t-45 -46z" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-24 -4q8 8 16 0M8 -4q8 8 16 0" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-9 20q9 7 18 0" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-44 -10q8 -40 44 -38q36 -2 44 38q-22 -22 -44 -22t-44 22z" fill="#7a4a2b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><g transform="translate(1000 330)"><g><path d="M-62 150q0 -84 62 -84t62 84z" fill="#8a5ab5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-13 38v30q13 12 26 0v-30z" fill="#d99f72" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-45" cy="4" r="10" fill="#d99f72" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="45" cy="4" r="10" fill="#d99f72" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -8q0 -42 45 -42t45 42v14q-4 46 -45 46t-45 -46z" fill="#d99f72" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-30 -14h26v12q-13 12 -26 0zM4 -14h26v12q-13 12 -26 0zM-4 -12h8" fill="#17264d" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-16 14q16 24 32 0z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-46 -12q-14 -26 4 -34q-4 -22 18 -20q8 -18 26 -8q20 -10 26 10q22 2 16 24q12 12 2 28q-20 -22 -46 -22t-46 22z" fill="#2b2230" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><g transform="translate(1132 330)"><g><circle cx="0" cy="-66" r="24" fill="#d98b3a" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-62 150q0 -84 62 -84t62 84z" fill="#e58a7b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-13 38v30q13 12 26 0v-30z" fill="#f6d3b5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-45" cy="4" r="10" fill="#f6d3b5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="45" cy="4" r="10" fill="#f6d3b5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -8q0 -42 45 -42t45 42v14q-4 46 -45 46t-45 -46z" fill="#f6d3b5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-16" cy="-1" r="5" fill="#17264d"/><circle cx="16" cy="-1" r="5" fill="#17264d"/><path d="M-28 -20l18 7M28 -20l-18 7M-11 23q11 -10 22 0" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -4q-4 -48 45 -48t45 48q-14 -24 -45 -24t-45 24z" fill="#d98b3a" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><g transform="translate(1264 330)"><g><path d="M-62 150q0 -84 62 -84t62 84z" fill="#6f8fc0" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-13 38v30q13 12 26 0v-30z" fill="#c98d62" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-45" cy="4" r="10" fill="#c98d62" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="45" cy="4" r="10" fill="#c98d62" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -8q0 -42 45 -42t45 42v14q-4 46 -45 46t-45 -46z" fill="#c98d62" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-16" cy="-2" r="10" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="-2" r="10" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-14" cy="1" r="4" fill="#17264d"/><circle cx="18" cy="1" r="4" fill="#17264d"/><path d="M-14 24q5 -8 10 0t10 0t8 -2" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-46 -14q0 -40 46 -40t46 40z" fill="#1b6b58" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-46 -14h-26" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><g transform="translate(1396 330)"><g><path d="M-46 -20q-34 10 -30 62q22 0 34 -20M46 -20q34 10 30 62q-22 0 -34 -20" fill="#b3472f" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-62 150q0 -84 62 -84t62 84z" fill="#f0d48a" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-13 38v30q13 12 26 0v-30z" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-45" cy="4" r="10" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="45" cy="4" r="10" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -8q0 -42 45 -42t45 42v14q-4 46 -45 46t-45 -46z" fill="#f3c9a5" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-16" cy="-3" r="5" fill="#17264d"/><circle cx="16" cy="-3" r="5" fill="#17264d"/><path d="M-28 -17q9 -9 18 -4M28 -17q-9 -9 -18 -4" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="0" cy="22" rx="8" ry="9" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-45 -6q0 -46 45 -46t45 46q-20 -4 -30 -24q-20 24 -60 24z" fill="#b3472f" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><path d="M560 700V590q0 -34 36 -40l58 -12l18 -92h796q32 0 32 34v180q0 40 -40 40z" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="8"/><path d="M560 640h940v20q0 40 -40 40H560z" fill="#17264d"/><path d="M672 446h796" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="12"/><path d="M650 540l22 -160" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="10"/><path d="M582 590h34" stroke="#fff" stroke-width="22" stroke-linecap="round"/><path d="M582 590h34" stroke="#17264d" stroke-width="30" stroke-linecap="round" opacity=".0"/><text x="1090" y="592" font-size="142" font-weight="900" font-family="'Segoe UI Black','Segoe UI',Arial" fill="#17264d" text-anchor="middle" letter-spacing="-3">EzWay</text><g transform="translate(1512 604)"><rect x="-6" y="-78" width="70" height="92" rx="10" fill="#e58a7b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 -78v-16h34v16M-6 -48h70" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-20 18h96" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="10"/></g><g transform="translate(690 690)"><g><circle r="60" fill="#17264d"/><circle r="32" fill="#c9dcd2" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -30v60M-30 0h60" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle r="9" fill="#17264d"/></g></g><g transform="translate(1370 690)"><g><circle r="60" fill="#17264d"/><circle r="32" fill="#c9dcd2" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -30v60M-30 0h60" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle r="9" fill="#17264d"/></g></g><g transform="translate(598 552)"><g><g transform="scale(.82)"><path d="M-24 -40v34M24 -40v34" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><path d="M-44 0q0 -16 20 -16t20 16zM4 0q0 -16 20 -16t20 16z" fill="#17264d"/><rect x="-50" y="-114" width="100" height="80" rx="20" fill="#cfe3b8" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-74" r="11" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 -204v-18" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-228" r="9" fill="#f3c34b" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-58" y="-204" width="116" height="84" rx="26" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-43" y="-189" width="86" height="54" rx="18" fill="#17264d"/><circle cx="-12" cy="-167" r="8" fill="#f3c34b"/><circle cx="24" cy="-167" r="8" fill="#f3c34b"/><path d="M-10 -150q12 10 24 0" fill="none" stroke="#f3c34b" stroke-width="5" stroke-linecap="round"/><path d="M-48 -92q-26 14 -30 34M48 -92q22 14 20 34" fill="none" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="14"/><g><path d="M-112 -72l44 -14l46 14l46 -14l46 14v74l-46 -14l-46 14l-46 -14l-44 14z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-90 -28q20 -34 44 -10t44 -8t44 -4" fill="none" stroke="#b3202c" stroke-width="6" stroke-dasharray="4 12" stroke-linecap="round"/></g></g></g></g></g><g><g style="transform-origin:852px 224px"><path d="M748 128h128q24 0 24 24v32q0 24 -24 24H868l-12 26l-14 -26H748q-24 0 -24 -24v-32q0 -24 24 -24z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="812" y="181" font-size="37" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >שקט!</text></g><g style="transform-origin:1000px 118px"><path d="M887 22h162q24 0 24 24v32q0 24 -24 24H1016l-12 26l-14 -26H887q-24 0 -24 -24v-32q0 -24 24 -24z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="968" y="75" font-size="37" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >מסיבה!</text></g><g style="transform-origin:1132px 224px"><path d="M1009 128h242q24 0 24 24v32q0 24 -24 24H1148l-12 26l-14 -26H1009q-24 0 -24 -24v-32q0 -24 24 -24z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="1130" y="181" font-size="37" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >בלי מדרגות!</text></g><g style="transform-origin:1262px 118px"><path d="M1175 22h122q24 0 24 24v32q0 24 -24 24H1278l-12 26l-14 -26H1175q-24 0 -24 -24v-32q0 -24 24 -24z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="1236" y="75" font-size="37" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >בזול!</text></g><g style="transform-origin:1400px 224px"><path d="M1334 128h172q24 0 24 24v32q0 24 -24 24H1416l-12 26l-14 -26H1334q-24 0 -24 -24v-32q0 -24 24 -24z" fill="#fff" stroke="#17264d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="1420" y="181" font-size="37" font-weight="700" fill="#17264d" text-anchor="middle" direction="rtl" >דרכון?</text></g></g></svg>
+</div></header>
+<main class="wrap">
+<section aria-labelledby="h-run">
+<h2 id="h-run">מהלך הריצה</h2>
+<p class="lead">כל רצועה מתחילה אצל השולח ומצביעה על הנמען. לחיצה פותחת את ההודעה המלאה, עם הראיות.</p>
+<div class="choices" id="runs"></div>
+<div class="board" id="board"></div>
+</section>
+<section id="compare" aria-labelledby="h-rounds">
+<h2 id="h-rounds">מה השתנה בין הסבבים</h2>
+<p class="lead">הנימוקים של סוכן התכנון בכל סבב. פס צהוב מסמן נימוק שנוסח מחדש אחרי פסילה.</p>
+<div id="rounds"></div>
+</section>
+<section aria-labelledby="h-q">
+<h2 id="h-q">כשאין פתרון, שואלים את נועה</h2>
+<p class="lead">בתרחיש 4 אי אפשר לעמוד בכל הדרישות. המערכת תכננה שלוש חלופות מלאות ושאלה שאלה אחת. בחר חלופה כדי לראות מה היא כוללת ומה קורה אחרי שבוחרים בה.</p>
+<blockquote id="question"></blockquote>
+<div class="choices" id="alts"></div>
+<div class="answer" id="alt" aria-live="polite"></div>
+</section>
+<section aria-labelledby="h-p">
+<h2 id="h-p">עמוד לכל מטייל</h2>
+<p class="lead">קוד מרכיב את העמוד מהתוכנית השמורה. ליד כל שורה רשום המקור שלה, ומה שאין לו מקור לא נכנס.</p>
+<div class="choices" id="trips"></div>
+<div class="choices" id="people"></div>
+<article class="sheet" id="sheet" aria-live="polite"></article>
+</section>
+</main>
+<footer class="wrap"><p id="origin"></p></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+const NAMES={travel_agent:'סוכן הנסיעות',planner:'סוכן התכנון',auditor:'סוכן הבקרה',organizer:'נועה, המארגנת'};
+const STATUS={feasible:'יש תוכנית',infeasible:'אין פתרון, נשאלה שאלה'};
+const CODE=/((?:DOC|[THA])-[A-Z]{2,3}-[A-Z0-9]+|\d{4}-\d\d-\d\d|\d\d:\d\d-\d\d:\d\d)/;
+// Ids, dates and hours read left to right and never break inside Hebrew text.
+const rich=text=>text.split(CODE).map((part,i)=>i%2?Object.assign(document.createElement('bdi'),{dir:'ltr',textContent:part}):part);
+function el(tag,props={},...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids.filter(k=>k!=null).flatMap(k=>typeof k==='string'?rich(k):[k]));return e}
+function choose(box,items,label,show,start=0){
+  const buttons=items.map((x,i)=>el('button',{type:'button',onclick:()=>pick(i)},...label(x)));
+  function pick(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));show(items[i])}
+  box.replaceChildren(...buttons);pick(start)}
+const list=(title,items)=>items.length?[el('strong',{},title),el('ul',{},...items.map(t=>el('li',{},t)))]:[];
+
+function showRun(run){
+  const lanes=[['planner','בוחר ומנמק'],['travel_agent','מנתב ומחליט'],['auditor','פוסל עם ראיות']].map(([n,d])=>el('div',{className:'lane'},NAMES[n],el('span',{},d)));
+  const rows=[];let round=0;
+  for(const m of run.messages){
+    if(m.round!==round){round=m.round;rows.push(el('div',{className:'round'},`סבב ${round}`))}
+    const out=m.to==='organizer',right=m.sender==='planner'||m.to==='planner';
+    const way=out?'out':(right?'right ':'left ')+((m.sender==='planner'||m.to==='auditor')?'to-left':'to-right');
+    const stamp=m.sender==='auditor'?el('span',{className:'stamp'},m.action==='veto'?'נפסל':'אושר'):null;
+    const more=[...list('הראיות',m.evidence),...list('הערות שלא פוסלות',m.concerns)];
+    rows.push(el('details',{className:`msg ${way} ${m.action}`},
+      el('summary',{},stamp,el('span',{className:'who'},`${NAMES[m.sender]} אל ${NAMES[m.to]}`),el('span',{className:'clip'},m.summary)),
+      more.length?el('div',{className:'more'},...more):null));
+  }
+  $('board').replaceChildren(...lanes,...rows);
+  const several=run.plans.filter(p=>p.rounds.length>1);
+  $('compare').hidden=!several.length;
+  $('rounds').replaceChildren(...several.map(p=>el('div',{className:'rounds'},...p.rounds.map((r,i)=>el('div',{},
+    el('h3',{},`${p.place}, סבב ${i+1}`),
+    i?el('p',{className:'note'},r.same_plan?'התוכנית עצמה לא השתנתה.':'גם התוכנית השתנתה.'):null,
+    el('ol',{},...r.reasons.map((t,n)=>el('li',{className:r.changed.includes(n)?'new':''},t))))))));
+  $('origin').textContent=`הריצה שמוצגת למעלה: evaluation/${run.source}, מודל ${run.model}. בארבע התוכניות הסופיות אף תוכנית לא נפסלה אחרי שתוכננה, ולכן נוספה ריצה אחת מהמדידה שבה זה כן קרה. הנתונים והמטיילים הם מחבילת המטלה.`;
+}
+choose($('runs'),D.runs,r=>[r.final?`${r.scenario}: ${r.title}`:`${r.scenario}: ריצה עם שתי פסילות`,el('small',{},r.final?STATUS[r.status]:'מהמדידה, לא תוכנית סופית')],showRun);
+
+$('question').replaceChildren(...rich(D.question.text));
+choose($('alts'),D.question.alternatives,a=>[`${a.n}. ${a.name}`,el('small',{},a.total)],a=>$('alt').replaceChildren(
+  el('p',{className:'sum'},`${a.name}: ${a.total}`),el('p',{className:'note'},a.hotels.join(', ')),
+  el('div',{className:'result'},el('p',{},el('strong',{},'אם נועה בוחרת בה: '),a.after.changes.join('. ')+'. הקוד בדק את התוכנית שוב מול הדרישות החדשות, והיא עוברת.'),...a.after.conditions.map(c=>el('p',{},c))),
+  el('div',{className:'days'},...a.days.map(d=>el('div',{},el('h4',{},d.date),...d.visits.map(v=>el('p',{},el('time',{},v.time),v.name,el('br'),v.who))))),
+  el('h3',{},'על מה מוותרים ולמה'),el('ul',{},...a.reasons.map(r=>el('li',{},`${r.issue} ${r.decision} ${r.reason}`)))));
+
+const line=x=>el('li',{},x.text,el('span',{className:'src'},x.sources.join(', ')));
+let person='דנה';
+const trips=[...new Set(D.pages.map(p=>p.scenario))];
+choose($('trips'),trips,s=>[`תרחיש ${s.slice(1)}`],s=>{
+  const pages=D.pages.filter(p=>p.scenario===s);
+  choose($('people'),pages,p=>[p.name],p=>{person=p.name;$('sheet').replaceChildren(
+    el('h3',{style:'font-size:1.5rem;margin-top:0'},p.title),
+    ...p.sections.flatMap(x=>[el('h3',{},x.title),el('ul',{},...x.lines.map(line))]),
+    el('h3',{},'כמה זה עולה לך'),el('ul',{},...p.costs.map(line)),el('p',{className:'total'},`סך הכול: ${p.total}`),
+    ...list('הושמט מהעמוד',[...new Set(p.omitted)]))},Math.max(0,pages.findIndex(p=>p.name===person)))},1);
+</script>
+</body>
+</html>

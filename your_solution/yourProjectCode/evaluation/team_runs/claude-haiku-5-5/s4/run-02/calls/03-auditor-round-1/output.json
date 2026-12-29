@@ -1,0 +1,215 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-09",
+        "A-ETH-03",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "A-ETH-03",
+        "dana",
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "itai",
+        "noa",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-10",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "itai",
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "T-ETH-B1",
+        "T-ETH-F1",
+        "T-ETH-F2",
+        "T-ETH-B2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "A-ETH-01",
+        "T-ETH-B2",
+        "T-ETH-R1",
+        "T-ETH-R2",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "T-ETH-B1",
+        "T-ETH-R2",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "T-ETH-B1",
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "T-ETH-R2",
+        "T-ETH-R1",
+        "A-ETH-01",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1",
+        "A-ETH-04",
+        "P1.2027-03-07",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "P1.2027-03-07",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "התוכנית P1 היא טיול בארץ (אילת), והתרחיש דורש חו\"ל בלבד. הוויתור על abroad_only מופיע רק בשורת התקציב, ואף נימוק לא מסביר למארגנת שזו החלטה שהיא צריכה לאשר במפורש.",
+      "fact_ids": [
+        "trip",
+        "ETH",
+        "P1.cost",
+        "ways_out"
+      ]
+    },
+    {
+      "text": "איתי הולך לבד בשני הערבים היחידים שבהם יש לו פעילות לילה (יום שני ויום רביעי), ובשעות האלה אף אחד אחר מהקבוצה לא משתתף בפעילות. זה לא נכתב בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ]
+    }
+  ]
+}

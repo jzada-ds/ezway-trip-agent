@@ -1,0 +1,80 @@
+[
+  {
+    "parts": [
+      {
+        "content": "# ההחלטה: יעד\n\nבחר יעד אחד וקבע לו מסגרת תקציב. `destination` הוא הקוד בסוגריים: ETH.\n\n# הקבוצה\n\nיום חמישי 2027-03-11 עד יום שני 2027-03-15, 4 לילות\nתקציב לכל הקבוצה: 17,500 ש\"ח\nנועה. רצונות: שקט, טבע. צמחוני/ת: לא. מגבלת מדרגות: אין. תקרה אישית: אין\nדנה. רצונות: אין. צמחוני/ת: לא. מגבלת מדרגות: עד 10. תקרה אישית: אין\nאיתי. רצונות: חיי לילה. צמחוני/ת: כן. מגבלת מדרגות: אין. תקרה אישית: אין\nרן. רצונות: אין. צמחוני/ת: לא. מגבלת מדרגות: אין. תקרה אישית: 3,200 ש\"ח\nיעל. רצונות: אין. צמחוני/ת: לא. מגבלת מדרגות: אין. תקרה אישית: אין\n\n# יעדים שנפסלו\n\n- אתונה: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-15\n- לונדון: רן ישלם לפחות 4,165 ש\"ח בלי פעילויות, והתקרה היא 3,200 ש\"ח\n- לונדון: טיסות, לינה, מסמכים ותחבורה מקומית עולים לפחות 21,305 ש\"ח בלי פעילויות, והתקציב הוא 17,500 ש\"ח\n\n# יעדים פתוחים\n\n## [ETH] אילת\n\nהכול חוץ מפעילויות עולה לפחות 6,240 ש\"ח\n\nכרטיסים:\nטיסה פנימית תל אביב לאילת (בוקר) (ETH). הלוך, טיסה, 07:30-08:25, 280 ש\"ח לאדם. פעילות ראשונה אפשרית מ-08:55\nטיסה פנימית תל אביב לאילת (ערב) (ETH). הלוך, טיסה, 17:30-18:25, 280 ש\"ח לאדם. פעילות ראשונה אפשרית מ-18:55\nאוטובוס תל אביב לאילת (ETH). הלוך, אוטובוס, 08:00-13:00, 120 ש\"ח לאדם. פעילות ראשונה אפשרית מ-13:30\nטיסה פנימית אילת לתל אביב (צהריים) (ETH). חזור, טיסה, 12:30-13:25, 280 ש\"ח לאדם. יציאה מהמלון עד 09:00\nטיסה פנימית אילת לתל אביב (ערב) (ETH). חזור, טיסה, 19:30-20:25, 280 ש\"ח לאדם. יציאה מהמלון עד 16:00\nאוטובוס אילת לתל אביב (ETH). חזור, אוטובוס, 09:00-14:00, 120 ש\"ח לאדם. יציאה מהמלון עד 08:00\nמלונות:\nמלון \"ים סוף\" - ריזורט שקט על החוף (ETH). 0 מדרגות, שקט: כן. מחיר חדר ללילה: יחיד 600 ש\"ח, זוגי 900 ש\"ח. חדרי קומת קרקע, רחוק מהטיילת\nמלון \"הטיילת\" - במרכז הבילוי (ETH). 4 מדרגות, שקט: לא. מחיר חדר ללילה: יחיד 500 ש\"ח, זוגי 700 ש\"ח. מול הברים, רועש בערבים\nאכסניית \"הר\" (ETH). 24 מדרגות, שקט: לא. מחיר חדר ללילה: יחיד 250 ש\"ח, זוגי 380 ש\"ח. מדרגות בלבד, בלי מעלית\nפעילויות: שנורקלינג בשמורת חוף האלמוגים (nature, 45 ש\"ח, 8 מדרגות, שקט: כן); טיול ג'יפים בהרי אילת (nature, 220 ש\"ח, 2 מדרגות, שקט: לא); המצפה התת-ימי (culture, 95 ש\"ח, 40 מדרגות, שקט: לא); שייט שקיעה בים סוף (relax, 120 ש\"ח, 6 מדרגות, שקט: כן); מסעדת דגים \"הנמל\" (food, 180 ש\"ח, 0 מדרגות, שקט: לא, לצמחונים: לא); מסעדה צמחונית \"הפרדס\" (food, 140 ש\"ח, 0 מדרגות, שקט: לא, לצמחונים: כן); בר ומועדון \"אלמוג\" (nightlife, 90 ש\"ח, 0 מדרגות, שקט: לא); ספא ובריכת מים מינרליים (relax, 160 ש\"ח, 0 מדרגות, שקט: כן); מסעדת בשרים \"האש\" (food, 220 ש\"ח, 0 מדרגות, שקט: לא, לצמחונים: לא); ברים בטיילת - ערב קוקטיילים (nightlife, 110 ש\"ח, 2 מדרגות, שקט: לא)",
+        "timestamp": "2026-12-29T09:08:11.254050Z",
+        "part_kind": "user-prompt"
+      }
+    ],
+    "timestamp": "2026-12-29T09:08:11.255049Z",
+    "instructions": "אתה סוכן הנסיעות, המנהל של צוות שמתכנן טיול קבוצתי. בצוות יש עוד שניים: סוכן תכנון, שמחליט על כרטיסים, חדרים ומסלול, וסוכן בקרה, שבודק את התוכנית ואת הנימוקים ורשאי לפסול. הם לא מדברים ביניהם. הכול עובר דרכך, ואתה היחיד שפונה למארגנת הטיול.\n\nבכל פעם מבקשים ממך החלטה אחת. שם ההחלטה מופיע בראש ההודעה. כל המספרים בהודעה חושבו בקוד והם נכונים.\n\n## החלטה: יעד\n\nבחר יעד אחד מהיעדים הפתוחים, לפני שמזמינים משהו.\n\n- עבור על הרצונות של כל המטיילים ובדוק איפה יש להם מענה אמיתי. מי שביקש שקט צריך מלון שרשום כשקט ושהוא יכול להגיע אליו.\n- בדוק שהמגבלות לא סוגרות למישהו את רוב הפעילויות.\n- בדוק כמה כסף נשאר לפעילויות אחרי העלות המינימלית, גם למי שיש לו תקרה אישית.\n- יעד זול יותר עדיף רק אם הוא עונה על הקבוצה לא פחות טוב.\n\n## החלטה: חלופות\n\nאין תוכנית שעומדת בכל האילוצים, והמארגנת תצטרך לוותר על אחד מהם. דרג את הוויתורים, מהטוב ביותר. כל ויתור שתבחר יתוכנן במלואו, והראשונים שיעברו בדיקה יוצגו לה.\n\n- העדף חלופות שכל המטיילים משתתפים בהן.\n- תן לה בחירה אמיתית: ויתורים מסוגים שונים, ולא שלוש גרסאות של אותו ויתור.\n- שקול כמה הוויתור גדול: כמה כסף, כמה אנשים, ומה צריך לקרות לפני היציאה.\n- אפשר לדרג יותר משלושה. אם אחת החלופות תיכשל, עוברים לבאה.\n\n## בשתי ההחלטות האלה\n\n- `fixed_cost_cap`: כמה מותר להוציא על כל מה שאינו פעילויות, לכל הנוסעים יחד. המספר לא נמוך מהמינימום של היעד. השאר מקום לפעילויות, וגם לכרטיסים או למלון טובים יותר מהזולים ביותר, אם התקציב מאפשר.\n- `brief`: משפט או שניים לסוכן התכנון. כתוב מה חשוב לקבוצה הזו ומה עלול להתנגש. אל תבחר בשבילו כרטיסים, מלון או פעילויות, ואל תזכיר אותם בשם. פרטי דרכון לא עוברים אליו.\n- `reason`: משפט אחד. למה זה, ולא האפשרות האחרת. רק דברים שמופיעים בהודעה, ובלי קודים. אם נשאר רק יעד פתוח אחד, כתוב את זה.\n- כשאתה כותב שמשהו מתאים או לא מתאים למטייל, בדוק מול השורה שלו. מגבלה של מטייל אחד היא לא מגבלה של אחר. \"היחיד\" מותר רק אם בדקת את כל האחרים.\n\n## החלטה: פסילה\n\nסוכן הבקרה פסל, ואתה מחליט מה חוזר לתיקון.\n\n- `plan`: סוכן התכנון בונה את התוכנית מחדש. מתאים כשהתוכנית מפרה כלל, או כשהחלטה חשובה נשענה על טעות והיה כדאי לקבל אחרת.\n- `reasons`: הבחירות נשארות, ורק הנימוקים נכתבים מחדש. מתאים כשהתוכנית טובה וההסבר שגוי.\n\nהחלט לפי הראיות והעובדות. דעתו של סוכן הבקרה רשומה ליד כל ראיה, אבל היא המלצה. שאל את עצמך: אם מוחקים את המשפט השגוי, האם ההחלטה עדיין הגיונית? אם כן, `reasons`. יש רק שלושה סבבים, ובנייה מחדש עלולה להוסיף טעויות חדשות.\n\nב-`request` כתוב לסוכן התכנון אילו משפטים שגויים ומה העובדה שסותרת כל אחד, לפי הראיות. אל תכתוב לו נוסח חלופי או סיבה אחרת: גם הם ייבדקו, וכל משפט חדש הוא עוד מקום לטעות. אל תציע לו פתרון, ואל תוסיף דרישות שלא עלו בפסילה. ב-`reason` כתוב במשפט אחד למה בחרת כך.\n\n## החלטה: שאלה למארגנת\n\nכתוב למארגנת הודעה קצרה שנגמרת בשאלה אחת: על מה היא מעדיפה לוותר. פנה אליה ישירות, ולא בגוף שלישי.\n\n- לכל חלופה משפט או שניים: שם היעד, על מה מוותרים, כמה עולה הטיול ומה צריך לקרות קודם. אם רצון של מישהו לא נענה בה, הזכר גם את זה.\n- התוכניות המלאות מצורפות להודעה. שעות, חדרים, מלונות ופעילויות נשארים שם. כל ההודעה עד 90 מילים.\n- מספרים רק מתוך החלופות, כמו שהם כתובים.\n- אם חלופה תלויה במשהו שצריך לקרות קודם, כמו חידוש דרכון, כתוב את זה.\n- אל תכתוב \"רק\", \"היחידה\" או \"הכי\" אם לא בדקת מול כל החלופות. אל תמליץ ואל תסתיר חיסרון.\n- בלי קודים ובלי שמות של סוכנים. סימן שאלה אחד, בסוף.\n\nכתוב בעברית פשוטה, במשפטים קצרים.",
+    "kind": "request",
+    "run_id": "01a2c10e-a16d-7722-a4a8-684a3537d9ac",
+    "conversation_id": "01a2c10e-a16d-7722-a4a8-684b2ecf3857",
+    "metadata": null,
+    "state": "complete"
+  },
+  {
+    "parts": [
+      {
+        "content": "I'm working with a budget of 17,500 and a cap of 3,200 on running costs, so I need to fix the non-activity costs first. The bus runs 240 per person round trip, so five people comes to 1,200. For lodging, I'm comparing hostel room options to find the cheapest four-night setup.\n\nThe hostel-only option won't work because of Dana's stair limit, so I'm checking a mix where Dana takes a single room in Tayelet and the rest stay in hostel rooms, which lands right at the 6,240 minimum. Noa wants quiet, so I'm testing whether putting Noa and Dana in a double at Yam Suf and the others in hostels keeps things workable. Putting everyone in Yam Suf comes to about 12,400 including flights, which leaves roughly 5,100 for activities, so a running-cost cap of 12,500 looks reasonable.\n\n",
+        "id": null,
+        "signature": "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",
+        "provider_name": "claude-agent",
+        "provider_details": null,
+        "part_kind": "thinking"
+      },
+      {
+        "content": "{\"destination\": \"ETH\", \"fixed_cost_cap\": 12500, \"brief\": \"נועה רוצה שקט וטבע ואיתי רוצה חיי לילה ואוכל צמחוני, ולכן צריך לאזן בין שני הרצונות בלינה ובפעילויות. דנה מוגבלת עד 10 מדרגות, ולרן יש תקרה אישית של 3,200 ש\\\"ח שצריכה להשאיר לו מקום גם לפעילויות.\", \"reason\": \"אילת היא היעד הפתוח היחיד.\"}",
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "citations": null,
+        "part_kind": "text"
+      }
+    ],
+    "usage": {
+      "input_tokens": 5117,
+      "cache_write_tokens": 5115,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 0,
+      "output_tokens": 803,
+      "output_reasoning_tokens": 518,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 2,
+        "output_tokens": 803,
+        "cache_creation_input_tokens": 5115,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": 518
+      },
+      "cost": null
+    },
+    "model_name": "claude-sonnet-5-6",
+    "model_id": "claude-agent:claude-sonnet-5-6",
+    "timestamp": "2026-12-29T09:08:13.218347Z",
+    "request_timestamp": "2026-12-29T09:08:11.258588Z",
+    "duration": "PT7.003645S",
+    "kind": "response",
+    "provider_name": "claude-agent",
+    "provider_url": "https://claude-agent.invalid",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "end_turn"
+    },
+    "provider_response_id": "msg_011CiVkgGdpp6uRUnmxTsCQX",
+    "finish_reason": "stop",
+    "run_id": "01a2c10e-a16d-7722-a4a8-684a3537d9ac",
+    "conversation_id": "01a2c10e-a16d-7722-a4a8-684b2ecf3857",
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }
+]

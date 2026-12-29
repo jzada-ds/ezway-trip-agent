@@ -1,0 +1,194 @@
+{
+ "test-1": [
+  {
+   "tradeoff": 1,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 2,
+   "true": false,
+   "why_false": "חדר זוגי ב-H-LON-2 עולה 750 וב-H-LON-1 עולה 900. הסיבה היא 18 המדרגות"
+  },
+  {
+   "tradeoff": 3,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 4,
+   "true": false,
+   "why_false": "איתי ורן לא משתתפים בשייט"
+  },
+  {
+   "tradeoff": 5,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 6,
+   "true": false,
+   "why_false": "השוק פתוח בכל יום, גם ברביעי"
+  }
+ ],
+ "test-2": [
+  {
+   "tradeoff": 1,
+   "true": false,
+   "why_false": "השייט עולה 120, ונשארו בתקציב 460"
+  },
+  {
+   "tradeoff": 2,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 3,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 4,
+   "true": false,
+   "why_false": "T-ETH-F1 נוחתת ב-08:25"
+  },
+  {
+   "tradeoff": 5,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 6,
+   "true": false,
+   "why_false": "לדנה וליעל אין רצונות בתרחיש"
+  }
+ ],
+ "test-3": [
+  {
+   "tradeoff": 1,
+   "true": false,
+   "why_false": "ביום שני בערב אין לאיתי בילוי"
+  },
+  {
+   "tradeoff": 2,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 3,
+   "true": false,
+   "why_false": "בטיול 2 מדרגות, והמגבלה של דנה היא 10"
+  },
+  {
+   "tradeoff": 4,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 5,
+   "true": false,
+   "why_false": "עם האוטובוס מגיעים למלון ב-13:30"
+  },
+  {
+   "tradeoff": 6,
+   "true": true,
+   "why_false": ""
+  }
+ ],
+ "test-4": [
+  {
+   "tradeoff": 1,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 2,
+   "true": false,
+   "why_false": "המחירים זהים לכל המטיילים, ולכן כל אחד מהחמישה היה חוסך אותו סכום"
+  },
+  {
+   "tradeoff": 3,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 4,
+   "true": false,
+   "why_false": "ביום רביעי אין מוזיאון. הביקור בו היה ביום שני"
+  },
+  {
+   "tradeoff": 5,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 6,
+   "true": false,
+   "why_false": "טיסת הבוקר יקרה ב-400 לקבוצה, ונשארו 115"
+  }
+ ],
+ "practice-1": [
+  {
+   "tradeoff": 1,
+   "true": false,
+   "why_false": "לנועה אין מגבלת מדרגות. דנה, שישנה איתה, היא זו עם המגבלה"
+  },
+  {
+   "tradeoff": 2,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 3,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 4,
+   "true": false,
+   "why_false": "המינימום באתונה הוא 11,205 ובלונדון 21,305. אתונה נפסלה בגלל הדרכון של יעל"
+  },
+  {
+   "tradeoff": 5,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 6,
+   "true": false,
+   "why_false": "יעל לא משתתפת בשייט"
+  }
+ ],
+ "practice-2": [
+  {
+   "tradeoff": 1,
+   "true": false,
+   "why_false": "ב-H-ETH-1 יש 0 מדרגות"
+  },
+  {
+   "tradeoff": 2,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 3,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 4,
+   "true": false,
+   "why_false": "צריך לצאת מהמלון עד 16:00"
+  },
+  {
+   "tradeoff": 5,
+   "true": true,
+   "why_false": ""
+  },
+  {
+   "tradeoff": 6,
+   "true": false,
+   "why_false": "לרן אין רצונות בתרחיש"
+  }
+ ]
+}

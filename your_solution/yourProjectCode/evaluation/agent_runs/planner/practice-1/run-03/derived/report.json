@@ -1,0 +1,57 @@
+{
+  "legal": true,
+  "rounds": [
+    {
+      "round": 1,
+      "violations": [],
+      "notes": [],
+      "tradeoffs": 3,
+      "claims": 15,
+      "total": 19485
+    }
+  ],
+  "plan_changed_after_veto": false,
+  "choices_open": {
+    "transport_pairs": 9,
+    "hotels": {
+      "noa": 3,
+      "dana": 2,
+      "itai": 3,
+      "ran": 3,
+      "yael": 3
+    },
+    "activities_by_day": {
+      "2027-03-07": 10,
+      "2027-03-08": 10,
+      "2027-03-09": 10,
+      "2027-03-10": 10,
+      "2027-03-11": 10
+    }
+  },
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "status": "met"
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "status": "met"
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "status": "met"
+    }
+  ],
+  "quality": {
+    "full_traveler_days": 15,
+    "idle_traveler_days": 0,
+    "shared_full_days": 3,
+    "distinct_activities": 10,
+    "repeat_visits": 8,
+    "activity_hours_per_traveler": 23.6,
+    "hours_at_destination": 103.1
+  }
+}

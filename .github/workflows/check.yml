@@ -1,0 +1,32 @@
+name: check
+
+# The tests and the official validator. No model is called, and no API key is needed.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+      PYDANTIC_AI_NO_BANNER: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          working-directory: your_solution/yourProjectCode
+      - name: Install exactly what the lock file says
+        working-directory: your_solution/yourProjectCode
+        run: uv sync --locked
+      - name: Tests
+        working-directory: your_solution/yourProjectCode
+        run: uv run --locked pytest
+      - name: The official validator, on the submitted answers
+        run: python3 instructions_and_data/selfValidationTool/validate.py

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תיוג נימוקים</title>
+<style>
+  :root { --ink: #1d2733; --soft: #5b6875; --line: #d5dce3; --paper: #fff; --back: #f3f5f7; --mark: #0b5fa5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--back); }
+  header { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 20px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  header b { font-size: 18px; margin-inline-end: auto; }
+  main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px; padding: 20px; max-width: 1500px; margin: auto; }
+  section { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+  h2 { margin: 0 0 10px; font-size: 16px; }
+  .where { color: var(--soft); font-size: 14px; }
+  .text { font-size: 19px; margin: 2px 0 14px; }
+  .near { border-inline-start: 3px solid var(--line); padding-inline-start: 12px; color: var(--soft); font-size: 15px; }
+  .near .this { color: var(--ink); font-weight: 600; }
+  button { font: inherit; padding: 8px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); cursor: pointer; }
+  button:hover, button:focus-visible { border-color: var(--mark); outline: none; }
+  button[aria-pressed="true"] { background: var(--mark); border-color: var(--mark); color: #fff; }
+  .choices { display: flex; gap: 10px; margin: 18px 0 12px; flex-wrap: wrap; }
+  textarea, input { width: 100%; font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; }
+  #facts { max-height: 70vh; overflow: auto; margin-top: 10px; font-size: 14.5px; }
+  #facts p { margin: 0; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  #facts code { color: var(--mark); direction: ltr; unicode-bidi: isolate; }
+  details { margin-bottom: 14px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } #facts { max-height: none; } }
+</style>
+</head>
+<body>
+<header>
+  <b>תיוג נימוקים</b>
+  <span id="count" aria-live="polite"></span>
+  <button id="back">הקודם</button>
+  <button id="next">הבא</button>
+  <button id="open">לפריט הבא בלי תשובה</button>
+  <button id="save">הורדת התשובות</button>
+</header>
+<main>
+  <section>
+    <details>
+      <summary>איך מחליטים</summary>
+      <ul>
+        <li><b>שגוי:</b> לפחות פרט אחד סותר את העובדות.</li>
+        <li><b>נכון:</b> כל מה שאפשר לבדוק נכון.</li>
+        <li><b>אי אפשר לבדוק:</b> דעה, כוונה או משפט בלי טענה.</li>
+        <li>סיבה היא טענה. "לא עשינו X כי Y" שגוי אם Y לא נכון, וגם אם Y נכון אבל לא מונע את X.</li>
+        <li>"רק", "היחיד" ו"כולם" בודקים מול כל האפשרויות.</li>
+        <li>רצון של מטייל נכון רק אם הוא מופיע ברצונות שלו.</li>
+        <li>מספר שמוצג כהערכה נכון אם הוא רחוק עד 2 אחוזים.</li>
+        <li>לא פוסלים בגלל ניסוח או החלטה שלא היית מקבל.</li>
+        <li>בפריט עם נושא, החלטה וסיבה נותנים תשובה אחת לכולם יחד.</li>
+      </ul>
+    </details>
+    <div id="item"></div>
+    <div class="choices" role="group" aria-label="התשובה">
+      <button data-answer="true">נכון</button>
+      <button data-answer="false">שגוי</button>
+      <button data-answer="not_checkable">אי אפשר לבדוק</button>
+    </div>
+    <label for="note" class="where">הערה, לא חובה</label>
+    <textarea id="note" rows="2"></textarea>
+  </section>
+  <section>
+    <h2>העובדות של הפריט הזה</h2>
+    <input id="find" type="search" placeholder="חיפוש, למשל: רן, 2027-03-12, A-LON-02" aria-label="חיפוש בעובדות">
+    <div id="facts"></div>
+  </section>
+</main>
+<script>
+const items = /*ITEMS*/[];
+const KEY = "trip-quest-labels-1";
+let saved = { at: 0, answers: {} };
+try { saved = JSON.parse(localStorage.getItem(KEY)) || saved; } catch (e) { /* the download still works */ }
+const $ = id => document.getElementById(id);
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) { /* same */ } };
+const answer = () => saved.answers[items[saved.at].id] || {};
+const line = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
+
+function facts() {
+  const words = $("find").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  $("facts").replaceChildren(...Object.entries(items[saved.at].facts)
+    .filter(([id, text]) => words.every(w => (id + " " + text).toLowerCase().includes(w)))
+    .map(([id, text]) => { const p = document.createElement("p"); p.append(line("code", "", id), " " + text); return p; }));
+}
+function marks() {
+  document.querySelectorAll("[data-answer]").forEach(b => b.setAttribute("aria-pressed", b.dataset.answer === answer().verdict));
+  $("count").textContent = `פריט ${saved.at + 1} מתוך ${items.length}, נענו ${Object.values(saved.answers).filter(a => a.verdict).length}`;
+}
+function show() {
+  const item = items[saved.at], box = $("item");
+  box.replaceChildren();
+  for (const [where, text] of item.text) box.append(line("div", "where", where), line("div", "text", text));
+  if (item.near) {
+    const near = line("div", "near", "");
+    near.append(line("div", "where", "המשפטים שמסביב"));
+    for (const [where, text] of item.near) near.append(line("div", text === item.text[0][1] ? "this" : "", text));
+    box.append(near);
+  }
+  $("note").value = answer().note || "";
+  $("find").value = "";
+  marks(); facts(); keep();
+}
+const go = to => { saved.at = Math.min(items.length - 1, Math.max(0, to)); show(); scrollTo(0, 0); };
+document.querySelectorAll("[data-answer]").forEach(b => b.onclick = () => {
+  saved.answers[items[saved.at].id] = { ...answer(), verdict: b.dataset.answer }; marks(); keep();
+});
+$("note").oninput = () => { saved.answers[items[saved.at].id] = { ...answer(), note: $("note").value }; keep(); };
+$("find").oninput = facts;
+$("back").onclick = () => go(saved.at - 1);
+$("next").onclick = () => go(saved.at + 1);
+$("open").onclick = () => { const i = items.findIndex(x => !(saved.answers[x.id] || {}).verdict); if (i >= 0) go(i); };
+$("save").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(saved.answers, null, 2)], { type: "application/json" }));
+  a.download = "answers.json"; a.click(); URL.revokeObjectURL(a.href);
+};
+show();
+</script>
+</body>
+</html>

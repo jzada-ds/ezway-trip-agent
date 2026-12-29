@@ -1,0 +1,79 @@
+{
+ "practice": [
+  {
+   "name": "practice-1",
+   "scenario": "s1",
+   "destination": "ETH",
+   "runs": 1
+  },
+  {
+   "name": "practice-2",
+   "scenario": "s3",
+   "destination": "LON",
+   "runs": 1
+  }
+ ],
+ "test": [
+  {
+   "name": "s2",
+   "scenario": "s2",
+   "destination": "ETH",
+   "runs": 3
+  },
+  {
+   "name": "s1",
+   "scenario": "s1",
+   "destination": "LON",
+   "runs": 1
+  },
+  {
+   "name": "s3",
+   "scenario": "s3",
+   "destination": "ETH",
+   "runs": 1
+  },
+  {
+   "name": "changed",
+   "scenario": "s2",
+   "destination": "ETH",
+   "runs": 1,
+   "changes": {
+    "trip": {
+     "start_date": "2027-04-08",
+     "end_date": "2027-04-12"
+    },
+    "group_budget_ils": 13500,
+    "personal_budget_ils": {
+     "ran": 2700
+    }
+   },
+   "world_changes": {
+    "activities": {
+     "A-ETH-07": {
+      "price_pp": 150
+     }
+    },
+    "hotels": {
+     "H-ETH-1": {
+      "room_price_per_night": {
+       "single": 650,
+       "double": 950
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "s4-four",
+   "scenario": "s4",
+   "destination": "LON",
+   "runs": 1,
+   "relaxes": [
+    "everyone_travels"
+   ],
+   "leaves_out": [
+    "yael"
+   ]
+  }
+ ]
+}

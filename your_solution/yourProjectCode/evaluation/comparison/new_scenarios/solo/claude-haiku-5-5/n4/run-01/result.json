@@ -1,0 +1,32 @@
+{
+  "status": "infeasible",
+  "rounds": {
+    "אילת, בלי הדרישה לחו\"ל": 1,
+    "לונדון, בלי נועה": 1,
+    "אתונה, אחרי חידוש דרכון": 1
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "options_open": 9,
+  "plan_changed_after_check": false,
+  "usage": {
+    "requests": 2,
+    "input_tokens": 70212,
+    "output_tokens": 53259,
+    "thinking_tokens": 46048,
+    "model_seconds": 213.9,
+    "wall_seconds": 214.0,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "solo": {
+      "requests": 2,
+      "input_tokens": 70212,
+      "output_tokens": 53259,
+      "thinking_tokens": 46048,
+      "model_seconds": 213.9,
+      "wall_seconds": 214.0,
+      "schema_retries": 0
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+    "parts": [
+      {
+        "content": "The destination looks like it needs an ID, possibly \"ETH\", so I'll retry the request with \"ETH\" as the destination.\n\n",
+        "id": null,
+        "signature": "CAQSmgYKEAgkGAI4AUIIdGhpbmtpbmcSDBgHmZxTvyQO1BimHBoMxHkbQJPF3muc7bSiIjD4SvL/xymumaqVEKqSNV+fg/uky4jZrmBdyrB3jY4WL3/gQmdg+MsuIuru+MboA2QqtwXziRIcGU9Z+gkzmu64t+wCzdGPOiw5+IMMGSnoVM2RpjhpJuYrlaUhrnqG4QsNSmnKWvMKYaN65Jou35J8vYg3OeviqylRyxrd5MZdljjR5UEb7bluVooQDg403ms/dURujVnN4+SKfTGTorO161oIOijqBfHetrpEJzckdkCSqbUOEjk6quO9bJ8kqToQm3bR7m9cOFcUanErn5suz/aVb7rGhK3zoDsyX62Sd+nEbNTVsQhQvUkRTDELpmp332LT5c5idUM7yHe2fiZvRbobgoSZjb0opIr0rpfYZJYalem8CfZEZ+w2qPj8m0oqjJ/ZKN8ZfQqIDEz750vZpuo+mc9XJCoNLE5wvn7aqDon+dytmItwJaU/lVn98VRVeextAb6dxz7jiYDEhm+Q2hsn9Ffu6wGM3SDEzEyPF8aqY3uTPR+pCwKMPF4w3C7+THgEbvVNUAiP77JEgcitwRGgZYpR5fwtuQUmrbhg+ayH9wCsIS+wB8MXKWGTUIkz8HGcq+UivUvbIjoviZm6DOd2kV6MEK6takNbz2puM3Sk4aA80I+yahgO8UaLYvAraAQPxZEsifwDvKF+k9/H/qPiw+Rx6nMqizGgwp6iQKuESD5+WaE2g/15jGzpUEvgrWJEJaLkXebfzCtPdkG5bM1x7QaqcECAcOXsR0w+jnYb00q8V/KQAHfcJRpurGJcvRKM1ymkitfP68PybhjGM5oUCfWwyBQKxbJ22vPbo9sblg3wk2A4nhhSyInBN5vMuxapAvs9J9++tiFEJVsIgwftbPhedBu2jV9ic6lqPg2AG08r73a2xOuegjRveYQU/FuInWkEmKT4duPr7J9NWD6tflUYDwyARjw0YDMXpBx1MjtS1QMpm1zJkKMqR2JAeBfCC5BoXs2N1wA2IhBPoqevqYLZXqt9cxgB",
+        "provider_name": "claude-agent",
+        "provider_details": null,
+        "part_kind": "thinking"
+      },
+      {
+        "tool_name": "quote_draft",
+        "args": "{\"destination\": \"ETH\", \"traveler_ids\": [\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"], \"transport\": [{\"transport_id\":\"T-ETH-F1\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-ETH-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}], \"lodging\": [{\"hotel_id\":\"H-ETH-1\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"noa\",\"dana\"]},{\"room_type\":\"double\",\"traveler_ids\":[\"ran\",\"yael\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"itai\"]}]}], \"visits\": [{\"date\":\"2027-03-11\",\"activity_id\":\"A-ETH-08\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-12\",\"activity_id\":\"A-ETH-02\",\"start\":\"08:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-12\",\"activity_id\":\"A-ETH-06\",\"start\":\"13:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-13\",\"activity_id\":\"A-ETH-01\",\"start\":\"08:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-13\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-14\",\"activity_id\":\"A-ETH-04\",\"start\":\"17:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-15\",\"activity_id\":\"A-ETH-01\",\"start\":\"08:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}]}",
+        "tool_call_id": "toolu_01VqC4EZZLqA19Bu16PCTXxV",
+        "tool_kind": null,
+        "ui_visibility": null,
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "part_kind": "tool-call"
+      }
+    ],
+    "usage": {
+      "input_tokens": 28410,
+      "cache_write_tokens": 19262,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 9146,
+      "output_tokens": 879,
+      "output_reasoning_tokens": 26,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 2,
+        "output_tokens": 879,
+        "cache_creation_input_tokens": 19262,
+        "cache_read_input_tokens": 9146,
+        "thinking_tokens": 26
+      },
+      "cost": null
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_id": null,
+    "timestamp": "2026-12-29T06:46:14.607805Z",
+    "request_timestamp": "2026-12-29T06:46:13.356236Z",
+    "duration": "PT3.578348S",
+    "kind": "response",
+    "provider_name": "claude-agent",
+    "provider_url": "https://claude-agent.invalid",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "tool_use"
+    },
+    "provider_response_id": "msg_011CiVZrJqmyvCasedh3U9e5",
+    "finish_reason": "tool_call",
+    "run_id": null,
+    "conversation_id": null,
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }

@@ -1,0 +1,231 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "A-ETH-02",
+        "trip"
+      ],
+      "why": "נכתב שהג'יפים פתוחים רק ביום שישי, אבל הם פתוחים גם בחמישי, בראשון ובשני (סגורים רק בשבת).",
+      "verdict": "false"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.2027-03-12"
+      ],
+      "why": "נכתב ששאר הקבוצה בג'יפים, אבל איתי בספא עם נועה ורק דנה, רן ויעל בג'יפים.",
+      "verdict": "false"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "noa",
+        "A-ETH-02"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "noa",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "itai",
+        "noa",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-14",
+        "P1.2027-03-15"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "P1.ran",
+        "H-ETH-2",
+        "H-ETH-3",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P1.ran",
+        "P1.yael",
+        "H-ETH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P1.ran",
+        "H-ETH-2",
+        "H-ETH-3",
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

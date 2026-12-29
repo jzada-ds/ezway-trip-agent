@@ -1,0 +1,354 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.2027-04-13",
+        "A-ETH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-04-13",
+        "A-ETH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-04-13",
+        "A-ETH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "A-ETH-05",
+        "A-ETH-06",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "P1.2027-04-14",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "A-ETH-03",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-04-14",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "P1.2027-04-14",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "A-ETH-03",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.2027-04-15",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "A-ETH-01",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.2027-04-15",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.2027-04-15",
+        "A-ETH-01",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "A-ETH-01",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.itai",
+        "P1.dana",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "T-ETH-B2",
+        "T-ETH-R2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "T-ETH-R2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "T-ETH-R2",
+        "P1.2027-04-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "T-ETH-R2",
+        "P1.2027-04-15",
+        "A-ETH-06",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "P1.noa",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "P1.dana",
+        "P1.yael",
+        "P1.itai",
+        "P1.ran",
+        "H-ETH-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 26,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 27,
+      "fact_ids": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 28,
+      "fact_ids": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 29,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 30,
+      "fact_ids": [
+        "noa",
+        "A-ETH-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 31,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "התוכנית מוותרת על אילוץ abroad_only ומתכננת באילת, יעד בארץ, בזמן שהתרחיש דורש יעד בחו\"ל. הנימוקים לא מזכירים את זה.",
+      "fact_ids": [
+        "P1.cost",
+        "ETH"
+      ]
+    },
+    {
+      "text": "נועה לא משתתפת בחלק גדול מהפעילויות המשותפות: שייט השקיעה ב-12 באפריל, ברים בטיילת וארוחת הדגים ב-13 באפריל, שנורקל ב-15 באפריל, וכן היא לא בבר ב-14 באפריל. בבוקר של 14 וה-15 באפריל אין לה שום פעילות, ואף נימוק לא מתייחס לזה.",
+      "fact_ids": [
+        "P1.2027-04-12",
+        "P1.2027-04-13",
+        "P1.2027-04-14",
+        "P1.2027-04-15"
+      ]
+    }
+  ]
+}

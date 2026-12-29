@@ -1,0 +1,17 @@
+{
+  "arm": "team",
+  "scenario": "s2",
+  "model": "claude-haiku-5-5",
+  "billing": "subscription",
+  "code_sha256": "a37c3da95949cebc8423bf419eab86a5378ec2f69d6927b675791a25fe537e86",
+  "agent": "travel_agent",
+  "settings": {
+    "max_tokens": 16000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-29T12:35:52.671909+00:00"
+}

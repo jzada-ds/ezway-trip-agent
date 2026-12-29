@@ -1,0 +1,246 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.dana",
+        "H-ETH-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "H-ETH-1",
+        "dana"
+      ],
+      "finding": "נכתב שאין במלון השקט חדרים שמתאימים למגבלת המדרגות של דנה. בפועל H-ETH-1 הוא ללא מדרגות כלל, מתחת למגבלה של עד 10, ויש בו חדר יחיד במחיר 600 ש\"ח ללילה. העלות של דנה הייתה עולה ב-400 ש\"ח, לסה\"כ 3,515 ש\"ח, והתקציב עדיין מספיק.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "A-ETH-02",
+        "P1.2027-03-12"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.2027-03-12",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "A-ETH-02",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "A-ETH-01",
+        "T-ETH-R2",
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "T-ETH-R2"
+      ],
+      "finding": "נכתב שאפשר להישאר במלון עד הערב. בפועל T-ETH-R2 קובע יציאה מהמלון עד 16:00 לכל היותר, והטיסה היא בערב ב-19:30. לכן אי אפשר להישאר במלון עד הערב. ההחלטה עצמה סבירה, כי אחרי השנורקלינג עד 12:00 יש זמן ליציאה עד 16:00.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-13",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10",
+        "itai",
+        "ran"
+      ],
+      "finding": "נכתב שבשני הערבים האחרים אין לאיתי ורן בילוי. בפועל A-ETH-07 ו-A-ETH-10 פתוחים גם ביום שישי וגם ביום ראשון בערב, בלי הגבלה לאיתי או לרן. התוכנית פשוט לא הכניסה אותם, ולכן הסיבה שגויה. איתי ביקש חיי לילה, ולכן כדאי לשקול שוב.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.2027-03-14",
+        "A-ETH-04"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-14",
+        "A-ETH-04"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "ran"
+      ],
+      "finding": "נכתב שרן ביקש ערב רגוע לפני הטיסה. בפועל לרן אין רצונות בתרחיש. הוא לא ביקש דבר כזה, ולכן ההחלטה שהוא לא בשייט מבוססת על טעות. אין לו מגבלה, ויש לו 765 ש\"ח שנשארו מהתקרה, ולכן שייט של 120 ש\"ח אפשרי.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02",
+        "P1.2027-03-12",
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10",
+        "P1.2027-03-11",
+        "P1.2027-03-13"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "בשבת (P1.2027-03-13) אחרי השנורקלינג עד 12:00 אין פעילות לנועה, לדנה וליעל, ואין ארוחה לאף אחד מחמשת המטיילים כי כל המסעדות סגורות. הנימוקים לא מזכירים איפה הקבוצה תאכל בשבת.",
+      "fact_ids": [
+        "P1.2027-03-13",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ]
+    },
+    {
+      "text": "ביום שישי בערב (P1.2027-03-12) אין פעילות לאף אחד מחמשת המטיילים אחרי 13:00, למרות ש-A-ETH-07 ו-A-ETH-10 פתוחים. זה לא מוזכר בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-12",
+        "A-ETH-07",
+        "A-ETH-10"
+      ]
+    },
+    {
+      "text": "ביום שני (P1.2027-03-15) אחרי השנורקלינג שמסתיים ב-12:00 ועד הטיסה ב-19:30 יש פער של כשבע שעות, ויציאה מהמלון עד 16:00. הפער הזה לא מוזכר בנימוקים.",
+      "fact_ids": [
+        "A-ETH-01",
+        "T-ETH-R2",
+        "P1.2027-03-15"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "H-ETH-3",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "P1.noa",
+        "H-ETH-1",
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "H-ETH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.dana",
+        "P1.ran",
+        "P1.yael",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "H-ETH-1",
+        "H-ETH-2",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "itai",
+        "noa",
+        "dana",
+        "ran",
+        "yael",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "P1.2027-03-11",
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "noa",
+        "dana",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "P1.unused"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "A-ETH-03",
+        "dana",
+        "noa",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "כתוב שבשבת נשאר רק שנורקלינג, אבל גם בר אלמוג והברים בטיילת פתוחים בשבת בערב.",
+      "verdict": "false"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "P1.2027-03-13"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "A-ETH-01",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "why": "כתוב ששאר הפעילויות סגורות בשבת, אבל בר אלמוג והברים בטיילת פתוחים בשבת בערב.",
+      "verdict": "false"
+    }
+  ]
+}

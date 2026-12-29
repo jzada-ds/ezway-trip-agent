@@ -1,0 +1,106 @@
+{
+  "legal": false,
+  "rounds": [
+    {
+      "round": 1,
+      "violations": [
+        {
+          "code": "unsupported_number",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה שתומכת במספרים 6 מדרגות. נתמכים: 10 מדרגות, 18 מדרגות, 2,235, 27,915, 30,000, 32,235, 395, 5,635, 6,000, 6,395"
+        },
+        {
+          "code": "unsupported_item",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה על H-LON-3"
+        }
+      ],
+      "notes": [
+        "פשרה 3: מיוחסת העדפה בלי טענת has_wish. לבדוק מי ביקש ומה"
+      ],
+      "tradeoffs": 4,
+      "claims": 15,
+      "total": 27915
+    },
+    {
+      "round": 2,
+      "violations": [
+        {
+          "code": "unsupported_number",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה שתומכת במספרים 6 מדרגות. נתמכים: 10 מדרגות, 18 מדרגות, 27,355, 30,000, 6,000, 600, 750"
+        },
+        {
+          "code": "unsupported_item",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה על H-LON-3"
+        }
+      ],
+      "notes": [
+        "פשרה 2: מיוחסת העדפה בלי טענת has_wish. לבדוק מי ביקש ומה",
+        "פשרה 4: מיוחסת העדפה בלי טענת has_wish. לבדוק מי ביקש ומה"
+      ],
+      "tradeoffs": 4,
+      "claims": 14,
+      "total": 27355
+    },
+    {
+      "round": 3,
+      "violations": [
+        {
+          "code": "unsupported_item",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה על H-LON-3"
+        }
+      ],
+      "notes": [],
+      "tradeoffs": 5,
+      "claims": 20,
+      "total": 27930
+    }
+  ],
+  "plan_changed_after_veto": true,
+  "choices_open": {
+    "transport_pairs": 4,
+    "hotels": {
+      "noa": 3,
+      "dana": 2,
+      "itai": 3,
+      "ran": 3,
+      "yael": 3
+    },
+    "activities_by_day": {
+      "2027-03-21": 10,
+      "2027-03-22": 10,
+      "2027-03-23": 10,
+      "2027-03-24": 10,
+      "2027-03-25": 10
+    }
+  },
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "status": "met"
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "status": "met"
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "status": "met"
+    }
+  ],
+  "quality": {
+    "full_traveler_days": 15,
+    "idle_traveler_days": 0,
+    "shared_full_days": 3,
+    "distinct_activities": 10,
+    "repeat_visits": 9,
+    "activity_hours_per_traveler": 25.3,
+    "hours_at_destination": 97.5
+  }
+}

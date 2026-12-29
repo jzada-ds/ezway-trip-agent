@@ -1,0 +1,53 @@
+{
+  "status": "unresolved",
+  "rounds": {
+    "אתונה, בלי רן": 3,
+    "אילת, בלי הדרישה לחו\"ל": 3,
+    "אתונה, בחריגה מהתקציב": 3
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "options_open": 8,
+  "plan_changed_after_check": true,
+  "problems": [
+    {
+      "round": 1,
+      "found": [
+        "אילת, בלי הדרישה לחו\"ל: העלות 11,915 ש\"ח חורגת ב-1,215 ש\"ח מתקציב הקבוצה, 10,700 ש\"ח"
+      ]
+    },
+    {
+      "round": 2,
+      "found": [
+        "אילת, בלי הדרישה לחו\"ל: העלות 12,290 ש\"ח חורגת ב-1,590 ש\"ח מתקציב הקבוצה, 10,700 ש\"ח"
+      ]
+    },
+    {
+      "round": 3,
+      "found": [
+        "אילת, בלי הדרישה לחו\"ל: העלות 12,775 ש\"ח חורגת ב-2,075 ש\"ח מתקציב הקבוצה, 10,700 ש\"ח",
+        "אילת, בלי הדרישה לחו\"ל: פשרה 2: הטענה uses לא נכונה. T-ETH-B2 (אוטובוס אילת לתל אביב), 09:00-14:00, 120 ש\"ח לאדם. משתתפים ב-2027-06-11: אף אחד"
+      ]
+    }
+  ],
+  "usage": {
+    "requests": 12,
+    "input_tokens": 376953,
+    "output_tokens": 148350,
+    "thinking_tokens": 108982,
+    "model_seconds": 607.5,
+    "wall_seconds": 608.1,
+    "schema_retries": 6
+  },
+  "usage_by_agent": {
+    "solo": {
+      "requests": 12,
+      "input_tokens": 376953,
+      "output_tokens": 148350,
+      "thinking_tokens": 108982,
+      "model_seconds": 607.5,
+      "wall_seconds": 608.1,
+      "schema_retries": 6
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "infeasible",
+  "rounds": {
+    "אתונה, אחרי חידוש דרכון": 2,
+    "אילת, בלי הדרישה לחו\"ל": 1,
+    "לונדון, בחריגה מהתקציב": 2
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "vetoes": 2,
+  "plan_changed_after_veto": false,
+  "options_open": 9,
+  "alternatives_dropped": [],
+  "open_question_sha256": "b18bffbc67d7fdd6fba0c6fe467d50e4b16fb85f3e15af2e330277ad1f5bf0d2",
+  "usage": {
+    "requests": 24,
+    "input_tokens": 301559,
+    "output_tokens": 47749,
+    "thinking_tokens": 22805,
+    "model_seconds": 314.3,
+    "wall_seconds": 315.5,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 4,
+      "input_tokens": 24921,
+      "output_tokens": 4580,
+      "thinking_tokens": 2674,
+      "model_seconds": 34.8,
+      "wall_seconds": 35.1,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 11,
+      "input_tokens": 131606,
+      "output_tokens": 24311,
+      "thinking_tokens": 10930,
+      "model_seconds": 155.2,
+      "wall_seconds": 155.6,
+      "schema_retries": 0
+    },
+    "auditor": {
+      "requests": 9,
+      "input_tokens": 145032,
+      "output_tokens": 18858,
+      "thinking_tokens": 9201,
+      "model_seconds": 124.3,
+      "wall_seconds": 124.8,
+      "schema_retries": 0
+    }
+  }
+}

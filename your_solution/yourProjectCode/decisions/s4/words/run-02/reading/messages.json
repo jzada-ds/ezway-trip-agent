@@ -1,0 +1,71 @@
+[
+  {
+    "parts": [
+      {
+        "content": "# המצב היום\n\nתקציב הקבוצה: 17,000 ש\"ח\nחו\"ל בלבד: כן\nתאריכים: 2027-03-07 עד 2027-03-11\n[noa] נועה. תקרה אישית: אין\n[dana] דנה. תקרה אישית: אין\n[itai] איתי. תקרה אישית: אין\n[ran] רן. תקרה אישית: 4,500 ש\"ח\n[yael] יעל. תקרה אישית: אין\n\n# החלופות שהוצעו לה\n\n1. אתונה, אחרי חידוש דרכון, 16,920 ש\"ח\n2. אילת, בלי הדרישה לחו\"ל, 15,145 ש\"ח\n3. לונדון, בחריגה מהתקציב, 23,540 ש\"ח\n\n# השאלה ששאלת\n\nאין תוכנית שעומדת בכל התנאים. הנה שלוש אפשרויות שבהן כל החמישה נוסעים:\n\n1. אתונה, 16,920 ש\"ח. קודם יעל צריכה לחדש דרכון. השקט שנועה ביקשה נענה רק בחלקו. איתי ישן בנפרד, ודנה לא תגיע לאקרופוליס ולפלאקה.\n\n2. אילת, 15,145 ש\"ח. מוותרים על חו\"ל. נועה ישנה לבד במלון שקט ומשלמת 3,825 ש\"ח.\n\n3. לונדון, 23,540 ש\"ח, שהם 6,540 ש\"ח מעל התקציב. נועה ישנה לבד במלון שקט, בנפרד מהקבוצה.\n\nמה את מעדיפה: אתונה בתנאי שהדרכון יחודש, לוותר על חו\"ל, או לחרוג מהתקציב?\n\n# התשובה שלה\n\nאני מוכנה להגדיל את התקציב ב-500 ש\"ח בלבד. כל שאר הדרישות נשארות כפי שהן.",
+        "timestamp": "2026-12-29T12:14:21.780884Z",
+        "part_kind": "user-prompt"
+      }
+    ],
+    "timestamp": "2026-12-29T12:14:21.780884Z",
+    "instructions": "אתה סוכן הנסיעות. שאלת את מארגנת הטיול על מה לוותר, והיא ענתה במילים שלה. התפקיד שלך עכשיו הוא רק להבין מה היא החליטה ולתרגם את זה לשינויים מהרשימה הסגורה. אתה לא מתכנן ולא מחליט במקומה.\n\nסוגי השינויים (`kind`):\n\n- `group_budget`: תקציב חדש לכל הקבוצה. `amount` הוא הסכום החדש כולו, ולא התוספת. אם היא אמרה \"עוד 500\", חבר לתקציב הנוכחי.\n- `personal_budget`: תקרה אישית חדשה למטייל אחד. `traveler_id` ו-`amount`.\n- `allow_israel`: ויתור על הדרישה לחו\"ל.\n- `passport_renewed`: מטייל אחד יחדש את הדרכון לפני היציאה. `traveler_id`.\n- `leave_out`: מטייל אחד לא נוסע. `traveler_id`.\n- `dates`: תאריכים חדשים. `start_date` ו-`end_date`.\n\nכללים:\n\n- כתוב רק מה שהיא אמרה. אם היא בחרה באחת החלופות, כתוב את השינוי שהחלופה הזו דורשת. לחלופה שחורגת מהתקציב, הסכום הוא מחיר החלופה.\n- אל תוסיף שינוי כי הוא נדרש כדי שתהיה תוכנית. אם התשובה שלה לא מספיקה, הקוד יגלה את זה והיא תישאל שוב.\n- אל תנחש סכום, תאריך או אדם שהיא לא ציינה.\n- מה שהיא אמרה ולא נכנס לרשימה, כתוב ב-`not_covered` במשפט אחד, בגוף שני: \"ביקשת ש...\". אם הכול נכנס, השאר ריק.\n- אם לא ברור מה היא רוצה, החזר רשימה ריקה והסבר ב-`not_covered` מה לא ברור.",
+    "kind": "request",
+    "run_id": "01a2c1b9-1454-7367-8546-33afdf024c02",
+    "conversation_id": "01a2c1b9-1454-7367-8546-33b047310ecd",
+    "metadata": null,
+    "state": "complete"
+  },
+  {
+    "parts": [
+      {
+        "content": "{\"changes\": [{\"kind\":\"group_budget\",\"amount\":17500}], \"not_covered\": \"\"}",
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "citations": null,
+        "part_kind": "text"
+      }
+    ],
+    "usage": {
+      "input_tokens": 2710,
+      "cache_write_tokens": 1285,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 1423,
+      "output_tokens": 93,
+      "output_reasoning_tokens": 0,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 2,
+        "output_tokens": 93,
+        "cache_creation_input_tokens": 1285,
+        "cache_read_input_tokens": 1423
+      },
+      "cost": null
+    },
+    "model_name": "claude-sonnet-5-6",
+    "model_id": "claude-agent:claude-sonnet-5-6",
+    "timestamp": "2026-12-29T12:14:23.722755Z",
+    "request_timestamp": "2026-12-29T12:14:21.787592Z",
+    "duration": "PT2.244533S",
+    "kind": "response",
+    "provider_name": "claude-agent",
+    "provider_url": "https://claude-agent.invalid",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "end_turn"
+    },
+    "provider_response_id": "msg_011CiVzsfkK5CQZZNgYh8oze",
+    "finish_reason": "stop",
+    "run_id": "01a2c1b9-1454-7367-8546-33afdf024c02",
+    "conversation_id": "01a2c1b9-1454-7367-8546-33b047310ecd",
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }
+]

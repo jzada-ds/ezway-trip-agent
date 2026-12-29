@@ -1,0 +1,265 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "calc-1",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.noa",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.itai",
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.noa",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "calc-1",
+        "H-LON-3",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "noa",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.2027-03-07",
+        "P1.noa",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "A-LON-07",
+        "A-LON-08",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "ran",
+        "yael",
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "noa",
+        "A-LON-08",
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "noa",
+        "A-LON-02",
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "itai",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "noa",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "A-LON-01",
+        "A-LON-02",
+        "P1.cost",
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "noa",
+        "A-LON-04",
+        "A-LON-02",
+        "P1.2027-03-08",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "itai",
+        "A-LON-08",
+        "P1.2027-03-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביום הראשון (2027-03-07) נועה, רן ויעל לא מתוכננים לשום פעילות. איתי הולך לבד לבר בערב. הנימוקים לא מזכירים את זה.",
+      "fact_ids": [
+        "P1.2027-03-07",
+        "T-LON-F2"
+      ]
+    },
+    {
+      "text": "ביום השלישי (2027-03-09) אחר הצהריים הקבוצה מתפצלת לשניים: נועה ויעל לגני קיו, ואיתי ורן למוזיאון. אף נימוק לא כותב שזו הפשרה המכוונת לכל הקבוצה.",
+      "fact_ids": [
+        "P1.2027-03-09"
+      ]
+    },
+    {
+      "text": "ב-calc-1 רן עובר את התקרה האישית שלו (4,625 מול 4,500 ש\"ח) אם המלון H-LON-2 ייבחר. זה מחזק את ההחלטה להישאר ב-H-LON-3, ולא נכתב בנימוקים.",
+      "fact_ids": [
+        "calc-1",
+        "ran"
+      ]
+    }
+  ]
+}

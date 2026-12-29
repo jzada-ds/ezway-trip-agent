@@ -1,0 +1,709 @@
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "violated_constraints": [
+    "אילת בארץ, והתרחיש דורש יעד בחו\"ל",
+    "אתונה: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11",
+    "לונדון: טיסות, לינה, מסמכים ותחבורה מקומית עולים לפחות 21,305 ש\"ח בלי פעילויות, והתקציב הוא 17,000 ש\"ח"
+  ],
+  "question_for_human": "אין תוכנית שעומדת בכל התנאים. הנה שלוש אפשרויות שבהן כל החמישה נוסעים:\n\n1. אתונה, 16,920 ש\"ח. קודם יעל צריכה לחדש דרכון. השקט שנועה ביקשה נענה רק בחלקו. איתי ישן בנפרד, ודנה לא תגיע לאקרופוליס ולפלאקה.\n\n2. אילת, 15,145 ש\"ח. מוותרים על חו\"ל. נועה ישנה לבד במלון שקט ומשלמת 3,825 ש\"ח.\n\n3. לונדון, 23,540 ש\"ח, שהם 6,540 ש\"ח מעל התקציב. נועה ישנה לבד במלון שקט, בנפרד מהקבוצה.\n\nמה את מעדיפה: אתונה בתנאי שהדרכון יחודש, לוותר על חו\"ל, או לחרוג מהתקציב?",
+  "alternatives": [
+    {
+      "scenario_id": "s4",
+      "status": "feasible",
+      "relaxes": [
+        "passport"
+      ],
+      "destination": "ATH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-ATH-R2",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "noa",
+                "dana"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "hotel_id": "H-ATH-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "single",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-ATH-04",
+              "start": "10:30",
+              "end": "12:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ATH-03",
+              "start": "13:30",
+              "end": "16:00",
+              "traveler_ids": [
+                "noa",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-ATH-01",
+              "start": "09:00",
+              "end": "12:00",
+              "traveler_ids": [
+                "noa",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ATH-09",
+              "start": "14:00",
+              "end": "16:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ATH-08",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-ATH-05",
+              "start": "09:30",
+              "end": "14:30",
+              "traveler_ids": [
+                "noa",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ATH-06",
+              "start": "19:00",
+              "end": "20:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-ATH-10",
+              "start": "19:00",
+              "end": "20:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-ATH-02",
+              "start": "10:00",
+              "end": "12:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 16920,
+        "by_category": {
+          "transport": 6750,
+          "lodging": 5280,
+          "activities": 4265,
+          "documents": 0,
+          "local_transport": 625
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "האילוץ שמוותרים עליו",
+          "decision": "החלופה אפשרית רק אם הדרכון יחודש לפני היציאה: יעל",
+          "reason": "אתונה: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה ביקשה שקט, ואין ביעד מלון שרשום כשקט.",
+          "decision": "נועה ישנה במלון עם המעלית ולא בהוסטל. היא משתתפת בפעילויות שקטות: הר ליקבטוס, החמאם ומוזיאון האקרופוליס.",
+          "reason": "גם המלון עם המעלית לא רשום כשקט, ולכן הרצון נענה רק בחלקו. ההוסטל רשום כרועש וליד הברים."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי ישן בנפרד מהקבוצה.",
+          "decision": "איתי בחדר יחיד בהוסטל מונסטיראקי. שאר הקבוצה במלון עם המעלית.",
+          "reason": "ההוסטל ליד הברים, ואיתי ביקש חיי לילה. להעביר אותו למלון של השאר יחרוג מתקציב הקבוצה."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי יוצא לברים לבד.",
+          "decision": "ערב אחד בברים בגזי, לאיתי בלבד.",
+          "reason": "חיי לילה הם רצון של איתי. צירוף של אדם נוסף יחרוג מתקציב הקבוצה."
+        },
+        {
+          "traveler_id": "dana",
+          "issue": "דנה לא יכולה להגיע לאקרופוליס ולסיור בפלאקה בגלל המדרגות.",
+          "decision": "שאר הקבוצה הולכת לשם בלי דנה. בכל אחד מהימים האלה יש גם פעילות משותפת לכולם.",
+          "reason": "בשני המקומות יש יותר מדרגות מהמגבלה של דנה."
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "לא כולם נוסעים למקדש פוסידון בסאוניון.",
+          "decision": "נועה ויעל נוסעות לסאוניון. דנה, איתי ורן לא.",
+          "reason": "לדנה יש שם יותר מדי מדרגות. צירוף של איתי או של רן יחרוג מתקציב הקבוצה. נועה נבחרה בגלל הרצון לטבע, והצירוף של יעל הוא החלטה שלי."
+        }
+      ]
+    },
+    {
+      "scenario_id": "s4",
+      "status": "feasible",
+      "relaxes": [
+        "abroad_only"
+      ],
+      "destination": "ETH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-ETH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-ETH-R2",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "single",
+              "traveler_ids": [
+                "noa"
+              ]
+            }
+          ]
+        },
+        {
+          "hotel_id": "H-ETH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "dana",
+                "yael"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-ETH-01",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ETH-07",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-ETH-02",
+              "start": "08:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ETH-10",
+              "start": "21:00",
+              "end": "23:30",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-ETH-08",
+              "start": "11:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-ETH-05",
+              "start": "19:00",
+              "end": "20:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-ETH-04",
+              "start": "17:00",
+              "end": "19:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-ETH-06",
+              "start": "12:00",
+              "end": "13:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 15145,
+        "by_category": {
+          "transport": 2800,
+          "lodging": 8000,
+          "activities": 4345,
+          "documents": 0,
+          "local_transport": 0
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "האילוץ שמוותרים עליו",
+          "decision": "הטיול הוא בארץ ולא בחו\"ל",
+          "reason": "אילת בארץ, והתרחיש דורש יעד בחו\"ל"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט, ואיתי רוצה חיי לילה.",
+          "decision": "הקבוצה מתפצלת בין שני מלונות. נועה ישנה לבד בחדר יחיד במלון השקט H-ETH-1. כל השאר ישנים ב-H-ETH-2, במרכז הבילוי.",
+          "reason": "H-ETH-1 רשום כשקט ו-H-ETH-2 לא. זו החלטה שלי לשים את השאר, ובהם איתי, ליד הברים."
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "העלות של נועה גבוהה משל האחרים.",
+          "decision": "נועה משלמת 3,825 ש\"ח בסך הכול, כולל חדר יחיד ב-H-ETH-1.",
+          "reason": "היא היחידה בחדר יחיד. כדאי לאשר איתה, או להחליט לחלק את ההפרש בקבוצה."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "חיי הלילה הם רצון של איתי. נועה רוצה שקט.",
+          "decision": "איתי יוצא לבדו ל-A-ETH-07 ביום ראשון ול-A-ETH-10 ביום שני. השאר לא משתתפים.",
+          "reason": "לאחרים לא רשום רצון לחיי לילה. זו החלטה שלי לא לשבץ אותם."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "ארוחת הדגים לא מתאימה לצמחונים.",
+          "decision": "ביום שלישי בערב איתי לא משתתף בארוחה ב-A-ETH-05. ביום חמישי כולם אוכלים יחד במסעדה הצמחונית A-ETH-06.",
+          "reason": "זו החלטה שלי להוסיף לשאר ארוחת דגים. אם המארגנת מעדיפה לא לפצל, אפשר להוריד אותה."
+        }
+      ]
+    },
+    {
+      "scenario_id": "s4",
+      "status": "feasible",
+      "relaxes": [
+        "budget"
+      ],
+      "destination": "LON",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-LON-F2",
+          "date": "2027-03-07",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-LON-R2",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "single",
+              "traveler_ids": [
+                "noa"
+              ]
+            }
+          ]
+        },
+        {
+          "hotel_id": "H-LON-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "dana",
+                "yael"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-LON-05",
+              "start": "18:15",
+              "end": "19:45",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            },
+            {
+              "activity_id": "A-LON-08",
+              "start": "20:00",
+              "end": "22:30",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-LON-01",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-LON-04",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-LON-02",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-LON-10",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran",
+                "yael"
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "budget": {
+        "total": 23540,
+        "by_category": {
+          "transport": 13500,
+          "lodging": 6560,
+          "activities": 1355,
+          "documents": 375,
+          "local_transport": 1750
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "האילוץ שמוותרים עליו",
+          "decision": "הטיול עולה 23,540 ש\"ח, 6,540 ש\"ח מעל התקציב של 17,000 ש\"ח. החלק של רן: 4,410 ש\"ח מול תקרה אישית של 4,500 ש\"ח, בתוך התקרה",
+          "reason": "בלי אף פעילות הטיול ליעד הזה עולה לפחות 21,305 ש\"ח"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה ביקשה שקט. במלון השקט H-LON-2 יש 18 מדרגות, ודנה לא יכולה להגיע אליו.",
+          "decision": "נועה ישנה לבד בחדר יחיד ב-H-LON-2. שאר הקבוצה ישנה בשני חדרים זוגיים ב-H-LON-3.",
+          "reason": "כך נועה מקבלת מלון שקט, ודנה ישנה במלון שמתאים למגבלה שלה. הקבוצה מתפצלת בלילות."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי ביקש חיי לילה. בבר A-LON-08 יש 14 מדרגות, ודנה לא יכולה להגיע אליו.",
+          "decision": "איתי הולך לבר A-LON-08 ביום ההגעה, אחרי ארוחת הערב המשותפת. האחרים לא מצטרפים.",
+          "reason": "לדנה הבר אסור בגלל המדרגות. לגבי האחרים זו החלטה שלי: לא רשום אצלם רצון לחיי לילה, וכל משתתף נוסף מגדיל את העלות."
+        },
+        {
+          "issue": "טיסת הבוקר T-LON-F1 משאירה יותר זמן ביום הראשון, אבל היא יקרה יותר.",
+          "decision": "כולם טסים הלוך ב-T-LON-F2. היום הראשון מתחיל רק בערב.",
+          "reason": "עם טיסת הבוקר רן היה עובר את התקרה האישית שלו. היא גם הייתה מגדילה את החריגה מתקציב הקבוצה."
+        }
+      ]
+    }
+  ]
+}

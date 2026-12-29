@@ -1,0 +1,253 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "itai",
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-24"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-22",
+        "P1.itai"
+      ],
+      "finding": "איתי לא מתוכנן לבילוי בלילה של 22.3. ביום הזה יש לו רק ג'יפים בבוקר ושייט שקיעה (רגיעה) בערב. הבילוי הוא בשלושה ערבים מתוך ארבעה (21.3, 23.3, 24.3), לא בארבעה.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-03-23",
+        "A-ETH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.2027-03-23",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "A-ETH-05",
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-22",
+        "A-ETH-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-22",
+        "A-ETH-08",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "A-ETH-02",
+        "dana"
+      ],
+      "finding": "טיול הג'יפים דורש 2 מדרגות בלבד, ודנה יכולה עד 10. המדרגות לא מונעות ממנה להשתתף בו, והסיבה שנכתבה לא נכונה.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.unused",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.cost",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "finding": "החלק הראשון נכון: 11,200 מתוך 30,000 הוא יותר משליש. אבל הימים לא מלאים. ב-21.3 כל המטיילים פנויים בין 15:30 ל-20:30, וב-22.3 כולם פנויים בין 13:00 ל-17:00. יש מקום לפעילויות נוספות, והתקציב מאפשר אותן.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "T-ETH-F1",
+        "T-ETH-B1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "T-ETH-F1",
+        "P1.noa",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "T-ETH-B1",
+        "ETH"
+      ],
+      "finding": "האוטובוס מגיע לאילת ב-13:00, ופעילות ראשונה אפשרית מ-13:30 אחרי העברה של 30 דקות למלון. זה לא ערב, והיום הראשון לא הולך לאיבוד. ההבדל מהטיסה הוא כ-4.5 שעות פחות ביום הראשון, ובתמורה האוטובוס חוסך כ-800 ש\"ח לקבוצה בהלוך.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-24"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02",
+        "P1.2027-03-21",
+        "P1.2027-03-22"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "דנה נמצאת לבד בשתי פעילויות: שנורקלינג ב-24.3 (09:00-12:00), והספא ב-22.3 (10:00-12:00). אף משפט לא מזכיר את זה, ודנה לא ביקשה דבר שמסביר את זה.",
+      "fact_ids": [
+        "P1.2027-03-24",
+        "P1.2027-03-22",
+        "dana"
+      ]
+    },
+    {
+      "text": "נועה ודנה אין להן פעילות בערב ב-21.3, 23.3 ו-24.3, ונועה גם לא ב-25.3. זה לא נכתב בנימוקים, ואולי כדאי לשים לב אם הערבים האלה מתאימים להן.",
+      "fact_ids": [
+        "P1.2027-03-21",
+        "P1.2027-03-23",
+        "P1.2027-03-24",
+        "noa",
+        "dana"
+      ]
+    }
+  ]
+}

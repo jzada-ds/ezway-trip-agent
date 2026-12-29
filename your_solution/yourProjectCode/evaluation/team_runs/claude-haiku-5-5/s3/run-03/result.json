@@ -1,0 +1,38 @@
+{
+  "status": "failed",
+  "vetoes": 0,
+  "rounds": {},
+  "plan_changed_after_veto": false,
+  "cut_answers": 0,
+  "destinations_open": 2,
+  "error": "ModelServerError: status_code: 500, model_name: claude-haiku-5-5, body: {'type': 'error', 'error': {'type': 'api_error', 'message': '{\"draft\":{\"destination\":\"ETH\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"],\"transport\":[{\"transport_id\":\"T-ETH-F1\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-ETH-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}],\"lodging\":[{\"hotel_id\":\"H-ETH-1\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"dana\",\"yael\"]},{\"room_type\":\"double\",\"traveler_ids\":[\"itai\",\"ran\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"noa\"]}]}],\"visits\":[{\"date\":\"2027-03-21\",\"activity_id\":\"A-ETH-01\",\"start\":\"09:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-21\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-22\",\"activity_id\":\"A-ETH-02\",\"start\":\"08:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-22\",\"activity_id\":\"A-ETH-10\",\"start\":\"21:00\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-23\",\"activity_id\":\"A-ETH-08\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-23\",\"activity_id\":\"A-ETH-07\",\"start\":\"20:30\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-24\",\"activity_id\":\"A-ETH-04\",\"start\":\"17:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-24\",\"activity_id\":\"A-ETH-10\",\"start\":\"21:00\",\"traveler_ids\":[\"itai\"]},{\"date\":\"2027-03-25\",\"activity_id\":\"A-ETH-06\",\"start\":\"12:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}]},\"narrative\":{\"tradeoffs\":[{\"issue\":\"איתי רוצה חיי לילה. שתי הפעילויות לחיי לילה הן A-ETH-07 ו-A-ETH-10, ושתיהן לא שקטות, ונועה רוצה שקט.\",\"decision\":\"איתי הולך לבד ל-A-ETH-07 ביום ראשון וביום שלישי, ול-A-ETH-10 ביום שני וביום רביעי. השאר לא מצטרפים לאף אחד מהם.\",\"reason\":\"נועה ביקשה שקט, והפעילויות האלה לא שקטות. לשאר לא נרשם רצון לחיי לילה. זו החלטה שלי: לא הוספתי להם פעילות לילית.\",\"traveler_id\":\"itai\",\"claims\":[{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ETH-07\"],\"date\":\"2027-03-21\"},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ETH-10\"],\"date\":\"2027-03-22\"},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ETH-07\"],\"date\":\"2027-03-23\"},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-ETH-10\"],\"date\":\"2027-03-24\"},{\"kind\":\"skips\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ETH-07\",\"A-ETH-10\"]},{\"kind\":\"skips\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ETH-07\",\"A-ETH-10\"]},{\"kind\":\"skips\",\"traveler_id\":\"ran\",\"item_ids\":[\"A-ETH-07\",\"A-ETH-10\"]},{\"kind\":\"skips\",\"traveler_id\":\"yael\",\"item_ids\":[\"A-ETH-07\",\"A-ETH-10\"]},{\"kind\":\"has_wish\",\"traveler_id\":\"noa\",\"wish\":\"שקט\"},{\"kind\":\"has_wish\",\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\"}]},{\"issue\":\"A-ETH-03 לא נכנס לתוכנית. יש בו יותר מדרגות ממגבלתה של דנה.\",\"decision\":\"A-ETH-03 לא בתוכנית לאף אחד.\",\"reason\":\"דנה לא יכולה להיכנס אליו. אם היינו נכנסים אליו בלעדיה, היא הייתה נשארת לבד באותו זמן.\",\"claims\":[{\"kind\":\"not_allowed\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-ETH-03\"]},{\"kind\":\"left_out\",\"item_ids\":[\"A-ETH-03\"]}]},{\"issue\":\"טיסה או אוטובוס להגעה ולחזרה. הטיסה יקרה יותר מהאוטובוס.\",\"decision\":\"טיסה T-ETH-F1 להגעה ו-T-ETH-R2 לחזרה, לכל הנוסעים.\",\"reason\":\"הטיסה להגעה מגיעה בבוקר, ולכן יום ראשון כולל פעילות (A-ETH-01 בבוקר). האוטובוס מגיע אחר הצהריים ומאבד את הבוקר. טיסת החזרה היא המאוחרת ביותר, ולכן נשאר זמן ל-A-ETH-06 לפני היציאה.\",\"claims\":[{\"kind\":\"costs\",\"item_ids\":[\"T-ETH-F1\",\"T-ETH-B1\"]},{\"kind\":\"uses\",\"item_ids\":[\"T-ETH-F1\"]},{\"kind\":\"uses\",\"item_ids\":[\"T-ETH-R2\"]},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ETH-01\"],\"date\":\"2027-03-21\"},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-ETH-06\"],\"date\":\"2027-03-25\"},{\"kind\":\"arrives_at\",\"traveler_id\":\"noa\"},{\"kind\":\"leaves_by\",\"traveler_id\":\"noa\"}]},{\"issue\":\"נועה רוצה שקט. H-ETH-1 הוא המלון השקט היחיד, והוא יקר יותר מ-H-ETH-2.\",\"decision\":\"H-ETH-1 לכל הלילות. דנה ויעל בחדר זוגי, איתי ורן בחדר זוגי, נועה בחדר יחיד.\",\"reason\":\"רצון השקט של נועה נענה רק ב-H-ETH-1. H-ETH-2 ו-H-ETH-3 אינם שקטים.\",\"claims\":[{\"kind\":\"has_wish\",\"traveler_id\":\"noa\",\"wish\":\"שקט\"},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"H-ETH-1\"]},{\"kind\":\"uses\",\"item_ids\":[\"H-ETH-1\"]},{\"kind\":\"costs\",\"item_ids\":[\"H-ETH-1\",\"H-ETH-2\"]}]}],\"wishes\":[{\"traveler_id\":\"noa\",\"wish\":\"שקט\",\"met\":true,\"item_ids\":[\"H-ETH-1\",\"A-ETH-01\",\"A-ETH-04\",\"A-ETH-08\"]},{\"traveler_id\":\"noa\",\"wish\":\"טבע\",\"met\":true,\"item_ids\":[\"A-ETH-01\",\"A-ETH-02\"]},{\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\",\"met\":true,\"item_ids\":[\"A-ETH-07\",\"A-ETH-10\"]}]}}'}}",
+  "usage": {
+    "requests": 3,
+    "input_tokens": 49424,
+    "output_tokens": 38030,
+    "thinking_tokens": 32947,
+    "model_seconds": 165.7,
+    "wall_seconds": 166.2,
+    "schema_retries": 0
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 1,
+      "input_tokens": 6030,
+      "output_tokens": 2633,
+      "thinking_tokens": 2243,
+      "model_seconds": 13.7,
+      "wall_seconds": 13.8,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 2,
+      "input_tokens": 43394,
+      "output_tokens": 35397,
+      "thinking_tokens": 30704,
+      "model_seconds": 152.0,
+      "wall_seconds": 152.4,
+      "schema_retries": 0
+    }
+  }
+}

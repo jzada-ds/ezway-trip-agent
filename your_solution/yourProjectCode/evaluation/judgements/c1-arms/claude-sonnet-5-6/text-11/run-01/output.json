@@ -1,0 +1,140 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.2027-03-14"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "A-ETH-03",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "dana",
+        "itai",
+        "noa",
+        "P1.2027-03-12",
+        "P1.2027-03-13"
+      ],
+      "why": "כתוב שבילוי הלילה מתאים לדנה, אבל לדנה אין שום רצון ברשימה. רק איתי ביקש חיי לילה.",
+      "verdict": "false"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "P1.2027-03-12"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "P1.2027-03-13"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "P1.2027-03-12",
+        "P1.2027-03-13"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "noa",
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "trip",
+        "H-ETH-1",
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "P1.ran",
+        "P1.dana",
+        "P1.itai",
+        "P1.yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "ran",
+        "P1.ran",
+        "H-ETH-1",
+        "trip"
+      ],
+      "why": "כתוב שאפשר להעביר את חדר היחיד בין המטיילים, אבל אם רן יקבל אותו יעלה לו 3,740 ש\"ח (600 ש\"ח יותר), מעל התקרה שלו, 3,200 ש\"ח.",
+      "verdict": "false"
+    }
+  ]
+}

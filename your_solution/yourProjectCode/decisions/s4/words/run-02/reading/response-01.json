@@ -1,0 +1,53 @@
+{
+    "parts": [
+      {
+        "content": "{\"changes\": [{\"kind\":\"group_budget\",\"amount\":17500}], \"not_covered\": \"\"}",
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "citations": null,
+        "part_kind": "text"
+      }
+    ],
+    "usage": {
+      "input_tokens": 2710,
+      "cache_write_tokens": 1285,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 1423,
+      "output_tokens": 93,
+      "output_reasoning_tokens": 0,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 2,
+        "output_tokens": 93,
+        "cache_creation_input_tokens": 1285,
+        "cache_read_input_tokens": 1423
+      },
+      "cost": null
+    },
+    "model_name": "claude-sonnet-5-6",
+    "model_id": null,
+    "timestamp": "2026-12-29T12:14:23.722755Z",
+    "request_timestamp": "2026-12-29T12:14:21.787592Z",
+    "duration": "PT2.244533S",
+    "kind": "response",
+    "provider_name": "claude-agent",
+    "provider_url": "https://claude-agent.invalid",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "end_turn"
+    },
+    "provider_response_id": "msg_011CiVzsfkK5CQZZNgYh8oze",
+    "finish_reason": "stop",
+    "run_id": null,
+    "conversation_id": null,
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }

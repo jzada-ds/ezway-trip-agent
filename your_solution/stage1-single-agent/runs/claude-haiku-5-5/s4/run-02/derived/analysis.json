@@ -1,0 +1,81 @@
+{
+  "json_blocks": 1,
+  "status": "infeasible",
+  "official_failures": [],
+  "official_warnings": [],
+  "gap_findings": [],
+  "alternatives": [
+    {
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "destination": "ATH",
+      "left_out": [
+        "yael"
+      ],
+      "official_failures": [],
+      "official_warnings": [
+        "wish: נועה ביקשה שקט, ו-H-ATH-2 לא שקט. אם זה מכוון, כתבו את זה ב-tradeoffs"
+      ],
+      "gap_findings": [],
+      "computed": {
+        "total": 15040,
+        "by_category": {
+          "transport": 5200,
+          "lodging": 4480,
+          "activities": 4860,
+          "documents": 0,
+          "local_transport": 500
+        },
+        "per_traveler": {
+          "noa": 3610,
+          "dana": 3610,
+          "itai": 3910,
+          "ran": 3910
+        }
+      },
+      "idle_full_days": {
+        "noa": [],
+        "dana": [],
+        "itai": [],
+        "ran": []
+      }
+    },
+    {
+      "relaxes": [
+        "passport"
+      ],
+      "destination": "ATH",
+      "left_out": [],
+      "official_failures": [],
+      "official_warnings": [
+        "wish: נועה ביקשה שקט, ו-H-ATH-2 לא שקט. אם זה מכוון, כתבו את זה ב-tradeoffs"
+      ],
+      "gap_findings": [],
+      "computed": {
+        "total": 16610,
+        "by_category": {
+          "transport": 6500,
+          "lodging": 6160,
+          "activities": 3325,
+          "documents": 0,
+          "local_transport": 625
+        },
+        "per_traveler": {
+          "noa": 3150,
+          "dana": 3150,
+          "itai": 3250,
+          "ran": 3250,
+          "yael": 3810
+        }
+      },
+      "idle_full_days": {
+        "noa": [],
+        "dana": [],
+        "itai": [],
+        "ran": [],
+        "yael": []
+      }
+    }
+  ]
+}

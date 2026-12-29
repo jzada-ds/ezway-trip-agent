@@ -1,0 +1,219 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "noa",
+        "A-ATH-04",
+        "A-ATH-05",
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "A-ATH-02",
+        "A-ATH-06",
+        "P1.2027-04-13",
+        "P1.2027-04-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "A-ATH-04",
+        "A-ATH-05",
+        "P1.2027-04-13",
+        "P1.2027-04-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "noa",
+        "A-ATH-04",
+        "A-ATH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "noa",
+        "A-ATH-04",
+        "A-ATH-05"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "A-ATH-01",
+        "A-ATH-05",
+        "A-ATH-04",
+        "P1.2027-04-12",
+        "P1.2027-04-13",
+        "P1.2027-04-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-04-12",
+        "P1.2027-04-13",
+        "P1.2027-04-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "P1.2027-04-12",
+        "P1.2027-04-13",
+        "P1.2027-04-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "A-ATH-08",
+        "noa"
+      ],
+      "finding": "לא נכון לגבי A-ATH-08: לברים בגזי אין מדרגות (0), ולכן מגבלת המדרגות לא פוסלת אותם. נועה לא משתתפת בהם מסיבה אחרת. מגבלת המדרגות פוסלת את האקרופוליס, פוסידון, ליקבטוס והסיור הרגלי בלבד.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3",
+        "noa",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.cost",
+        "H-ATH-2",
+        "P1.noa",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.noa",
+        "P1.yael",
+        "P1.itai",
+        "P1.ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "H-ATH-1",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "noa",
+        "A-ATH-02",
+        "P1.2027-04-13",
+        "P1.2027-04-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "itai",
+        "A-ATH-08",
+        "P1.2027-04-12",
+        "P1.2027-04-13",
+        "P1.2027-04-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביום חמישי הקבוצה מתפצלת גם היא (חמאם וספא בלי נועה, 11:30-13:30), וזה לא מופיע בנימוקים. נועה לא משתתפת גם בשעות האלה.",
+      "fact_ids": [
+        "P1.2027-04-15"
+      ]
+    },
+    {
+      "text": "ביום שני אחר הצהריים (14:00-17:00) לנועה אין פעילות בתוכנית, בזמן שהקבוצה באקרופוליס. לא נכתב איך היא מעבירה את הזמן הזה.",
+      "fact_ids": [
+        "P1.2027-04-12",
+        "A-ATH-01"
+      ]
+    }
+  ]
+}

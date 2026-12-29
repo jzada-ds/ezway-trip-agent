@@ -1,0 +1,113 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.cost",
+        "P2.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.2027-06-11",
+        "T-ETH-B2",
+        "P1.2027-06-06",
+        "A-ETH-07",
+        "P1.2027-06-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.2027-06-06",
+        "A-ETH-01",
+        "A-ETH-04",
+        "P1.unused"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "P2.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P2.dana",
+        "A-ATH-01",
+        "A-ATH-05",
+        "P2.unused"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3",
+        "P2.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "בתוכנית אילת (P1) לא מתוכננת ארוחה לאף מטייל, ונועה צמחונית, ואין במסלול אף מסעדה צמחונית. כדאי לבדוק את זה לפני אישור.",
+      "fact_ids": [
+        "P1.2027-06-06",
+        "P1.2027-06-10",
+        "P1.unused",
+        "A-ETH-06"
+      ]
+    },
+    {
+      "text": "ביום שישי 2027-06-11 אין פעילות לאף אחד בתוכנית אילת (P1), והחזרה באוטובוס ב-09:00, כך שהיום האחרון כמעט ריק.",
+      "fact_ids": [
+        "P1.2027-06-11",
+        "T-ETH-B2"
+      ]
+    }
+  ]
+}

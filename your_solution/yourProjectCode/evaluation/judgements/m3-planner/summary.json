@@ -1,0 +1,310 @@
+[
+  {
+    "run": "changed/run-01",
+    "sentences": 21,
+    "checked": 20,
+    "suspected": 0,
+    "false": 0,
+    "reasons_checked": 20,
+    "reasons_false": 0,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "met"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 4,
+        "repeat_visits": 18,
+        "activity_hours_per_traveler": 18.5,
+        "hours_at_destination": 98.5
+      }
+    ],
+    "requests": 8,
+    "input_tokens": 208523,
+    "output_tokens": 66226,
+    "thinking_tokens": 55951,
+    "model_seconds": 282.9
+  },
+  {
+    "run": "s1/run-01",
+    "sentences": 18,
+    "checked": 18,
+    "suspected": 0,
+    "false": 0,
+    "reasons_checked": 18,
+    "reasons_false": 0,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "silent"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 10,
+        "repeat_visits": 10,
+        "activity_hours_per_traveler": 26.5,
+        "hours_at_destination": 97.5
+      }
+    ],
+    "requests": 2,
+    "input_tokens": 39232,
+    "output_tokens": 27685,
+    "thinking_tokens": 23845,
+    "model_seconds": 124.0
+  },
+  {
+    "run": "s2/run-01",
+    "sentences": 12,
+    "checked": 11,
+    "suspected": 4,
+    "false": 1,
+    "reasons_checked": 11,
+    "reasons_false": 1,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "met"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 6,
+        "repeat_visits": 5,
+        "activity_hours_per_traveler": 19.5,
+        "hours_at_destination": 103.1
+      }
+    ],
+    "requests": 3,
+    "input_tokens": 66991,
+    "output_tokens": 25328,
+    "thinking_tokens": 21854,
+    "model_seconds": 111.8
+  },
+  {
+    "run": "s2/run-02",
+    "sentences": 11,
+    "checked": 11,
+    "suspected": 0,
+    "false": 0,
+    "reasons_checked": 11,
+    "reasons_false": 0,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "met"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 7,
+        "repeat_visits": 2,
+        "activity_hours_per_traveler": 15.7,
+        "hours_at_destination": 103.1
+      }
+    ],
+    "requests": 3,
+    "input_tokens": 78808,
+    "output_tokens": 35037,
+    "thinking_tokens": 30880,
+    "model_seconds": 149.0
+  },
+  {
+    "run": "s2/run-03",
+    "sentences": 24,
+    "checked": 24,
+    "suspected": 2,
+    "false": 2,
+    "reasons_checked": 24,
+    "reasons_false": 2,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "met"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 8,
+        "repeat_visits": 26,
+        "activity_hours_per_traveler": 23.8,
+        "hours_at_destination": 103.1
+      }
+    ],
+    "requests": 7,
+    "input_tokens": 156611,
+    "output_tokens": 102591,
+    "thinking_tokens": 84762,
+    "model_seconds": 420.4
+  },
+  {
+    "run": "s3/run-01",
+    "sentences": 14,
+    "checked": 14,
+    "suspected": 2,
+    "false": 1,
+    "reasons_checked": 14,
+    "reasons_false": 1,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "met"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 15,
+        "idle_traveler_days": 0,
+        "shared_full_days": 3,
+        "distinct_activities": 10,
+        "repeat_visits": 14,
+        "activity_hours_per_traveler": 24.1,
+        "hours_at_destination": 103.1
+      }
+    ],
+    "requests": 5,
+    "input_tokens": 92003,
+    "output_tokens": 56073,
+    "thinking_tokens": 45715,
+    "model_seconds": 240.3
+  },
+  {
+    "run": "s4-four/run-01",
+    "sentences": 24,
+    "checked": 24,
+    "suspected": 1,
+    "false": 1,
+    "reasons_checked": 24,
+    "reasons_false": 1,
+    "wishes": [
+      [
+        {
+          "traveler_id": "noa",
+          "wish": "שקט",
+          "status": "explained"
+        },
+        {
+          "traveler_id": "noa",
+          "wish": "טבע",
+          "status": "met"
+        },
+        {
+          "traveler_id": "itai",
+          "wish": "חיי לילה",
+          "status": "met"
+        }
+      ]
+    ],
+    "plans": [
+      {
+        "full_traveler_days": 12,
+        "idle_traveler_days": 0,
+        "shared_full_days": 2,
+        "distinct_activities": 5,
+        "repeat_visits": 0,
+        "activity_hours_per_traveler": 9.6,
+        "hours_at_destination": 91.0
+      }
+    ],
+    "requests": 4,
+    "input_tokens": 68616,
+    "output_tokens": 26573,
+    "thinking_tokens": 21176,
+    "model_seconds": 117.4
+  }
+]

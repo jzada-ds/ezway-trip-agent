@@ -1,0 +1,239 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "A-LON-03",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-04"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "A-LON-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.dana",
+        "P1.yael",
+        "H-LON-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "H-LON-1",
+        "H-LON-2",
+        "dana"
+      ],
+      "finding": "החדר הזוגי במלון של נועה (H-LON-2) עולה 750 ש\"ח ללילה, וחדר זוגי בקינגס קרוס (H-LON-1) עולה 900 ש\"ח, כלומר מלון נועה זול יותר. הסיבה האמיתית שדנה לא שם: ב-H-LON-2 יש 18 מדרגות, ודנה מוגבלת ל-10.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "noa",
+        "H-LON-1",
+        "H-LON-2",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "A-LON-02",
+        "A-LON-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.2027-03-08"
+      ],
+      "finding": "השייט בתמזה מתוכנן לנועה, לדנה וליעל בלבד. איתי ורן לא משתתפים בו, ולכן זה לא זמן משותף של כל החמישה.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "T-LON-R2",
+        "P1.cost"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "T-LON-R1",
+        "T-LON-R2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "A-LON-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-09",
+        "P1.2027-03-11",
+        "A-LON-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "A-LON-10"
+      ],
+      "finding": "שוק קמדן פתוח גם ביום רביעי, 10:00-18:00, ולא סגור. הנימוק לכך שלא שמו אותו באמצע הטיול לא נכון, ולכן יום רביעי היה אפשרות פתוחה שלא נבחנה לגופה.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "noa",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "itai",
+        "A-LON-07",
+        "A-LON-08",
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "ביום חמישי אחרי שוק קמדן (עד 13:00) אין פעילות לאף אחד, והטיסה חזרה ב-17:30. יש שם מרווח ארוך שאף אחד לא ציין.",
+      "fact_ids": [
+        "P1.2027-03-11",
+        "T-LON-R2"
+      ]
+    },
+    {
+      "text": "ביום שלישי אין שום פעילות לאף אחד אחרי 17:00, ונועה ודנה לא משתתפות בשוק קמדן. בערבי שני ורביעי נועה ודנה גם לא משתתפות בבר או במופע, ואף אחד לא כתב על כך.",
+      "fact_ids": [
+        "P1.2027-03-09",
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ]
+    }
+  ]
+}

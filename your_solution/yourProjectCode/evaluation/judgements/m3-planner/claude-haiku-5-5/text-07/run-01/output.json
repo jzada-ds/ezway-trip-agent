@@ -1,0 +1,231 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [
+        "H-LON-2",
+        "H-LON-1",
+        "H-LON-3",
+        "dana"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "A-LON-01",
+        "A-LON-04",
+        "A-LON-02",
+        "P1.noa",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10",
+        "P1.noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "H-LON-2",
+        "dana",
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "A-LON-07",
+        "P1.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "P1.2027-03-07",
+        "A-LON-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "P1.unused",
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "P1.cost",
+        "A-LON-07",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "P1.cost",
+        "A-LON-08",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "trip",
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.noa",
+        "P1.dana",
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P1.2027-03-07",
+        "itai"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "P1.2027-03-11"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "T-LON-F2",
+        "P1.2027-03-07"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [
+        "T-LON-R2",
+        "P1.2027-03-08"
+      ],
+      "why": "הטיסה החוזרת יוצאת ב-17:30 ועל היציאה מהמלון עד 13:15, כך שנשארות כ-4 שעות לפני הטיסה. בתוכנית עצמה יש פעילויות של שלוש שעות בבוקר (10:00-13:00) בימים אחרים, ולכן יש זמן לפעילות.",
+      "verdict": "false"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "noa",
+        "A-LON-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "dana",
+        "itai",
+        "ran",
+        "A-LON-02"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "A-LON-02",
+        "noa",
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

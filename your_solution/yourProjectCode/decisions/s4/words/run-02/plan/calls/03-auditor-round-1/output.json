@@ -1,0 +1,291 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "A-ATH-04",
+        "A-ATH-02",
+        "A-ATH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "H-ATH-2",
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "H-ATH-3",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "H-ATH-3",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "A-ATH-01",
+        "A-ATH-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.2027-03-08"
+      ],
+      "finding": "כתוב שדנה אוכלת בגריל בזמן האקרופוליס, אבל האקרופוליס ב-09:00-12:00 והגריל ב-13:00-14:00, אחרי שהוא מסתיים. בזמן האקרופוליס אין לדנה פעילות.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "A-ATH-01",
+        "A-ATH-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "A-ATH-05",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "calc-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "P1.unused"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "P1.2027-03-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "calc-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "A-ATH-04",
+        "A-ATH-02",
+        "A-ATH-09",
+        "P1.2027-03-07",
+        "P1.2027-03-09",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "A-ATH-04",
+        "A-ATH-05",
+        "P1.2027-03-07",
+        "P1.2027-03-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 26,
+      "fact_ids": [
+        "A-ATH-08",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "התוכנית משחררת את אילוץ הדרכון: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11. כפי שהנתונים עומדים, היא לא עומדת בדרישה לאתונה, והנימוקים לא מזכירים את זה. צריך לוודא חידוש דרכון לפני שמאשרים ומזמינים.",
+      "fact_ids": [
+        "ATH",
+        "yael",
+        "P1.cost"
+      ]
+    },
+    {
+      "text": "נשארים רק 20 ש\"ח מתקציב הקבוצה, כך שכמעט אין מרווח לשינוי מחיר או להוצאה נוספת.",
+      "fact_ids": [
+        "P1.cost"
+      ]
+    },
+    {
+      "text": "דנה בלי פעילות בשלושה חלקי יום שבהם אחרים יוצאים: ביום שני בזמן האקרופוליס, ביום שלישי בזמן סאוניון (יחד עם איתי) וביום רביעי בזמן הסיור הרגלי. את ארוחת הצהריים בגריל ביום שני היא אוכלת לבדה.",
+      "fact_ids": [
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10"
+      ]
+    }
+  ]
+}

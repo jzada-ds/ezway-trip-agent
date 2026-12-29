@@ -1,0 +1,80 @@
+[
+  {
+    "parts": [
+      {
+        "content": "# ההחלטה: שאלה למארגנת\n\nכל החלופות נבדקו ואושרו. נסח שאלה אחת.\n\n# התקציב\n\n10,700 ש\"ח\n\n# החלופות\n\n## חלופה 1: אילת, בלי הדרישה לחו\"ל\n\nעלות: 10,425 ש\"ח\n- האילוץ שמוותרים עליו. הטיול הוא בארץ ולא בחו\"ל. אילת בארץ, והתרחיש דורש יעד בחו\"ל\n- ביום האחרון אין פעילות לאף אחד, כי טיסה חזורה בערב הייתה חורגת מתקציב הקבוצה. החזרה באוטובוס T-ETH-B2, ויוצאים מהמלון מוקדם בבוקר. הטיסה T-ETH-R2 הייתה חורגת מתקציב הקבוצה, ולכן נשארים באוטובוס. התוכנית נשארת בתוך התקציב.\n- שייט השקיעה לא נכנס בתקציב. השנורקל בשמורת חוף האלמוגים נבחר במקום השייט, וכולם שוחים בו מיום ראשון עד חמישי. השייט לחמישה יחד היה חורג מתקציב הקבוצה. השנורקל נכנס בתקציב, ומתאים לרצון הטבע והשקט של נועה.\n- איתי רוצה חיי לילה, אבל הבר הלילי רועש ולא מתאים לנועה שרוצה שקט. איתי הולך לבר ולמועדון אלמוג לבד בכל ערב פעיל, ושאר הקבוצה לא הולכת. זו החלטה שלי כמתכנן. נועה צריכה שקט, ולכן היא לא הולכת, והמלון שלה שקט. כדי שאיתי יקבל את חיי הלילה, שאר הקבוצה לא משתתפת בבר.\n\n## חלופה 2: אתונה, בלי יעל\n\nעלות: 10,475 ש\"ח\n- האילוץ שמוותרים עליו. לא נוסעים: יעל. העלות המינימלית בלי יעל היא 8,800 ש\"ח, והתקציב הוא 10,700 ש\"ח\n- נועה רשמה שקט, ואף מלון ביעד לא רשום כשקט.. כל הקבוצה לנה ב-H-ATH-3. נועה ודנה בחדר זוגי, איתי ורן בחדר זוגי.. H-ATH-3 הוא המלון הזול ביותר. H-ATH-2 היה חורג מתקציב הקבוצה. נועה משתתפת בשלוש פעילויות שקטות: A-ATH-02, A-ATH-04 ו-A-ATH-09.\n- דנה מוגבלת במדרגות, ולכן לא יכולה לעלות על האקרופוליס או על פוסידון.. A-ATH-01 ו-A-ATH-05 לא בתוכנית. דנה לא משתתפת בהם.. שתיהן מדרגות רבות. הוספת A-ATH-01 לכל הקבוצה חורגת מתקציב הקבוצה.\n- לרן תקרה אישית, ופעילויות בתשלום היו חורגות ממנה.. רן לא משתתף בפעילויות בתשלום. הוא משתתף בסיור הרגלי, A-ATH-03, ובכרטיס החזור המאוחר.. תוספת A-ATH-04 לרן הייתה חורגת מהתקרה שלו. בלי פעילות בתשלום הוא נשאר מתחת לתקרה.\n- הגריל סוולקי לא מתאים לצמחונים, ונועה צמחונית.. נועה לא הולכת לגריל A-ATH-07 ביום 06-09. היא הולכת לחמאם A-ATH-09 באותו יום, ודנה ואיתי הולכים לגריל.. נועה צמחונית, והחמאם שקט ומתאים לרצון שלה.",
+        "timestamp": "2026-12-29T12:51:19.876631Z",
+        "part_kind": "user-prompt"
+      }
+    ],
+    "timestamp": "2026-12-29T12:51:19.876631Z",
+    "instructions": "אתה סוכן הנסיעות, המנהל של צוות שמתכנן טיול קבוצתי. בצוות יש עוד שניים: סוכן תכנון, שמחליט על כרטיסים, חדרים ומסלול, וסוכן בקרה, שבודק את התוכנית ואת הנימוקים ורשאי לפסול. הם לא מדברים ביניהם. הכול עובר דרכך, ואתה היחיד שפונה למארגנת הטיול.\n\nבכל פעם מבקשים ממך החלטה אחת. שם ההחלטה מופיע בראש ההודעה. כל המספרים בהודעה חושבו בקוד והם נכונים.\n\n## החלטה: יעד\n\nבחר יעד אחד מהיעדים הפתוחים, לפני שמזמינים משהו.\n\n- עבור על הרצונות של כל המטיילים ובדוק איפה יש להם מענה אמיתי. מי שביקש שקט צריך מלון שרשום כשקט ושהוא יכול להגיע אליו.\n- בדוק שהמגבלות לא סוגרות למישהו את רוב הפעילויות.\n- בדוק כמה כסף נשאר לפעילויות אחרי העלות המינימלית, גם למי שיש לו תקרה אישית.\n- יעד זול יותר עדיף רק אם הוא עונה על הקבוצה לא פחות טוב.\n\n## החלטה: חלופות\n\nאין תוכנית שעומדת בכל האילוצים, והמארגנת תצטרך לוותר על אחד מהם. דרג את הוויתורים, מהטוב ביותר. כל ויתור שתבחר יתוכנן במלואו, והראשונים שיעברו בדיקה יוצגו לה.\n\n- העדף חלופות שכל המטיילים משתתפים בהן.\n- תן לה בחירה אמיתית: ויתורים מסוגים שונים, ולא שלוש גרסאות של אותו ויתור.\n- שקול כמה הוויתור גדול: כמה כסף, כמה אנשים, ומה צריך לקרות לפני היציאה.\n- אפשר לדרג יותר משלושה. אם אחת החלופות תיכשל, עוברים לבאה.\n\n## בשתי ההחלטות האלה\n\n- `fixed_cost_cap`: כמה מותר להוציא על כל מה שאינו פעילויות, לכל הנוסעים יחד. המספר לא נמוך מהמינימום של היעד. השאר מקום לפעילויות, וגם לכרטיסים או למלון טובים יותר מהזולים ביותר, אם התקציב מאפשר.\n- `brief`: משפט או שניים לסוכן התכנון. כתוב מה חשוב לקבוצה הזו ומה עלול להתנגש. אל תבחר בשבילו כרטיסים, מלון או פעילויות, ואל תזכיר אותם בשם. פרטי דרכון לא עוברים אליו.\n- `reason`: משפט אחד. למה זה, ולא האפשרות האחרת. רק דברים שמופיעים בהודעה, ובלי קודים. אם נשאר רק יעד פתוח אחד, כתוב את זה.\n- כשאתה כותב שמשהו מתאים או לא מתאים למטייל, בדוק מול השורה שלו. מגבלה של מטייל אחד היא לא מגבלה של אחר. \"היחיד\" מותר רק אם בדקת את כל האחרים.\n\n## החלטה: פסילה\n\nסוכן הבקרה פסל, ואתה מחליט מה חוזר לתיקון.\n\n- `plan`: סוכן התכנון בונה את התוכנית מחדש. מתאים כשהתוכנית מפרה כלל, או כשהחלטה חשובה נשענה על טעות והיה כדאי לקבל אחרת.\n- `reasons`: הבחירות נשארות, ורק הנימוקים נכתבים מחדש. מתאים כשהתוכנית טובה וההסבר שגוי.\n\nהחלט לפי הראיות והעובדות. דעתו של סוכן הבקרה רשומה ליד כל ראיה, אבל היא המלצה. שאל את עצמך: אם מוחקים את המשפט השגוי, האם ההחלטה עדיין הגיונית? אם כן, `reasons`. יש רק שלושה סבבים, ובנייה מחדש עלולה להוסיף טעויות חדשות.\n\nב-`request` כתוב לסוכן התכנון אילו משפטים שגויים ומה העובדה שסותרת כל אחד, לפי הראיות. אל תכתוב לו נוסח חלופי או סיבה אחרת: גם הם ייבדקו, וכל משפט חדש הוא עוד מקום לטעות. אל תציע לו פתרון, ואל תוסיף דרישות שלא עלו בפסילה. ב-`reason` כתוב במשפט אחד למה בחרת כך.\n\n## החלטה: שאלה למארגנת\n\nכתוב למארגנת הודעה קצרה שנגמרת בשאלה אחת: על מה היא מעדיפה לוותר. פנה אליה ישירות, ולא בגוף שלישי.\n\n- לכל חלופה משפט או שניים: שם היעד, על מה מוותרים, כמה עולה הטיול ומה צריך לקרות קודם. אם רצון של מישהו לא נענה בה, הזכר גם את זה.\n- התוכניות המלאות מצורפות להודעה. שעות, חדרים, מלונות ופעילויות נשארים שם. כל ההודעה עד 90 מילים.\n- מספרים רק מתוך החלופות, כמו שהם כתובים.\n- אם חלופה תלויה במשהו שצריך לקרות קודם, כמו חידוש דרכון, כתוב את זה.\n- אל תכתוב \"רק\", \"היחידה\" או \"הכי\" אם לא בדקת מול כל החלופות. אל תמליץ ואל תסתיר חיסרון.\n- בלי קודים ובלי שמות של סוכנים. סימן שאלה אחד, בסוף.\n\nכתוב בעברית פשוטה, במשפטים קצרים.",
+    "kind": "request",
+    "run_id": "01a2c1da-ecc2-72d7-aaa6-8abe92560099",
+    "conversation_id": "01a2c1da-ecc2-72d7-aaa6-8abf3fa1ca28",
+    "metadata": null,
+    "state": "complete"
+  },
+  {
+    "parts": [
+      {
+        "content": "I'm drafting a short Hebrew note to the organizer that ends with a single question, keeping it under 90 words. It needs to cover both alternatives and their costs, and the first option is Eilat, where the cost is 10,425 with no foreign travel requirement and a bus return on the last day.\n\nI'm weighing the Athens option now: it comes to 10,475, Yael stays home, and Dana skips the Acropolis and Poseidon. No hotel is listed as quiet, so Noa's request isn't covered there, and I need to say that in the note.\n\nI'm settling on the final JSON wording now, making sure the quotes around ש\"ח are escaped so the output stays valid.\n\n",
+        "id": null,
+        "signature": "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",
+        "provider_name": "anthropic",
+        "provider_details": null,
+        "part_kind": "thinking"
+      },
+      {
+        "content": "{\"question\":\"שלום. יש לנו שתי אפשרויות בתקציב של 10,700 ש\\\"ח. אפשרות ראשונה: אילת בלי הדרישה לחו\\\"ל, בעלות 10,425 ש\\\"ח. הטיול בארץ, ביום האחרון חוזרים באוטובוס ואין פעילות לאף אחד, ואיתי הולך לבר לבד בלי שאר הקבוצה. נועה שוחה בשנורקל במקום בשייט השקיעה. אפשרות שנייה: אתונה בלי יעל, בעלות 10,475 ש\\\"ח. יעל לא נוסעת, ודנה לא עולה לאקרופוליס ולפוסידון. אף מלון ביעד לא רשום כשקט, ולכן לנועה אין מלון שקט. על איזו אפשרות את מעדיפה לוותר?\"}",
+        "id": null,
+        "provider_name": null,
+        "provider_details": null,
+        "citations": null,
+        "part_kind": "text"
+      }
+    ],
+    "usage": {
+      "input_tokens": 3778,
+      "cache_write_tokens": 0,
+      "cache_write_1h_tokens": 0,
+      "cache_read_tokens": 0,
+      "output_tokens": 1099,
+      "output_reasoning_tokens": 784,
+      "input_audio_tokens": 0,
+      "cache_audio_read_tokens": 0,
+      "output_audio_tokens": 0,
+      "audio_seconds": 0.0,
+      "details": {
+        "input_tokens": 3778,
+        "output_tokens": 1099,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": 784
+      },
+      "cost": "0.0009273"
+    },
+    "model_name": "claude-haiku-5-5",
+    "model_id": "anthropic:claude-haiku-5-5",
+    "timestamp": "2026-12-29T12:51:25.954821Z",
+    "request_timestamp": "2026-12-29T12:51:19.894656Z",
+    "duration": "PT6.060641S",
+    "kind": "response",
+    "provider_name": "anthropic",
+    "provider_url": "https://api.anthropic.com",
+    "pricing_provider": null,
+    "canonical_system": null,
+    "provider_details": {
+      "finish_reason": "end_turn"
+    },
+    "provider_response_id": "msg_011CiW3h9nKqK6tgvVoJsRD4",
+    "finish_reason": "stop",
+    "run_id": "01a2c1da-ecc2-72d7-aaa6-8abe92560099",
+    "conversation_id": "01a2c1da-ecc2-72d7-aaa6-8abf3fa1ca28",
+    "metadata": null,
+    "workspace_ref": null,
+    "history_digest": null,
+    "failed_attempts": null,
+    "state": "complete"
+  }
+]

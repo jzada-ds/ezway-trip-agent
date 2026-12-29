@@ -1,0 +1,314 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.noa",
+        "H-ETH-1",
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-13",
+        "P1.2027-03-14"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "noa",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "P1.2027-03-14",
+        "P1.2027-03-15"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.2027-03-15",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "dana",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [
+        "ran"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "P1.ran",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "P1.2027-03-15",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 13,
+      "fact_ids": [
+        "P1.ran",
+        "A-ETH-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "itai"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "itai",
+        "A-ETH-05",
+        "A-ETH-09",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [
+        "P1.2027-03-11",
+        "P1.2027-03-12",
+        "P1.2027-03-14",
+        "P1.2027-03-15",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "P1.unused",
+        "A-ETH-05",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "itai",
+        "A-ETH-06"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "A-ETH-02",
+        "A-ETH-03",
+        "A-ETH-08",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-09"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "A-ETH-01",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "P1.2027-03-13",
+        "A-ETH-01"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 22,
+      "fact_ids": [
+        "P1.2027-03-13",
+        "A-ETH-07"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 23,
+      "fact_ids": [
+        "A-ETH-01",
+        "A-ETH-02",
+        "A-ETH-03",
+        "A-ETH-04",
+        "A-ETH-05",
+        "A-ETH-06",
+        "A-ETH-08",
+        "A-ETH-09",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 24,
+      "fact_ids": [
+        "noa",
+        "H-ETH-1",
+        "A-ETH-01",
+        "A-ETH-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 25,
+      "fact_ids": [
+        "noa",
+        "A-ETH-01",
+        "A-ETH-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 26,
+      "fact_ids": [
+        "itai",
+        "A-ETH-07",
+        "A-ETH-10"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "איתי הולך לבד ל-A-ETH-10 ביום שישי וביום ראשון בערב, ולא לוקח איתו אף אחד. זה לא נכתב בנימוקים, ואפשר לשקול אם זה מתאים לו.",
+      "fact_ids": [
+        "P1.2027-03-12",
+        "P1.2027-03-14"
+      ]
+    },
+    {
+      "text": "רן ודנה לא מקבלים פעילות בבוקר של יום שני, מלבד השנורקל של דנה לבד. דנה נשארת לבד בשנורקל ביום שני, וזה לא נכתב בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-15",
+        "P1.dana",
+        "P1.ran"
+      ]
+    },
+    {
+      "text": "תוספת המצפה לרן חורגת גם מתקציב הקבוצה (17,545 מול 17,500 ש\"ח, לפי calc-1), לא רק מהתקרה האישית שלו.",
+      "fact_ids": [
+        "calc-1"
+      ]
+    }
+  ]
+}

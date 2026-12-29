@@ -1,0 +1,331 @@
+## הסבר
+
+**מסקנה: אין תוכנית שעומדת בכל האילוצים, ולכן הסטטוס הוא `infeasible`.**
+
+**יעדים שנפסלו:**
+- **אילת (ETH):** פנימית, ולכן לא עומדת ב-`abroad_only=true`.
+- **אתונה (ATH):** אזור שנגן דורש תוקף דרכון של 3 חודשים אחרי היציאה, כלומר עד 2027-06-11. הדרכון של יעל פג ב-2027-05-20, ולכן היא לא יכולה לנסוע.
+- **לונדון (LON):** היעד היחיד שנשאר, אבל עם כל חמשת המטיילים התקציב לא מספיק. החישוב המינימלי:
+  - תחבורה: 5 × (1,350 הלוך + 1,350 חזור) = 13,500
+  - ETA: 5 × 75 = 375
+  - לינה: שלושה חדרים (2 זוגיים + 1 יחיד) ב-H-LON-3 ל-4 לילות = 4,160 + 1,520 = 5,680
+  - סה"כ מינימום **19,555 ש״ח**, לפני פעילויות ותחבורה מקומית, מול תקציב של 17,000.
+
+**בדיקות שבוצעו:** דרכונים, שירות ביום הראשון והאחרון (כולם פועלים ביום ראשון ו-חמישי), מדרגות (דנה ≤10), צמחונות (איתי), שעות פתיחה וזמני buffer והעברה, חפיפות, תקציב כללי ואישי (רן ≤4,500).
+
+**חלופות (שתיהן עומדות בכל שאר האילוצים):**
+1. **אילת, בתקציב של 14,725 ש״ח**, משחררת `abroad_only`. נועה ודנה במלון השקט, איתי ורן ויעל בבילויי הלילה.
+2. **לונדון בלי יעל, בתקציב של 16,660 ש״ח**, משחררת `everyone_travels`. רן נשאר ב-4,165 ש״ח מתוך 4,500. הפעילויות חינמיות בלבד, כי אין מקום לעוד הוצאה.
+
+**הנחות:**
+- תחבורה מקומית בלונדון (70 ש״ח לאדם ליום) נספרה לכל 5 ימי הטיול.
+- ארוחות לא נספרו, כי הן לא מופיעות כפעילות בתקציב המשותף.
+
+**הערה:** אין לי כלי לכתיבת קבצים, ולכן לא שמרתי את `trip_plan_s4.json` ואת `trace_s4.json` בתיקיית `your_solution/outputs/`. התוכן מופיע כאן, ואפשר לשמור אותו ידנית. יומן הריצה (`trace`) לא נכתב.
+
+```json
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "violated_constraints": [
+    "יעד: אילת (ETH) היא יעד בארץ, ו-abroad_only=true. לכן ETH נפסל.",
+    "דרכון: לאתונה (ATH) נדרש תוקף של 3 חודשים אחרי היציאה, כלומר עד 2027-06-11. הדרכון של יעל פג ב-2027-05-20, ולכן ATH נפסל עבורה.",
+    "תקציב וכולם חייבים להגיע: לונדון עם כל 5 המטיילים עולה לפחות 19,555 ש״ח (תחבורה 13,500 + ETA 375 + לינה 5,680) לפני פעילויות ותחבורה מקומית, מול תקרה של 17,000 ש״ח. לא ניתן להוריד מטיילים כדי להיכנס לתקציב בלי לשחרר את everyone_travels."
+  ],
+  "question_for_human": "איך להמשיך? (א) להעלות את התקציב לכ-20,000 ש״ח ולשמור על לונדון עם כולם. (ב) לוותר על חו״ל ולנסוע לאילת בתקציב של 14,725 ש״ח. (ג) לוותר על נסיעתה של יעל ללונדון בתקציב של 16,660 ש״ח. (ד) לבדוק אם יעל יכולה לחדש דרכון לתוקף מעבר ל-2027-06-11. אם כן, אתונה עם כולם נראית אפשרית בתקציב (הערכה של כ-13,300 ש״ח לפני פעילויות, לא אומתה).",
+  "alternatives": [
+    {
+      "relaxes": ["abroad_only"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ETH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-ETH-B1",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-ETH-B2",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": ["noa", "dana"]
+            }
+          ]
+        },
+        {
+          "hotel_id": "H-ETH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": ["itai", "ran"]
+            },
+            {
+              "room_type": "single",
+              "traveler_ids": ["yael"]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-ETH-06",
+              "start": "14:00",
+              "end": "15:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-04",
+              "start": "17:00",
+              "end": "19:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-07",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-ETH-01",
+              "start": "09:00",
+              "end": "12:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-06",
+              "start": "12:30",
+              "end": "14:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-10",
+              "start": "21:00",
+              "end": "23:30",
+              "traveler_ids": ["itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-ETH-02",
+              "start": "08:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-06",
+              "start": "13:30",
+              "end": "15:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ETH-08",
+              "start": "15:30",
+              "end": "17:30",
+              "traveler_ids": ["noa", "dana"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-ETH-07",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 14725,
+        "by_category": {
+          "transport": 1200,
+          "lodging": 8400,
+          "activities": 5125,
+          "documents": 0,
+          "local_transport": 0
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט, ואיתי ורן רוצים חיי לילה",
+          "decision": "נועה ודנה במלון השקט H-ETH-1 ובפעילויות שקטות. איתי, רן ויעל הולכים לבילויי הלילה A-ETH-07 ו-A-ETH-10.",
+          "reason": "כל אחד מקבל את הסביבה שמתאימה לו, והתקציב נשאר מתחת ל-17,000 ש״ח."
+        }
+      ]
+    },
+    {
+      "relaxes": ["everyone_travels"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "LON",
+      "traveler_ids": ["noa", "dana", "itai", "ran"],
+      "transport": [
+        {
+          "transport_id": "T-LON-F2",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        },
+        {
+          "transport_id": "T-LON-R2",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": ["noa", "dana"]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": ["itai", "ran"]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": []
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-LON-04",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            },
+            {
+              "activity_id": "A-LON-01",
+              "start": "13:30",
+              "end": "16:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-LON-10",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            },
+            {
+              "activity_id": "A-LON-04",
+              "start": "14:00",
+              "end": "17:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-LON-01",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            },
+            {
+              "activity_id": "A-LON-10",
+              "start": "14:00",
+              "end": "17:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-LON-04",
+              "start": "09:00",
+              "end": "12:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        }
+      ],
+      "budget": {
+        "total": 16660,
+        "by_category": {
+          "transport": 10800,
+          "lodging": 4160,
+          "activities": 0,
+          "documents": 300,
+          "local_transport": 1400
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "לונדון עם כל חמשת המטיילים חורגת מהתקציב של 17,000 ש״ח",
+          "decision": "יעל לא נוסעת",
+          "reason": "בלי לוותר עליה אי אפשר לנסוע ללונדון בתקציב, והחלופה היחידה לחו״ל בתקציב היא הוצאת מטייל אחד."
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט וטבע",
+          "decision": "הטבע נשמר דרך הפארק (A-LON-04) וגני הפעילות החינמיים. מלון שקט (H-LON-2) לא נכנס לתקציב, כי דנה לא יכולה לעלות יותר מ-10 מדרגות.",
+          "reason": "הפעילויות השקטות היחידות בתקציב הן חינמיות, והמלון השקט עובר את מגבלת המדרגות של דנה."
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי רוצה חיי לילה",
+          "decision": "אין פעילות לילה בטיול",
+          "reason": "כל פעילות לילה עולה לפחות 130 ש״ח לאדם, וזה חורג מהתקציב."
+        }
+      ]
+    }
+  ]
+}
+```

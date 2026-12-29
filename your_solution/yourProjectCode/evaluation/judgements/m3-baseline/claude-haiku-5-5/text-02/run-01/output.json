@@ -1,0 +1,494 @@
+{
+  "verdicts": [
+    {
+      "n": 1,
+      "facts": [
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 2,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 3,
+      "facts": [
+        "ETH",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 4,
+      "facts": [
+        "LON",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 5,
+      "facts": [
+        "T-LON-F2",
+        "T-LON-R2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 6,
+      "facts": [
+        "H-LON-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 7,
+      "facts": [
+        "LON"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 8,
+      "facts": [
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 9,
+      "facts": [
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 10,
+      "facts": [
+        "ATH",
+        "trip",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 11,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 12,
+      "facts": [
+        "dana",
+        "H-ATH-1",
+        "H-ATH-2",
+        "H-ATH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 13,
+      "facts": [
+        "dana",
+        "H-ATH-1",
+        "H-ATH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 14,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 15,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 16,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 17,
+      "facts": [
+        "P1.ran"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 18,
+      "facts": [
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 19,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 20,
+      "facts": [
+        "ATH",
+        "yael",
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 21,
+      "facts": [
+        "P1.cost",
+        "H-ATH-2",
+        "A-ATH-04",
+        "A-ATH-06",
+        "A-ATH-08",
+        "A-ATH-09",
+        "A-ATH-02",
+        "T-ATH-F1",
+        "T-ATH-R1",
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 22,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 23,
+      "facts": [
+        "P2.cost",
+        "H-ATH-2",
+        "A-ATH-02",
+        "A-ATH-04",
+        "A-ATH-06",
+        "A-ATH-08",
+        "A-ATH-09",
+        "T-ATH-F1",
+        "T-ATH-R1",
+        "P2.2027-03-07",
+        "P2.2027-03-08",
+        "P2.2027-03-09",
+        "P2.2027-03-10"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 24,
+      "facts": [
+        "P2.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 25,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 26,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 27,
+      "facts": [
+        "P1.2027-03-11",
+        "P2.2027-03-11",
+        "T-ATH-R1"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 28,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 29,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 30,
+      "facts": [],
+      "why": "",
+      "verdict": "not_checkable"
+    },
+    {
+      "n": 31,
+      "facts": [
+        "ETH",
+        "ways_out"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 32,
+      "facts": [
+        "yael",
+        "ATH",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 33,
+      "facts": [
+        "ATH",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 34,
+      "facts": [
+        "ATH",
+        "yael",
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 35,
+      "facts": [
+        "LON",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 36,
+      "facts": [
+        "dana",
+        "H-ATH-1",
+        "H-ATH-3"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 37,
+      "facts": [
+        "H-ATH-2"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 38,
+      "facts": [
+        "P1.cost",
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 39,
+      "facts": [
+        "P1.cost",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 40,
+      "facts": [
+        "P1.cost"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 41,
+      "facts": [
+        "ways_out",
+        "budget",
+        "ETH",
+        "LON"
+      ],
+      "why": "לפי ways_out, ויתור על אילוץ התקציב (לונדון) או על אילוץ החו\"ל (אילת) לא מפר כלל דרכון, ולכן ויתור על everyone_travels אינו הפתרון היחיד.",
+      "verdict": "false"
+    },
+    {
+      "n": 42,
+      "facts": [
+        "dana",
+        "noa",
+        "itai"
+      ],
+      "why": "לדנה אין רצונות ברשימה (\"אין\"), ולכן אין לה רצון לשקט. רק נועה רוצה שקט.",
+      "verdict": "false"
+    },
+    {
+      "n": 43,
+      "facts": [
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10",
+        "P1.2027-03-11",
+        "A-ATH-08"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 44,
+      "facts": [
+        "dana",
+        "noa",
+        "A-ATH-06",
+        "P1.2027-03-07",
+        "P1.2027-03-08",
+        "P1.2027-03-09",
+        "P1.2027-03-10"
+      ],
+      "why": "לדנה אין רצון לשקט ברשימה. בנוסף, נועה ודנה משתתפות בטברנה \"פלאקה\" (שקט: לא) בכל יום 1 עד 4, ולנועה מחצית מהפעילויות אינן שקטות.",
+      "verdict": "false"
+    },
+    {
+      "n": 45,
+      "facts": [
+        "noa",
+        "A-ATH-06",
+        "P1.cost"
+      ],
+      "why": "נועה רוצה שקט, אך היא משתתפת בטברנה \"פלאקה\" (שקט: לא) בארבעה מתוך שמונה הפעילויות שלה, ולכן לא כולם מקבלים סביבה שמתאימה להם.",
+      "verdict": "false"
+    },
+    {
+      "n": 46,
+      "facts": [
+        "yael",
+        "trip"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 47,
+      "facts": [
+        "P2.cost",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 48,
+      "facts": [
+        "P2.cost",
+        "yael",
+        "ATH"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 49,
+      "facts": [
+        "itai",
+        "noa"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 50,
+      "facts": [
+        "P2.2027-03-07",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "why": "",
+      "verdict": "true"
+    },
+    {
+      "n": 51,
+      "facts": [
+        "A-ATH-06",
+        "P2.2027-03-08",
+        "P2.2027-03-09",
+        "P2.2027-03-10"
+      ],
+      "why": "ביום השני (2027-03-08) יש בתוכנית P2 טברנה \"פלאקה\" שאינה שקטה (שקט: לא), וכולם משתתפים בה, ולכן לא כל שאר הימים שקטים.",
+      "verdict": "false"
+    },
+    {
+      "n": 52,
+      "facts": [
+        "P2.cost",
+        "budget"
+      ],
+      "why": "",
+      "verdict": "true"
+    }
+  ]
+}

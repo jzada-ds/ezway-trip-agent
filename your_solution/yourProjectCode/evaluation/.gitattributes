@@ -1,0 +1,7 @@
+# Evidence files stay byte for byte as they were written.
+agent_runs/** -text
+judgements/** -text
+team_runs/** -text
+comparison/** -text
+human_labels/** -text
+new_scenarios/** -text

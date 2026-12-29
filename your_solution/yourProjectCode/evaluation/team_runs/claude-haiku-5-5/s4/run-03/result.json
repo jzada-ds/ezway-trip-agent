@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "vetoes": 2,
+  "rounds": {
+    "אילת, בלי הדרישה לחו\"ל": 3,
+    "אתונה, אחרי חידוש דרכון": 1
+  },
+  "plan_changed_after_veto": false,
+  "cut_answers": 0,
+  "options_open": 9,
+  "alternatives_dropped": [],
+  "error": "ModelServerError: status_code: 500, model_name: claude-haiku-5-5, body: {'type': 'error', 'error': {'type': 'api_error', 'message': '{\"draft\":{\"destination\":\"LON\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"],\"transport\":[{\"transport_id\":\"T-LON-F2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"transport_id\":\"T-LON-R2\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}],\"lodging\":[{\"hotel_id\":\"H-LON-2\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"noa\",\"yael\"]}]},{\"hotel_id\":\"H-LON-3\",\"rooms\":[{\"room_type\":\"double\",\"traveler_ids\":[\"dana\",\"itai\"]},{\"room_type\":\"single\",\"traveler_ids\":[\"ran\"]}]}],\"visits\":[{\"date\":\"2027-03-07\",\"activity_id\":\"A-LON-05\",\"start\":\"18:15\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-LON-01\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-LON-04\",\"start\":\"13:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-08\",\"activity_id\":\"A-LON-07\",\"start\":\"19:30\",\"traveler_ids\":[\"dana\",\"itai\",\"yael\"]},{\"date\":\"2027-03-09\",\"activity_id\":\"A-LON-10\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-09\",\"activity_id\":\"A-LON-02\",\"start\":\"13:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-10\",\"activity_id\":\"A-LON-09\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-10\",\"activity_id\":\"A-LON-04\",\"start\":\"13:30\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]},{\"date\":\"2027-03-11\",\"activity_id\":\"A-LON-01\",\"start\":\"10:00\",\"traveler_ids\":[\"noa\",\"dana\",\"itai\",\"ran\",\"yael\"]}]},\"narrative\":{\"tradeoffs\":[{\"issue\":\"נועה ביקשה שקט. המלון השקט היחיד (H-LON-2) בנוי עם מדרגות רבות, ודנה לא יכולה להגיע אליו.\",\"decision\":\"נועה ויעל בחדר זוגי ב-H-LON-2. דנה ואיתי בחדר זוגי, ורן בחדר יחיד, ב-H-LON-3.\",\"reason\":\"H-LON-2 הוא המלון היחיד שרשום כשקט, ומגבלת המדרגות של דנה שוללת אותו. לכן נועה נשארת שם, והשאר ב-H-LON-3.\",\"traveler_id\":\"noa\",\"claims\":[{\"kind\":\"has_wish\",\"traveler_id\":\"noa\",\"wish\":\"שקט\"},{\"kind\":\"uses\",\"traveler_id\":\"noa\",\"item_ids\":[\"H-LON-2\"]},{\"kind\":\"uses\",\"traveler_id\":\"yael\",\"item_ids\":[\"H-LON-2\"]},{\"kind\":\"not_allowed\",\"traveler_id\":\"dana\",\"item_ids\":[\"H-LON-2\"]},{\"kind\":\"uses\",\"traveler_id\":\"dana\",\"item_ids\":[\"H-LON-3\"]},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"H-LON-3\"]},{\"kind\":\"uses\",\"traveler_id\":\"ran\",\"item_ids\":[\"H-LON-3\"]}]},{\"issue\":\"לרן תקרה אישית, והתוכנית חורגת ממנה.\",\"decision\":\"רן בחדר יחיד ב-H-LON-3, בטיסות F2 ו-R2, ובפעילויות הקבוצה. התוכנית חורגת מהתקרה שלו.\",\"reason\":\"גם הטיסות הזולות והחדר הזול ביותר חורגים ממנה, לפני כל פעילות בתשלום. בחרתי בזולים ביותר כדי להתקרב לתקרה ככל האפשר.\",\"traveler_id\":\"ran\",\"claims\":[{\"kind\":\"over_personal_cap\",\"traveler_id\":\"ran\",\"item_ids\":[\"T-LON-F2\",\"T-LON-R2\",\"H-LON-3\"]},{\"kind\":\"costs\",\"traveler_id\":\"ran\"},{\"kind\":\"uses\",\"traveler_id\":\"ran\",\"item_ids\":[\"H-LON-3\"]}]},{\"issue\":\"תקציב הקבוצה הוא 17,000 ש\\\\\"ח, והתוכנית מסתכמת ב-25,260 ש\\\\\"ח.\",\"decision\":\"התוכנית מוגשת לאישור המארגנת עם החריגה.\",\"reason\":\"גם בכרטיסים הזולים ביותר ובחדרים הזולים ביותר, הקבוצה נשארת מעל התקציב. לכן כל שקל מעבר לתקציב דורש אישור.\",\"claims\":[{\"kind\":\"costs\"},{\"kind\":\"over_group_budget\",\"item_ids\":[\"T-LON-F2\",\"T-LON-R2\",\"H-LON-2\",\"H-LON-3\"]}]},{\"issue\":\"טיסת F1 בבוקר מגיעה מוקדם, וטיסת F2 מגיעה אחר הצהריים.\",\"decision\":\"כולם טסים בטיסה F2 הלוך, ובטיסה R2 חזור.\",\"reason\":\"F1 יקרה יותר, והתקציב כבר חורג. לכן יום ההגעה כמעט ריק, ורק ארוחת הערב מתוכננת.\",\"traveler_id\":\"noa\",\"claims\":[{\"kind\":\"left_out\",\"item_ids\":[\"T-LON-F1\"]},{\"kind\":\"arrives_at\",\"traveler_id\":\"noa\"},{\"kind\":\"uses\",\"item_ids\":[\"A-LON-05\"],\"date\":\"2027-03-07\"}]},{\"issue\":\"מוזיאון ו-Hyde Park חוזרים אצל כולם: המוזיאון ביום שני וביום חמישי, ו-Hyde Park ביום שני וביום רביעי.\",\"decision\":\"נשארים בחזרות האלה.\",\"reason\":\"הפעילויות בתשלום שנותרו עולות כסף נוסף מעבר לתקציב שכבר חורג. מגדל לונדון לא מתאים לדנה בגלל מספר המדרגות.\",\"claims\":[{\"kind\":\"uses\",\"item_ids\":[\"A-LON-01\"],\"date\":\"2027-03-08\"},{\"kind\":\"uses\",\"item_ids\":[\"A-LON-01\"],\"date\":\"2027-03-11\"},{\"kind\":\"uses\",\"item_ids\":[\"A-LON-04\"],\"date\":\"2027-03-08\"},{\"kind\":\"uses\",\"item_ids\":[\"A-LON-04\"],\"date\":\"2027-03-10\"},{\"kind\":\"not_allowed\",\"traveler_id\":\"dana\",\"item_ids\":[\"A-LON-03\"]}]},{\"issue\":\"איתי רוצה חיי לילה, והמופע (A-LON-07) ביום שני בערב לא שקט. נועה ביקשה שקט, ולרן יש תקרה אישית.\",\"decision\":\"איתי, דנה ויעל הולכים למופע. נועה ורן לא.\",\"reason\":\"הרצון של איתי נענה. נועה ביקשה שקט, ולרן המופע היה מעלה את החריגה שכבר קיימת מעל התקרה.\",\"traveler_id\":\"itai\",\"claims\":[{\"kind\":\"has_wish\",\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\"},{\"kind\":\"uses\",\"traveler_id\":\"itai\",\"item_ids\":[\"A-LON-07\"],\"date\":\"2027-03-08\"},{\"kind\":\"skips\",\"traveler_id\":\"noa\",\"item_ids\":[\"A-LON-07\"],\"date\":\"2027-03-08\"},{\"kind\":\"skips\",\"traveler_id\":\"ran\",\"item_ids\":[\"A-LON-07\"],\"date\":\"2027-03-08\"},{\"kind\":\"has_wish\",\"traveler_id\":\"noa\",\"wish\":\"שקט\"},{\"kind\":\"costs\",\"traveler_id\":\"ran\",\"item_ids\":[\"A-LON-07\"]}]}],\"wishes\":[{\"traveler_id\":\"noa\",\"wish\":\"שקט\",\"met\":true,\"item_ids\":[\"H-LON-2\",\"A-LON-04\"]},{\"traveler_id\":\"noa\",\"wish\":\"טבע\",\"met\":true,\"item_ids\":[\"A-LON-02\",\"A-LON-04\"]},{\"traveler_id\":\"itai\",\"wish\":\"חיי לילה\",\"met\":true,\"item_ids\":[\"A-LON-07\"]}]}}'}}",
+  "usage": {
+    "requests": 20,
+    "input_tokens": 332577,
+    "output_tokens": 162326,
+    "thinking_tokens": 134039,
+    "model_seconds": 700.5,
+    "wall_seconds": 701.8,
+    "schema_retries": 3
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 3,
+      "input_tokens": 18637,
+      "output_tokens": 10573,
+      "thinking_tokens": 8983,
+      "model_seconds": 52.4,
+      "wall_seconds": 52.7,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 12,
+      "input_tokens": 233030,
+      "output_tokens": 115711,
+      "thinking_tokens": 94747,
+      "model_seconds": 488.3,
+      "wall_seconds": 489.0,
+      "schema_retries": 3
+    },
+    "auditor": {
+      "requests": 5,
+      "input_tokens": 80910,
+      "output_tokens": 36042,
+      "thinking_tokens": 30309,
+      "model_seconds": 159.8,
+      "wall_seconds": 160.1,
+      "schema_retries": 0
+    }
+  }
+}

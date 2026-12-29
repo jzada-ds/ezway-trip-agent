@@ -1,0 +1,13 @@
+{
+  "requests": 3,
+  "input_tokens": 89541,
+  "output_tokens": 30973,
+  "thinking_tokens": 27244,
+  "model_seconds": 132.2,
+  "wall_seconds": 132.4,
+  "tool_calls": {
+    "quote_draft": 1,
+    "what_if": 3
+  },
+  "schema_retries": 0
+}

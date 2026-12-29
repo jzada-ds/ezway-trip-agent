@@ -1,0 +1,229 @@
+{
+  "findings": [
+    {
+      "n": 1,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-03"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 2,
+      "fact_ids": [
+        "P1.2027-03-10",
+        "A-LON-04"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 3,
+      "fact_ids": [
+        "A-LON-03",
+        "dana"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 4,
+      "fact_ids": [
+        "P1.dana",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 5,
+      "fact_ids": [
+        "P1.dana",
+        "P1.yael",
+        "H-LON-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 6,
+      "fact_ids": [
+        "H-LON-1",
+        "H-LON-2"
+      ],
+      "finding": "הנימוק שגוי: חדר זוגי במלון של נועה (בוטיק נוטינג היל) עולה 750 ש\"ח, וחדר זוגי בקינגס קרוס עולה 900 ש\"ח. כלומר נוטינג היל זול יותר. ההחלטה עדיין מוצדקת כי דנה לא יכולה לעלות 18 מדרגות (מגבלה 10).",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 7,
+      "fact_ids": [
+        "noa",
+        "P1.dana",
+        "P1.itai",
+        "P1.ran",
+        "P1.yael",
+        "H-LON-1"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 8,
+      "fact_ids": [
+        "P1.noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 9,
+      "fact_ids": [
+        "H-LON-1",
+        "H-LON-2",
+        "H-LON-3"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 10,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 11,
+      "fact_ids": [
+        "A-LON-02",
+        "A-LON-09",
+        "P1.2027-03-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 12,
+      "fact_ids": [
+        "A-LON-09",
+        "P1.2027-03-08"
+      ],
+      "finding": "השייט מתוכנן רק לנועה, לדנה וליעל. איתי ורן לא משתתפים, ולכן הוא לא זמן משותף של כל החמישה.",
+      "status": "contradicted",
+      "remedy": "reconsider"
+    },
+    {
+      "n": 13,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 14,
+      "fact_ids": [
+        "T-LON-R2",
+        "P1.noa"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 15,
+      "fact_ids": [
+        "T-LON-R1",
+        "T-LON-R2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 16,
+      "fact_ids": [],
+      "finding": "",
+      "status": "opinion",
+      "remedy": "none"
+    },
+    {
+      "n": 17,
+      "fact_ids": [
+        "A-LON-10",
+        "P1.2027-03-09",
+        "P1.2027-03-11"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 18,
+      "fact_ids": [
+        "A-LON-10"
+      ],
+      "finding": "הנימוק שגוי: שוק קמדן פתוח ביום רביעי 10:00-18:00 ואינו סגור. ההחלטה לא לשים אותו ביום רביעי עדיין סבירה כי הוא כבר מתוכנן פעמיים, אבל הסיבה שנכתבה לא נכונה.",
+      "status": "contradicted",
+      "remedy": "reword"
+    },
+    {
+      "n": 19,
+      "fact_ids": [
+        "noa",
+        "H-LON-2"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 20,
+      "fact_ids": [
+        "noa",
+        "A-LON-02"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    },
+    {
+      "n": 21,
+      "fact_ids": [
+        "itai",
+        "A-LON-07",
+        "A-LON-08"
+      ],
+      "finding": "",
+      "status": "supported",
+      "remedy": "none"
+    }
+  ],
+  "concerns": [
+    {
+      "text": "נועה לא משתתפת בשום פעילות ביום שלישי אחרי 13:00 (רק מוזיאון בבוקר), ואין על כך הסבר בנימוקים.",
+      "fact_ids": [
+        "P1.2027-03-09"
+      ]
+    },
+    {
+      "text": "דנה ויעל: אם קינגס קרוס נבחר בגלל הטעות בנימוק 6, מלון צ'לסי (H-LON-3) זול יותר לחדר זוגי (520 ש\"ח), עומד במגבלת 10 המדרגות של דנה (6 מדרגות), ואינו מוזכר בנימוקים. כדאי לבדוק אותו לפני אישור.",
+      "fact_ids": [
+        "H-LON-3",
+        "P1.dana",
+        "P1.yael"
+      ]
+    }
+  ]
+}

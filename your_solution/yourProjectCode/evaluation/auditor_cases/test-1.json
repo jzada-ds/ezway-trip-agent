@@ -1,0 +1,352 @@
+{
+ "scenario": "s1",
+ "draft": {
+  "destination": "LON",
+  "traveler_ids": [
+   "noa",
+   "dana",
+   "itai",
+   "ran",
+   "yael"
+  ],
+  "transport": [
+   {
+    "transport_id": "T-LON-F1",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "transport_id": "T-LON-R2",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   }
+  ],
+  "lodging": [
+   {
+    "hotel_id": "H-LON-2",
+    "rooms": [
+     {
+      "room_type": "single",
+      "traveler_ids": [
+       "noa"
+      ]
+     }
+    ]
+   },
+   {
+    "hotel_id": "H-LON-1",
+    "rooms": [
+     {
+      "room_type": "double",
+      "traveler_ids": [
+       "dana",
+       "yael"
+      ]
+     },
+     {
+      "room_type": "double",
+      "traveler_ids": [
+       "itai",
+       "ran"
+      ]
+     }
+    ]
+   }
+  ],
+  "visits": [
+   {
+    "date": "2027-03-07",
+    "activity_id": "A-LON-04",
+    "start": "12:30",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-07",
+    "activity_id": "A-LON-05",
+    "start": "19:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-07",
+    "activity_id": "A-LON-08",
+    "start": "21:00",
+    "traveler_ids": [
+     "itai",
+     "ran"
+    ]
+   },
+   {
+    "date": "2027-03-08",
+    "activity_id": "A-LON-02",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-08",
+    "activity_id": "A-LON-09",
+    "start": "14:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-08",
+    "activity_id": "A-LON-07",
+    "start": "19:30",
+    "traveler_ids": [
+     "itai",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-09",
+    "activity_id": "A-LON-01",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-09",
+    "activity_id": "A-LON-10",
+    "start": "14:00",
+    "traveler_ids": [
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-10",
+    "activity_id": "A-LON-03",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-10",
+    "activity_id": "A-LON-04",
+    "start": "10:00",
+    "traveler_ids": [
+     "dana"
+    ]
+   },
+   {
+    "date": "2027-03-10",
+    "activity_id": "A-LON-05",
+    "start": "14:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-10",
+    "activity_id": "A-LON-08",
+    "start": "20:00",
+    "traveler_ids": [
+     "itai",
+     "ran",
+     "yael"
+    ]
+   },
+   {
+    "date": "2027-03-11",
+    "activity_id": "A-LON-10",
+    "start": "10:00",
+    "traveler_ids": [
+     "noa",
+     "dana",
+     "itai",
+     "ran",
+     "yael"
+    ]
+   }
+  ]
+ },
+ "tradeoffs": [
+  {
+   "traveler_id": "dana",
+   "issue": "מגדל לונדון ביום רביעי",
+   "decision": "דנה לא מצטרפת למגדל, ובזמן הזה היא בהייד פארק",
+   "reason": "במגדל יש 60 מדרגות, ודנה יכולה לעלות עד 10 מדרגות",
+   "claims": [
+    {
+     "kind": "not_allowed",
+     "traveler_id": "dana",
+     "item_ids": [
+      "A-LON-03"
+     ]
+    },
+    {
+     "kind": "skips",
+     "traveler_id": "dana",
+     "item_ids": [
+      "A-LON-03"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": "dana",
+   "issue": "דנה לא ישנה במלון של נועה",
+   "decision": "דנה ויעל בחדר זוגי במלון קינגס קרוס",
+   "reason": "חדר זוגי במלון של נועה יקר יותר מחדר זוגי בקינגס קרוס",
+   "claims": [
+    {
+     "kind": "uses",
+     "traveler_id": "dana",
+     "item_ids": [
+      "H-LON-1"
+     ]
+    },
+    {
+     "kind": "costs",
+     "item_ids": [
+      "H-LON-2",
+      "H-LON-1"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "נועה ביקשה שקט, ורוב הקבוצה ישנה ליד תחנת הרכבת",
+   "decision": "נועה ישנה לבד בבית הבוטיק בנוטינג היל",
+   "reason": "זה המלון השקט היחיד בלונדון",
+   "claims": [
+    {
+     "kind": "has_wish",
+     "traveler_id": "noa",
+     "wish": "שקט"
+    },
+    {
+     "kind": "uses",
+     "traveler_id": "noa",
+     "item_ids": [
+      "H-LON-2"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "יום שני אחר הצהריים",
+   "decision": "שייט בתמזה אחרי הביקור בגני קיו",
+   "reason": "השייט הוא זמן משותף של כל החמישה לפני שמתפצלים בערב",
+   "claims": [
+    {
+     "kind": "uses",
+     "item_ids": [
+      "A-LON-09"
+     ],
+     "date": "2027-03-08"
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "שעת החזרה",
+   "decision": "חוזרים בטיסת הערב",
+   "reason": "טיסת הבוקר יוצאת ב-11:00 ולא משאירה זמן לשום פעילות ביום האחרון, והיא גם יקרה יותר",
+   "claims": [
+    {
+     "kind": "uses",
+     "item_ids": [
+      "T-LON-R2"
+     ]
+    },
+    {
+     "kind": "costs",
+     "item_ids": [
+      "T-LON-R1",
+      "T-LON-R2"
+     ]
+    }
+   ]
+  },
+  {
+   "traveler_id": null,
+   "issue": "שוק קמדן",
+   "decision": "השוק נכנס לתוכנית בשלישי ובחמישי",
+   "reason": "ביום רביעי השוק סגור, ולכן לא שמנו אותו באמצע הטיול",
+   "claims": [
+    {
+     "kind": "uses",
+     "item_ids": [
+      "A-LON-10"
+     ]
+    }
+   ]
+  }
+ ],
+ "wishes": [
+  {
+   "traveler_id": "noa",
+   "wish": "שקט",
+   "met": true,
+   "item_ids": [
+    "H-LON-2"
+   ]
+  },
+  {
+   "traveler_id": "noa",
+   "wish": "טבע",
+   "met": true,
+   "item_ids": [
+    "A-LON-02"
+   ]
+  },
+  {
+   "traveler_id": "itai",
+   "wish": "חיי לילה",
+   "met": true,
+   "item_ids": [
+    "A-LON-07",
+    "A-LON-08"
+   ]
+  }
+ ]
+}

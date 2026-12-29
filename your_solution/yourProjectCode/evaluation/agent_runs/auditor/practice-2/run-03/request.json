@@ -1,0 +1,16 @@
+{
+  "agent": "auditor",
+  "test": "practice-2",
+  "model": "claude-haiku-5-5",
+  "billing": "subscription",
+  "prompt_sha256": "928504221bdaa43418f30e915f18af988cf454cb2a108556ab4b7fe68325839e",
+  "settings": {
+    "max_tokens": 16000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-28T20:50:19.494061+00:00"
+}

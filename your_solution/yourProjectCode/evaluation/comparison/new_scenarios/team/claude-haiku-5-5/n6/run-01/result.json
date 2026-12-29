@@ -1,0 +1,55 @@
+{
+  "status": "infeasible",
+  "rounds": {
+    "אילת, בלי הדרישה לחו\"ל": 2,
+    "אתונה, בלי יעל": 2,
+    "אתונה, בחריגה מהתקציב": 3
+  },
+  "cut_answers": 0,
+  "lost_answers": 0,
+  "vetoes": 5,
+  "plan_changed_after_veto": true,
+  "options_open": 8,
+  "alternatives_dropped": [
+    "אתונה, בחריגה מהתקציב"
+  ],
+  "open_question_sha256": "77f927b059f1c3e4f064e7253c53af4a654bcc85a612afb3e067047a75820c48",
+  "usage": {
+    "requests": 30,
+    "input_tokens": 512090,
+    "output_tokens": 206014,
+    "thinking_tokens": 169049,
+    "model_seconds": 889.2,
+    "wall_seconds": 890.6,
+    "schema_retries": 1
+  },
+  "usage_by_agent": {
+    "travel_agent": {
+      "requests": 6,
+      "input_tokens": 35281,
+      "output_tokens": 8181,
+      "thinking_tokens": 5929,
+      "model_seconds": 46.7,
+      "wall_seconds": 47.0,
+      "schema_retries": 0
+    },
+    "planner": {
+      "requests": 14,
+      "input_tokens": 300948,
+      "output_tokens": 132574,
+      "thinking_tokens": 109766,
+      "model_seconds": 562.1,
+      "wall_seconds": 562.7,
+      "schema_retries": 1
+    },
+    "auditor": {
+      "requests": 10,
+      "input_tokens": 175861,
+      "output_tokens": 65259,
+      "thinking_tokens": 53354,
+      "model_seconds": 280.4,
+      "wall_seconds": 280.9,
+      "schema_retries": 0
+    }
+  }
+}

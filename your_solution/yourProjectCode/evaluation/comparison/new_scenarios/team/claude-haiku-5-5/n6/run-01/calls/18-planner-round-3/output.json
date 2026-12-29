@@ -1,0 +1,266 @@
+{
+  "tradeoffs": [
+    {
+      "traveler_id": "ran",
+      "issue": "לרן יש תקרה אישית נמוכה, והאפשרויות היקרות לא נכנסות בה.",
+      "decision": "רן גר בהוסטל בחדר זוגי עם איתי, טס חזרה בטיסת הבוקר, ויוצא מהמלון עד 06:30 ביום 11.6. הוא עושה את הסיור הרגלי החינמי חמש פעמים ומוזיאון האקרופוליס פעם אחת. הוא לא משתתף בארוחת הטברנה.",
+      "reason": "זו החלטה שלי. רן עם תקרה אישית נמוכה, לכן בחרתי בו מלון זול וטיסת בוקר. הוא עושה סיורים חינמיים ומוזיאון אחד בלבד.",
+      "claims": [
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "H-ATH-3"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "T-ATH-R1"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "T-ATH-R1"
+          ],
+          "date": "2027-06-11",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-03"
+          ],
+          "date": "2027-06-06",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-03"
+          ],
+          "date": "2027-06-07",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-03"
+          ],
+          "date": "2027-06-08",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-03"
+          ],
+          "date": "2027-06-09",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-03"
+          ],
+          "date": "2027-06-10",
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-02"
+          ],
+          "date": "2027-06-08",
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "ran",
+          "item_ids": [
+            "A-ATH-06"
+          ],
+          "date": "2027-06-06",
+          "wish": null
+        },
+        {
+          "kind": "leaves_by",
+          "traveler_id": "ran",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": "ran",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה מוגבלת במדרגות, והאקרופוליס מלא במדרגות.",
+      "decision": "דנה לא הולכת לאקרופוליס ביום 7.6. היא עושה את הליקבטוס, הסיור והמוזיאון, ועוד פעילויות בלי מדרגות רבות.",
+      "reason": "האקרופוליס מעל המגבלה שלה במדרגות, לכן היא לא יכולה להיכנס אליו.",
+      "claims": [
+        {
+          "kind": "not_allowed",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "skips",
+          "traveler_id": "dana",
+          "item_ids": [
+            "A-ATH-01"
+          ],
+          "date": "2027-06-07",
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": null,
+      "issue": "הטיול חורג מתקציב הקבוצה. הטיסות והחדרים לבד עולים יותר מהתקציב.",
+      "decision": "התוכנית כוללת את הטיסות, המלונות והפעילויות שנבחרו, והמחיר הכולל הוא 16,525 ש\"ח. המארגנת צריכה לאשר את החריגה.",
+      "reason": "שני המלונות והטיסות הם רוב העלות. נשארו רק הפעילויות שנותנות מענה לרצונות ולמגבלות.",
+      "claims": [
+        {
+          "kind": "costs",
+          "traveler_id": null,
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": null,
+          "item_ids": [
+            "T-ATH-F1",
+            "T-ATH-R1",
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "costs",
+          "traveler_id": null,
+          "item_ids": [
+            "H-ATH-2",
+            "H-ATH-3"
+          ],
+          "date": null,
+          "wish": null
+        }
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "כרטיס החזור של נועה, דנה, איתי ויעל.",
+      "decision": "נועה, דנה, איתי ויעל טסים בטיסה של הערב. הם נשארים ביעד עד הבוקר של 11.6, ורואים את המוזיאון לפני הטיסה.",
+      "reason": "הטיסה של הערב נותנת לארבעתם יום נוסף ביעד. רן עם תקרה נמוכה, ולכן הוא טס בבוקר.",
+      "claims": [
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "dana",
+          "item_ids": [
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "itai",
+          "item_ids": [
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "yael",
+          "item_ids": [
+            "T-ATH-R2"
+          ],
+          "date": null,
+          "wish": null
+        },
+        {
+          "kind": "uses",
+          "traveler_id": "noa",
+          "item_ids": [
+            "A-ATH-02"
+          ],
+          "date": "2027-06-11",
+          "wish": null
+        },
+        {
+          "kind": "leaves_by",
+          "traveler_id": "noa",
+          "item_ids": [],
+          "date": null,
+          "wish": null
+        }
+      ]
+    }
+  ],
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "met": true,
+      "item_ids": [
+        "A-ATH-02",
+        "A-ATH-04",
+        "A-ATH-09"
+      ]
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "met": true,
+      "item_ids": [
+        "A-ATH-04"
+      ]
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "met": true,
+      "item_ids": [
+        "A-ATH-08"
+      ]
+    }
+  ]
+}

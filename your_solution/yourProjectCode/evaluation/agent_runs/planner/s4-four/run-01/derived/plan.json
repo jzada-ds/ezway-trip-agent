@@ -1,0 +1,178 @@
+{
+  "scenario_id": "s4",
+  "status": "feasible",
+  "relaxes": [
+    "everyone_travels"
+  ],
+  "destination": "LON",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-LON-F2",
+      "date": "2027-03-07",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ]
+    },
+    {
+      "transport_id": "T-LON-R2",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-LON-3",
+      "check_in": "2027-03-07",
+      "check_out": "2027-03-11",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-07",
+      "items": [
+        {
+          "activity_id": "A-LON-08",
+          "start": "20:00",
+          "end": "22:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "items": [
+        {
+          "activity_id": "A-LON-01",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "items": [
+        {
+          "activity_id": "A-LON-04",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "items": [
+        {
+          "activity_id": "A-LON-02",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa"
+          ]
+        },
+        {
+          "activity_id": "A-LON-10",
+          "start": "10:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "items": []
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-UK-ETA",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ]
+    }
+  ],
+  "budget": {
+    "total": 16885,
+    "by_category": {
+      "transport": 10800,
+      "lodging": 4160,
+      "activities": 225,
+      "documents": 300,
+      "local_transport": 1400
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה ביקשה שקט. המלון השקט היחיד, H-LON-2, יש בו מדרגות יותר ממה שדנה יכולה, ולכן לא ניתן להשתמש בו.",
+      "decision": "נועה לנה ב-H-LON-3 בחדר זוגי עם דנה. H-LON-3 לא שקט. הפעילויות של נועה שקטות (המוזיאון הבריטי, הייד פארק וגני קיו), אבל הרצון לשקט בלינה לא נענה.",
+      "reason": "המלון השקט היחיד לא מתאים לדנה בגלל המדרגות, ולכן נשאר המלון הבסיסי."
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי ביקש חיי לילה. מופע בווסט אנד (A-LON-07) עולה לאיתי 420 ש\"ח ומעביר את הקבוצה מעל התקציב של 17,000 ש\"ח.",
+      "decision": "איתי הולך רק לבר בסוהו (A-LON-08) ביום 7.3 בשעה 20:00. אין מופע.",
+      "reason": "אחרי בדיקה, התוספת של המופע מעלה את הסך ל-17,305 ש\"ח, מעל התקציב של 17,000 ש\"ח. הבר נשאר בתקציב."
+    },
+    {
+      "issue": "יום ההגעה (7.3) והחזרה (11.3) קצרים. הטיסה מגיעה בערב וביציאה מהמלון יש גבול מוקדם.",
+      "decision": "נועה, דנה ורן ללא פעילות ב-7.3. איתי הולך רק לבר. ב-11.3 אין פעילות לאף אחד.",
+      "reason": "הטיסה מגיעה מאוחר, ורק איתי נשאר לערב ביום הגעה. ביום החזרה אין זמן לפעילות לפני הטיסה."
+    },
+    {
+      "issue": "ב-10.3 נועה רוצה שקט וטבע, ושוק קמדן לא מתאים לה. השאר לא צריכים גני קיו.",
+      "decision": "נועה הולכת לגני קיו (A-LON-02) בשעה 10:00. דנה, איתי ורן הולכים לשוק קמדן (A-LON-10) באותה שעה.",
+      "reason": "כך נועה נשארת במקום שקט ובטבע, ואף אחד לא חוזר על אותה פעילות באותו יום."
+    }
+  ]
+}

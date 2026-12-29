@@ -1,0 +1,17 @@
+{
+  "arm": "team",
+  "scenario": "n6",
+  "model": "claude-haiku-5-5",
+  "billing": "api",
+  "code_sha256": "f8fdb903a7fc2975627adf364be90fb22b1decb2d2a7ba59eb8a4c86449b44a0",
+  "agent": "planner",
+  "settings": {
+    "max_tokens": 48000,
+    "anthropic_effort": "medium",
+    "anthropic_thinking": {
+      "type": "adaptive",
+      "display": "summarized"
+    }
+  },
+  "started_at": "2026-12-29T12:37:10.597299+00:00"
+}

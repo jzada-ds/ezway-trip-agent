@@ -1,0 +1,76 @@
+{
+  "legal": true,
+  "rounds": [
+    {
+      "round": 1,
+      "violations": [
+        {
+          "code": "unsupported_number",
+          "owner": "travel_agent",
+          "message": "פשרה 1: אין טענה שתומכת במספרים 11:30. נתמכים: 09:00, 10 מדרגות, 11:00, 120 דקות, 22,760, 38,000, 40 מדרגות, 8,000, 95"
+        },
+        {
+          "code": "unsupported_item",
+          "owner": "travel_agent",
+          "message": "פשרה 2: אין טענה על A-ETH-06"
+        }
+      ],
+      "notes": [],
+      "tradeoffs": 3,
+      "claims": 8,
+      "total": 22760
+    },
+    {
+      "round": 2,
+      "violations": [],
+      "notes": [],
+      "tradeoffs": 3,
+      "claims": 15,
+      "total": 22390
+    }
+  ],
+  "plan_changed_after_veto": true,
+  "choices_open": {
+    "transport_pairs": 9,
+    "hotels": {
+      "noa": 3,
+      "dana": 2,
+      "itai": 3,
+      "ran": 3,
+      "yael": 3
+    },
+    "activities_by_day": {
+      "2027-03-07": 10,
+      "2027-03-08": 10,
+      "2027-03-09": 10,
+      "2027-03-10": 10,
+      "2027-03-11": 10
+    }
+  },
+  "wishes": [
+    {
+      "traveler_id": "noa",
+      "wish": "שקט",
+      "status": "met"
+    },
+    {
+      "traveler_id": "noa",
+      "wish": "טבע",
+      "status": "met"
+    },
+    {
+      "traveler_id": "itai",
+      "wish": "חיי לילה",
+      "status": "met"
+    }
+  ],
+  "quality": {
+    "full_traveler_days": 15,
+    "idle_traveler_days": 0,
+    "shared_full_days": 2,
+    "distinct_activities": 10,
+    "repeat_visits": 29,
+    "activity_hours_per_traveler": 32.5,
+    "hours_at_destination": 103.1
+  }
+}
